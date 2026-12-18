@@ -14,6 +14,8 @@ namespace Core
         // Ключ — конкретный тип domain event.
         // Значение — список всех обработчиков, которые подписаны именно на этот тип.
         private readonly Dictionary<Type, List<Delegate>> _handlers = new();
+        // Copy-on-Write cached snapshots: rebuilt only on Subscribe/Unsubscribe so Publish allocates 0 bytes.
+        private readonly Dictionary<Type, Delegate[]> _snapshots = new();
         private readonly IGameLogger logger;
         public DomainEventBus(IGameLogger logger = null) => this.logger = logger ?? NullGameLogger.Instance;
 
@@ -32,6 +34,7 @@ namespace Core
             }
 
             listeners.Add(handler);
+            _snapshots[eventType] = listeners.ToArray();
 
             // Возвращаем IDisposable вместо отдельного Unsubscribe наружу.
             // Благодаря этому consumer хранит один "билет подписки" и в Dispose()
@@ -42,15 +45,11 @@ namespace Core
         public void Publish<TEvent>(TEvent evt)
             where TEvent : IDomainEvent
         {
-            if (!_handlers.TryGetValue(typeof(TEvent), out List<Delegate> listeners))
+            if (!_snapshots.TryGetValue(typeof(TEvent), out Delegate[] snapshot) || snapshot.Length == 0)
                 return;
 
-            // Делаем snapshot. Это важная строка:
-            // обработчик события может прямо во время Publish() отписаться.
-            // Если перебирать исходный List, коллекция изменится во время foreach
-            // и мы получим InvalidOperationException или пропустим listener.
-            Delegate[] snapshot = listeners.ToArray();
-
+            // Snapshot is immutable per Subscribe/Unsubscribe, so listeners can safely unsubscribe
+            // during Publish() with zero per-publish managed allocations.
             CommittedObservers.Notify(snapshot, evt, logger, "Events");
         }
 
@@ -67,7 +66,14 @@ namespace Core
             // Пустые списки удаляем, чтобы словарь не рос бесконечно
             // после уничтожения временных систем/экранов/actor'ов.
             if (listeners.Count == 0)
+            {
                 _handlers.Remove(eventType);
+                _snapshots.Remove(eventType);
+            }
+            else
+            {
+                _snapshots[eventType] = listeners.ToArray();
+            }
         }
 
         /// <summary>

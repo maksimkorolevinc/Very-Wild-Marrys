@@ -20,7 +20,7 @@ namespace Actors
           IHitReceiver
     {
         private static readonly HashSet<ThiefBrain> ActiveThievesSet = new();
-        public static IReadOnlyCollection<ThiefBrain> ActiveThieves => ActiveThievesSet;
+        public static HashSet<ThiefBrain> ActiveThieves => ActiveThievesSet;
 
         private void OnEnable() => ActiveThievesSet.Add(this);
         private void OnDisable() => ActiveThievesSet.Remove(this);

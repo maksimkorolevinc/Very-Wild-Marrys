@@ -23,6 +23,18 @@ public class PlayerLookDetector : MonoBehaviour
     private IInteractionTarget interactionTarget;
     private GameObject pickup;
     private IHoldable holdable;
+    private IEquipmentPickup equipmentPickup;
+    private ICleanable cleanable;
+
+    // Cache interface lookups per hit collider to avoid per-frame GetComponentInParent<Interface> allocations.
+    private Collider cachedCollider;
+    private IHoldable cachedHoldable;
+    private Component cachedHoldableComponent;
+    private IInteractionTarget cachedInteractionTarget;
+    private IEquipmentPickup cachedEquipmentPickup;
+    private Component cachedEquipmentComponent;
+    private ICleanable cachedCleanable;
+    private Component cachedCleanableComponent;
 
     public Ray AimRay => new(transform.position, transform.forward);
     
@@ -67,19 +79,13 @@ public class PlayerLookDetector : MonoBehaviour
     }
     public IEquipmentPickup CurrentEquipmentPickup
     {
-        get
-        {
-            var equipment = CurrentHit?.collider.GetComponentInParent<IEquipmentPickup>();
-            return equipment is Component component && component != null && equipment.CanEquip ? equipment : null;
-        }
+        get => CurrentHit.HasValue && equipmentPickup is Component component && component != null && equipmentPickup.CanEquip ? equipmentPickup : null;
+        private set => equipmentPickup = value;
     }
     public ICleanable CurrentCleanable
     {
-        get
-        {
-            var cleanable = CurrentHit?.collider.GetComponentInParent<ICleanable>();
-            return cleanable is Component component && component != null && cleanable.CanClean ? cleanable : null;
-        }
+        get => CurrentHit.HasValue && cleanable is Component component && component != null && cleanable.CanClean ? cleanable : null;
+        private set => cleanable = value;
     }
     
     /// <summary>
@@ -110,6 +116,21 @@ public class PlayerLookDetector : MonoBehaviour
         PlayerMotor movement = GetComponentInParent<PlayerMotor>();
         playerRoot = movement != null ? movement.transform : transform.root;
     }
+
+    private void RefreshColliderCache(Collider collider, Transform hitTransform)
+    {
+        if (ReferenceEquals(collider, cachedCollider) && cachedCollider != null)
+            return;
+
+        cachedCollider = collider;
+        cachedHoldable = hitTransform.GetComponentInParent<IHoldable>();
+        cachedHoldableComponent = cachedHoldable as Component;
+        cachedInteractionTarget = hitTransform.GetComponentInParent<IInteractionTarget>();
+        cachedEquipmentPickup = hitTransform.GetComponentInParent<IEquipmentPickup>();
+        cachedEquipmentComponent = cachedEquipmentPickup as Component;
+        cachedCleanable = hitTransform.GetComponentInParent<ICleanable>();
+        cachedCleanableComponent = cachedCleanable as Component;
+    }
     
     private void Update()
     {
@@ -119,6 +140,8 @@ public class PlayerLookDetector : MonoBehaviour
         CurrentInteractionTarget = null;
         CurrentPickup = null;
         CurrentHoldable = null;
+        CurrentEquipmentPickup = null;
+        CurrentCleanable = null;
         CurrentHit = null;
         
         // Read all hits so non-actionable trigger volumes and the player's own colliders
@@ -140,46 +163,52 @@ public class PlayerLookDetector : MonoBehaviour
 
         for (int i = 0; i < hitCount; i++)
         {
-            RaycastHit hit = hits[i];
+            RaycastHit current = hits[i];
+            Collider col = current.collider;
 
-            if (hit.collider == null)
+            if (col == null)
                 continue;
 
-            Transform hitTransform = hit.transform;
+            Transform hitTransform = current.transform;
 
             // The camera sits inside the player hierarchy; never let our own body,
             // held models or helper colliders become an occluder for interaction.
             if (playerRoot != null && hitTransform.IsChildOf(playerRoot))
                 continue;
 
-            CurrentHit = hit;
-            
+            CurrentHit = current;
+            RefreshColliderCache(col, hitTransform);
+
             // Pickup detection is capability-only. Unity tags no longer decide
             // whether an object can be carried.
-            IHoldable holdable = hitTransform.GetComponentInParent<IHoldable>();
-            if (holdable is Component holdableComponent && holdable.CanHold)
+            if (cachedHoldableComponent != null && cachedHoldable.CanHold)
             {
                 IsLookingAtPickup = true;
-                CurrentHoldable = holdable;
-                CurrentPickup = holdableComponent.gameObject;
+                CurrentHoldable = cachedHoldable;
+                CurrentPickup = cachedHoldableComponent.gameObject;
             }
             
             // Detection knows only the narrow interaction capability. Concrete item
             // type and the reason it may be unavailable remain inside the target.
             // The capability can live on the root while the ray hits any child collider.
-            IInteractionTarget target = hitTransform.GetComponentInParent<IInteractionTarget>();
-            if (target != null && target.CanInteract)
+            if (cachedInteractionTarget is Component targetComp && targetComp != null && cachedInteractionTarget.CanInteract)
             {
                 IsLookingAtInteractable = true;
-                CurrentInteractionTarget = target;
+                CurrentInteractionTarget = cachedInteractionTarget;
             }
+
+            if (cachedEquipmentComponent != null && cachedEquipmentPickup.CanEquip)
+                CurrentEquipmentPickup = cachedEquipmentPickup;
+
+            if (cachedCleanableComponent != null && cachedCleanable.CanClean)
+                CurrentCleanable = cachedCleanable;
 
             if (IsLookingAtAnything)
                 return;
 
             // Ignore helper trigger volumes that do not expose an interaction capability.
             // A real solid collider remains an occluder, preserving normal line-of-sight.
-            if (hit.collider.isTrigger)
+            if (col.isTrigger)
             {
                 CurrentHit = null;
                 continue;

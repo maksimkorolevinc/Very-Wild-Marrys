@@ -82,6 +82,7 @@ namespace Debugging
         private GameSessionController _session;
 
         private bool _visible;
+        private RuntimeDebugImGuiHost _guiHost;
         private DebugTab _tab;
         private Rect _windowRect;
         private Vector2 _scroll;
@@ -193,6 +194,9 @@ namespace Debugging
             // Никакие кнопочные действия вроде Spawn/Serve/AddMoney не повторяются.
             LoadPersistedToggleSettings();
 
+            _guiHost = GetComponent<RuntimeDebugImGuiHost>() ?? gameObject.AddComponent<RuntimeDebugImGuiHost>();
+            _guiHost.Bind(RenderOverlayGui);
+            _guiHost.enabled = visibleOnStart;
             SetVisible(visibleOnStart);
 
             _logger.Info(
@@ -215,7 +219,7 @@ namespace Debugging
                 LogSnapshot();
         }
 
-        private void OnGUI()
+        private void RenderOverlayGui()
         {
             if (!_visible)
                 return;
@@ -895,6 +899,8 @@ namespace Debugging
                 return;
 
             _visible = visible;
+            if (_guiHost != null)
+                _guiHost.enabled = visible;
 
             // Debug controls are mouse-driven. While the panel is open, gameplay
             // Disable only gameplay input while the debug window owns mouse focus.

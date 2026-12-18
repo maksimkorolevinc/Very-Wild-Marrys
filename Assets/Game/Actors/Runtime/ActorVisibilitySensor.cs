@@ -9,13 +9,20 @@ namespace Actors
     public sealed class ActorVisibilitySensor : MonoBehaviour
     {
         [SerializeField] private Camera playerCamera;
+        private Camera cachedFallbackCamera;
 
         public bool IsVisible(Transform target, float fieldOfViewDegrees, float maxDistance)
         {
             if (target == null)
                 return false;
 
-            Camera camera = playerCamera != null ? playerCamera : Camera.main;
+            Camera camera = playerCamera;
+            if (camera == null)
+            {
+                if (cachedFallbackCamera == null)
+                    cachedFallbackCamera = Camera.main;
+                camera = cachedFallbackCamera;
+            }
             if (camera == null)
                 return false;
 

@@ -305,25 +305,27 @@ public sealed class HitscanUseStrategy : ItemUseStrategy, IWeaponReticleProvider
         return TryRaycastIgnoringPlayer(safeOrigin, delta / dist, dist, out hit);
     }
 
+    private readonly RaycastHit[] raycastBuffer = new RaycastHit[32];
+
     private bool TryRaycastIgnoringPlayer(Vector3 origin, Vector3 direction, float maxDist, out RaycastHit bestHit)
     {
         bestHit = default;
         int effectiveMask = hitMask.value & ~(1 << 8); // Never hit Hold-layer viewmodel colliders
-        RaycastHit[] hits = Physics.RaycastAll(origin, direction, maxDist, effectiveMask, QueryTriggerInteraction.Ignore);
-        if (hits == null || hits.Length == 0)
+        int hitCount = Physics.RaycastNonAlloc(origin, direction, raycastBuffer, maxDist, effectiveMask, QueryTriggerInteraction.Ignore);
+        if (hitCount == 0)
             return false;
 
         float nearest = float.MaxValue;
         bool found = false;
-        for (int i = 0; i < hits.Length; i++)
+        for (int i = 0; i < hitCount; i++)
         {
-            Collider col = hits[i].collider;
+            Collider col = raycastBuffer[i].collider;
             if (col == null) continue;
             if (playerRoot != null && col.transform.root == playerRoot) continue;
-            if (hits[i].distance < nearest)
+            if (raycastBuffer[i].distance < nearest)
             {
-                nearest = hits[i].distance;
-                bestHit = hits[i];
+                nearest = raycastBuffer[i].distance;
+                bestHit = raycastBuffer[i];
                 found = true;
             }
         }

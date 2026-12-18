@@ -394,6 +394,8 @@ public sealed class ShotgunItemView : MonoBehaviour,
         shot.SetPaused(paused);
     }
 
+    private readonly RaycastHit[] wallCastBuffer = new RaycastHit[16];
+
     private void UpdateWallPullback(float dt)
     {
         float targetPush = 0f;
@@ -404,14 +406,14 @@ public sealed class ShotgunItemView : MonoBehaviour,
             Vector3 origin = transform.position - dir * backOffset;
             float castDistance = wallCheckDistance + backOffset;
             int mask = ~(1 << 8); // Exclude Hold layer
-            RaycastHit[] hits = Physics.SphereCastAll(origin, wallCheckRadius, dir, castDistance, mask, QueryTriggerInteraction.Ignore);
+            int hitCount = Physics.SphereCastNonAlloc(origin, wallCheckRadius, dir, wallCastBuffer, castDistance, mask, QueryTriggerInteraction.Ignore);
             float nearest = wallCheckDistance;
-            for (int i = 0; i < hits.Length; i++)
+            for (int i = 0; i < hitCount; i++)
             {
-                Collider col = hits[i].collider;
+                Collider col = wallCastBuffer[i].collider;
                 if (col == null) continue;
                 if (playerRoot != null && col.transform.root == playerRoot) continue;
-                float effectiveDist = Mathf.Max(0f, hits[i].distance - backOffset);
+                float effectiveDist = Mathf.Max(0f, wallCastBuffer[i].distance - backOffset);
                 if (effectiveDist < nearest)
                     nearest = effectiveDist;
             }

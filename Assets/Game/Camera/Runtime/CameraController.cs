@@ -118,9 +118,10 @@ public class CameraController : MonoBehaviour, ISurveillanceCamera
     public bool EvaluateIntruderPresence()
     {
         bool found = false;
-        if (alertOnIntruder && zones != null && zones.Count > 0)
+        var activeThieves = ThiefBrain.ActiveThieves;
+        if (alertOnIntruder && zones != null && zones.Count > 0 && activeThieves.Count > 0)
         {
-            foreach (var thief in ThiefBrain.ActiveThieves)
+            foreach (var thief in activeThieves)
             {
                 if (thief == null || !thief.isActiveAndEnabled || thief.IsFinished) continue;
                 Vector3 probe = thief.transform.position + Vector3.up * 0.8f;
