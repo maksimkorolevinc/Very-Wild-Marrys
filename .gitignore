@@ -15,7 +15,7 @@ ProfilerCaptures/
 .pmu-tmp/
 .tpo-lab7-runtime/
 Backups/
-Art/
+/Art/
 *.rar
 *.zip
 *.7z

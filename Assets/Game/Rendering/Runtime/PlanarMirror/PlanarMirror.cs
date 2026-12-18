@@ -15,9 +15,10 @@ namespace Rendering.PlanarMirror
     {
         [Tooltip("Local outward normal of the reflective surface (Vector3.back for Unity Quad).")]
         [SerializeField] private Vector3 localNormal = Vector3.back;
-        [SerializeField, Range(128, 1024)] private int textureResolution = 512;
-        [SerializeField, Min(1f)] private float maxRenderDistance = 18f;
+        [SerializeField, Range(128, 1024)] private int textureResolution = 384;
+        [SerializeField, Min(1f)] private float maxRenderDistance = 12f;
         [SerializeField] private float clipPlaneOffset = 0.04f;
+        [SerializeField] private float reflectionFarClip = 22f;
         [SerializeField] private LayerMask reflectionMask = ~0;
         [SerializeField] private bool excludeHoldLayer = true;
         [SerializeField] private bool excludeUiLayer = true;
@@ -33,6 +34,9 @@ namespace Rendering.PlanarMirror
         private int lastWidth;
         private int lastHeight;
         private bool isRenderingThisFrame;
+        private bool appliedHasReflection;
+        private bool propertyBlockInitialized;
+        private Camera cachedMainCamera;
 
         public bool IsRenderingReflection => isRenderingThisFrame;
         public RenderTexture ReflectionTexture => reflectionTexture;
@@ -52,7 +56,7 @@ namespace Rendering.PlanarMirror
 
             RenderPipelineManager.beginCameraRendering += OnBeginCameraRendering;
             RenderPipelineManager.endCameraRendering += OnEndCameraRendering;
-            EnsureResources();
+            propertyBlockInitialized = false;
             ApplyPropertyBlock(false);
         }
 
@@ -73,7 +77,14 @@ namespace Rendering.PlanarMirror
         private void LateUpdate()
         {
             if (!Application.isPlaying) return;
-            UpdateForCamera(ViewerCameraOverride != null ? ViewerCameraOverride : Camera.main);
+            Camera viewer = ViewerCameraOverride;
+            if (viewer == null)
+            {
+                if (cachedMainCamera == null || !cachedMainCamera.isActiveAndEnabled)
+                    cachedMainCamera = Camera.main;
+                viewer = cachedMainCamera;
+            }
+            UpdateForCamera(viewer);
         }
 
         /// <summary>
@@ -88,28 +99,29 @@ namespace Rendering.PlanarMirror
                 return false;
             }
 
-            EnsureResources();
-            if (reflectionCamera == null) return false;
-
             Vector3 planePos = transform.position;
             Vector3 normal = PlaneNormal;
             Vector3 viewerPos = viewerCamera.transform.position;
+            Vector3 delta = viewerPos - planePos;
 
-            // Check distance & ensure viewer is in front of the mirror face
-            float signedDistance = Vector3.Dot(viewerPos - planePos, normal);
-            if (signedDistance <= 0.01f || Vector3.Distance(viewerPos, planePos) > maxRenderDistance)
+            // Check distance & ensure viewer is in front of the mirror face (sqrMagnitude avoids sqrt)
+            float signedDistance = Vector3.Dot(delta, normal);
+            if (signedDistance <= 0.01f || delta.sqrMagnitude > maxRenderDistance * maxRenderDistance)
             {
                 SetCameraActive(false);
                 return false;
             }
 
-            // Frustum visibility check
+            // Frustum visibility check before allocating or updating reflection resources
             GeometryUtility.CalculateFrustumPlanes(viewerCamera, frustumPlanes);
             if (!GeometryUtility.TestPlanesAABB(frustumPlanes, mirrorRenderer.bounds))
             {
                 SetCameraActive(false);
                 return false;
             }
+
+            EnsureResources();
+            if (reflectionCamera == null) return false;
 
             SyncTextureAspect(viewerCamera);
 
@@ -119,10 +131,11 @@ namespace Rendering.PlanarMirror
             Matrix4x4 reflectionMatrix = CalculateReflectionMatrix(reflectionPlane);
 
             reflectionCamera.CopyFrom(viewerCamera);
+            reflectionCamera.farClipPlane = Mathf.Min(viewerCamera.farClipPlane, reflectionFarClip);
             reflectionCamera.targetTexture = reflectionTexture;
             reflectionCamera.depth = viewerCamera.depth - 10f;
             reflectionCamera.cullingMask = BuildEffectiveLayerMask();
-            reflectionCamera.allowHDR = viewerCamera.allowHDR;
+            reflectionCamera.allowHDR = false;
             reflectionCamera.allowMSAA = false;
 
             // Position, orientation, and view matrix across exact mirror plane
@@ -157,16 +170,21 @@ namespace Rendering.PlanarMirror
             isRenderingThisFrame = active;
             if (reflectionCamera != null && reflectionCamera.enabled != active)
                 reflectionCamera.enabled = active;
-            ApplyPropertyBlock(active);
+            bool hasRef = active && reflectionTexture != null;
+            if (!propertyBlockInitialized || appliedHasReflection != hasRef)
+                ApplyPropertyBlock(active);
         }
 
         private void ApplyPropertyBlock(bool hasReflection)
         {
             if (mirrorRenderer == null || propertyBlock == null) return;
+            bool effective = hasReflection && reflectionTexture != null;
             mirrorRenderer.GetPropertyBlock(propertyBlock);
             if (reflectionTexture != null) propertyBlock.SetTexture(ReflectionTexId, reflectionTexture);
-            propertyBlock.SetFloat(HasReflectionId, hasReflection && reflectionTexture != null ? 1f : 0f);
+            propertyBlock.SetFloat(HasReflectionId, effective ? 1f : 0f);
             mirrorRenderer.SetPropertyBlock(propertyBlock);
+            appliedHasReflection = effective;
+            propertyBlockInitialized = true;
         }
 
         private int BuildEffectiveLayerMask()
@@ -200,7 +218,7 @@ namespace Rendering.PlanarMirror
 
                 var urpData = camGo.GetComponent<UniversalAdditionalCameraData>() ?? camGo.AddComponent<UniversalAdditionalCameraData>();
                 urpData.renderPostProcessing = false;
-                urpData.renderShadows = true;
+                urpData.renderShadows = false;
             }
 
             if (reflectionTexture == null)
@@ -231,7 +249,7 @@ namespace Rendering.PlanarMirror
 
             lastWidth = width;
             lastHeight = height;
-            reflectionTexture = new RenderTexture(width, height, 24, RenderTextureFormat.DefaultHDR)
+            reflectionTexture = new RenderTexture(width, height, 16, RenderTextureFormat.Default)
             {
                 name = $"PlanarMirrorRT_{name}",
                 filterMode = FilterMode.Bilinear,
@@ -242,6 +260,7 @@ namespace Rendering.PlanarMirror
             };
             reflectionTexture.Create();
             if (reflectionCamera != null) reflectionCamera.targetTexture = reflectionTexture;
+            propertyBlockInitialized = false;
         }
 
         private void ReleaseResources()

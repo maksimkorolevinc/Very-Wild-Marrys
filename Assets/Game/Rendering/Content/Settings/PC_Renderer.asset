@@ -114,7 +114,7 @@ MonoBehaviour:
   m_Active: 1
   m_Settings:
     technique: 1
-    maxDrawDistance: 1766.5
+    maxDrawDistance: 45
     decalLayers: 0
     dBufferSettings:
       surfaceData: 0
@@ -188,7 +188,7 @@ MonoBehaviour:
   m_Active: 1
   m_Settings:
     AOMethod: 1
-    Downsample: 0
+    Downsample: 1
     AfterOpaque: 0
     Source: 1
     NormalSamples: 2
@@ -197,5 +197,5 @@ MonoBehaviour:
     Radius: 0.48
     Samples: 2
     BlurQuality: 0
-    Falloff: 100
+    Falloff: 45
     SampleCount: -1
