@@ -56,3 +56,6 @@ sysinfo.txt
 crashlytics-build.properties
 .DS_Store
 Thumbs.db
+
+# Office lock files
+~$*

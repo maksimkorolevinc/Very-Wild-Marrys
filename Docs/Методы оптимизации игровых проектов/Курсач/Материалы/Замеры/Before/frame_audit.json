@@ -1,0 +1,31 @@
+﻿{
+  "scene": "Assets/Game/Scenes/Game/Store.unity",
+  "meshRenderers": 569,
+  "staticRenderers": 484,
+  "shadowCastersInScene": 501,
+  "lodGroups": 0,
+  "totalSceneTriangles": 14114911,
+  "uniqueMaterials": 56,
+  "hasOcclusionCulling": false,
+  "occlusionDataBytes": 0,
+  "lights": { "baked": 22, "mixed": 1, "realtime": 5, "realtimeShadows": 4 },
+  "unityStats": {
+    "drawCalls": 2861,
+    "setPassCalls": 188,
+    "triangles": 1198743,
+    "vertices": 2478430,
+    "staticBatches": 60,
+    "staticBatchedDrawCalls": 2982,
+    "dynamicBatches": 0,
+    "dynamicBatchedDrawCalls": 0,
+    "instancedBatches": 0,
+    "instancedBatchedDrawCalls": 0,
+    "shadowCasters": 2979
+  },
+  "shaders": [
+    { "name": "Very Wild Berries/Sandbox/SemiToon Stylized", "rendererSlots": 746 },
+    { "name": "Universal Render Pipeline/Lit", "rendererSlots": 5 },
+    { "name": "Universal Render Pipeline/Unlit", "rendererSlots": 3 },
+    { "name": "VWB/PlanarMirror", "rendererSlots": 3 }
+  ]
+}

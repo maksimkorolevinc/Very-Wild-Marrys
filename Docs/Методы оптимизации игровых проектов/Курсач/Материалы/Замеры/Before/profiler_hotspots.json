@@ -1,0 +1,37 @@
+﻿{
+  "totalFramesInProfile": 2000,
+  "framesScanned": 220,
+  "avgActiveCpuMs": 3.229,
+  "avgWaitMs": 3.223,
+  "topGcAllocSources": [
+    { "method": "UnityEngine.IMGUIModule.dll!UnityEngine::GUIUtility.BeginGUI() [Invoke]", "bytesPerFrame": 368, "totalBytes": 80960, "allocCount": 880 },
+    { "method": "Game.Runtime.dll!Debugging::CourseworkBenchmarkRunner.RunBenchmarkCoroutine() [Coroutine: MoveNext] [Invoke]", "bytesPerFrame": 366.9, "totalBytes": 80728, "allocCount": 38 },
+    { "method": "UnityEngine.CoreModule.dll!::UpdateFunction.Invoke() [Invoke]", "bytesPerFrame": 96, "totalBytes": 21120, "allocCount": 880 },
+    { "method": "Game.Runtime.dll!::PlayerLookDetector.Update() [Invoke]", "bytesPerFrame": 47.1, "totalBytes": 10368, "allocCount": 81 },
+    { "method": "UnityEngine.InputModule.dll!UnityEngineInternal.Input::NativeInputSystem.NotifyBeforeUpdate() [Invoke]", "bytesPerFrame": 39.7, "totalBytes": 8738, "allocCount": 514 },
+    { "method": "Inl_NRPRGComp_SetupContextData", "bytesPerFrame": 33.4, "totalBytes": 7344, "allocCount": 12 },
+    { "method": "Game.Runtime.dll!::PlayerInteract.Update() [Invoke]", "bytesPerFrame": 8.3, "totalBytes": 1824, "allocCount": 14 },
+    { "method": "Inl_NRPRGComp_ExecuteInitializeResources", "bytesPerFrame": 7.7, "totalBytes": 1696, "allocCount": 34 },
+    { "method": "Inl_NRPRGComp_ExecuteDestroyResources", "bytesPerFrame": 5.3, "totalBytes": 1160, "allocCount": 15 },
+    { "method": "Game.Runtime.dll!::CrosshairUI.Update() [Invoke]", "bytesPerFrame": 3.1, "totalBytes": 672, "allocCount": 5 },
+    { "method": "Game.Runtime.dll!::CameraController.Update() [Invoke]", "bytesPerFrame": 2.4, "totalBytes": 520, "allocCount": 13 },
+    { "method": "Inl_UniversalRenderTotal", "bytesPerFrame": 0.9, "totalBytes": 192, "allocCount": 8 }
+  ],
+  "topCpuMarkers": [
+    { "marker": "Inl_UniversalRenderPipeline.RenderSingleCameraInternal: PlanarMirrorCam_Glass", "msPerFrame": 0.5994, "calls": 237 },
+    { "marker": "UniversalRenderPipeline.RenderSingleCameraInternal: PlanarMirrorCam_Glass", "msPerFrame": 0.1889, "calls": 237 },
+    { "marker": "Shadows.PrepareDrawShadows", "msPerFrame": 0.1422, "calls": 3898 },
+    { "marker": "Shadows.ExecuteDrawShadows", "msPerFrame": 0.1121, "calls": 3320 },
+    { "marker": "BehaviourUpdate", "msPerFrame": 0.1117, "calls": 220 },
+    { "marker": "Shadows.ScheduleRenderJobs", "msPerFrame": 0.079, "calls": 3320 },
+    { "marker": "Physics.Simulate", "msPerFrame": 0.0514, "calls": 74 },
+    { "marker": "Shadows.ExtractShaderPassContext", "msPerFrame": 0.04, "calls": 4428 },
+    { "marker": "Inl_Setup Additional Shadows", "msPerFrame": 0.0269, "calls": 677 },
+    { "marker": "Game.Runtime.dll!Rendering.PlanarMirror::PlanarMirror.LateUpdate() [Invoke]", "msPerFrame": 0.0227, "calls": 660 },
+    { "marker": "Shadows.CullDirectionalShadowCasters", "msPerFrame": 0.0112, "calls": 457 },
+    { "marker": "Canvas.BuildBatch", "msPerFrame": 0.0067, "calls": 232 },
+    { "marker": "Shadows.CullingCallbacks", "msPerFrame": 0.0067, "calls": 1949 },
+    { "marker": "Game.Runtime.dll!Debugging::RuntimeDebugOverlay.OnGUI() [Invoke]", "msPerFrame": 0.001, "calls": 440 },
+    { "marker": "Camera.Render", "msPerFrame": 0.0005, "calls": 440 }
+  ]
+}

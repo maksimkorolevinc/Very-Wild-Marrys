@@ -1,0 +1,27 @@
+﻿{
+  "runLabel": "release_run_01",
+  "isDevelopmentBuild": false,
+  "unityVersion": "6000.6.0f1",
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12600KF",
+  "ramMb": 32607,
+  "resolution": "1280x720",
+  "framesMeasured": 2163,
+  "afterAssembliesMs": 782.632,
+  "startupToFirstFrameMs": 3682.493,
+  "sceneLoadMs": 96.024,
+  "avgFps": 154.692,
+  "medianFps": 154.993,
+  "frameMs": { "avg": 6.464, "median": 6.452, "p95": 6.455, "p99": 6.593, "min": 6.067, "max": 18.798 },
+  "cpuFrameMs": { "samples": 2163, "avg": 6.465, "median": 6.452, "p95": 6.499, "max": 18.795 },
+  "gpuFrameMs": { "samples": 2161, "avg": 2.706, "median": 2.474, "p95": 3.924, "max": 13.429 },
+  "gc": { "allocBytesAvg": 0, "allocBytesMax": 0, "allocCountAvg": 0, "gen0Collections": 1, "gen1Collections": 1, "gen2Collections": 1 },
+  "rendering": { "drawCallsAvg": 0, "drawCallsMax": 0, "batchesAvg": 0, "batchesMax": 0, "setPassAvg": 153.764, "setPassMax": 213, "trianglesAvg": 891728.949, "trianglesMax": 1683893, "verticesAvg": 1845569.622 },
+  "memoryBytes": { "peakTotalAllocated": 770073171, "peakTotalReserved": 1117257728, "peakMonoUsed": 8683520, "peakTotalUsedRecorder": 778355322, "peakTexture": 0, "peakMesh": 0, "peakGfx": 0, "peakAudio": 0, "peakGcUsed": 8683520 },
+  "segments": [
+    { "name": "exterior_facade", "frames": 542, "avgFps": 154.936, "frameMsAvg": 6.454, "frameMsP95": 6.456, "cpuMsAvg": 6.453, "gpuMsAvg": 1.874, "drawCallsAvg": 0, "batchesAvg": 0, "setPassAvg": 140.729, "trianglesAvg": 679042.461, "gcAllocBytesAvg": 0 },
+    { "name": "sales_hall_desk", "frames": 541, "avgFps": 154.659, "frameMsAvg": 6.466, "frameMsP95": 6.461, "cpuMsAvg": 6.467, "gpuMsAvg": 3.449, "drawCallsAvg": 0, "batchesAvg": 0, "setPassAvg": 201.93, "trianglesAvg": 1553440.532, "gcAllocBytesAvg": 0 },
+    { "name": "fitting_rooms_mirrors", "frames": 539, "avgFps": 154.267, "frameMsAvg": 6.482, "frameMsP95": 6.454, "cpuMsAvg": 6.482, "gpuMsAvg": 3.482, "drawCallsAvg": 0, "batchesAvg": 0, "setPassAvg": 178.942, "trianglesAvg": 1204611.738, "gcAllocBytesAvg": 0 },
+    { "name": "warehouse_corridor", "frames": 541, "avgFps": 154.905, "frameMsAvg": 6.456, "frameMsP95": 6.456, "cpuMsAvg": 6.458, "gpuMsAvg": 2.027, "drawCallsAvg": 0, "batchesAvg": 0, "setPassAvg": 93.573, "trianglesAvg": 131370.884, "gcAllocBytesAvg": 0 }
+  ]
+}

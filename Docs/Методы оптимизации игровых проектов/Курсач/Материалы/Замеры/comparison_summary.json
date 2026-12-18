@@ -1,0 +1,2619 @@
+{
+  "before": {
+    "release": {
+      "runCount": 3,
+      "gpu": "NVIDIA GeForce RTX 4060",
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12600KF",
+      "ramMb": 32607,
+      "resolution": "1280x720",
+      "unityVersion": "6000.6.0f1",
+      "framesAvg": 2167,
+      "afterAssembliesMs": 384.2,
+      "startupToFirstFrameMs": 3630.6,
+      "sceneLoadMs": 90.0,
+      "avgFps": 154.75,
+      "medianFps": 154.99,
+      "frameMsAvg": 6.462,
+      "frameMsP95": 6.454,
+      "cpuMsAvg": 6.462,
+      "gpuMsAvg": 2.662,
+      "gpuMsP95": 3.752,
+      "gcAllocBytesAvg": 0,
+      "gcAllocCountAvg": 0,
+      "gcGen0": 1.67,
+      "setPassAvg": 153.4,
+      "setPassMax": 213,
+      "trianglesAvg": 881114.0,
+      "trianglesMax": 1677690.0,
+      "verticesAvg": 1823328.0,
+      "peakTotalAllocatedMb": 727.5,
+      "peakTotalReservedMb": 1065.46,
+      "peakMonoUsedMb": 8.3,
+      "peakTotalUsedRecorderMb": 735.67,
+      "peakTextureMb": 0.0,
+      "peakMeshMb": 0.0,
+      "peakGfxMb": 0.0,
+      "peakAudioMb": 0.0,
+      "segments": {
+        "exterior_facade": {
+          "avgFps": 154.96,
+          "frameMsAvg": 6.453,
+          "cpuMsAvg": 6.453,
+          "gpuMsAvg": 1.936,
+          "setPassAvg": 140.3,
+          "trianglesAvg": 673656.0,
+          "gcAllocBytesAvg": 0
+        },
+        "sales_hall_desk": {
+          "avgFps": 154.73,
+          "frameMsAvg": 6.463,
+          "cpuMsAvg": 6.463,
+          "gpuMsAvg": 3.366,
+          "setPassAvg": 201.8,
+          "trianglesAvg": 1536595.0,
+          "gcAllocBytesAvg": 0
+        },
+        "fitting_rooms_mirrors": {
+          "avgFps": 154.39,
+          "frameMsAvg": 6.477,
+          "cpuMsAvg": 6.477,
+          "gpuMsAvg": 3.297,
+          "setPassAvg": 178.3,
+          "trianglesAvg": 1185781.0,
+          "gcAllocBytesAvg": 0
+        },
+        "warehouse_corridor": {
+          "avgFps": 154.93,
+          "frameMsAvg": 6.455,
+          "cpuMsAvg": 6.456,
+          "gpuMsAvg": 2.056,
+          "setPassAvg": 93.3,
+          "trianglesAvg": 130481.0,
+          "gcAllocBytesAvg": 0
+        }
+      },
+      "perRun": [
+        {
+          "label": "release_run_01",
+          "avgFps": 154.69,
+          "gpuMsAvg": 2.706,
+          "gpuMsP95": 3.924,
+          "setPassAvg": 153.8,
+          "trianglesAvg": 891729.0,
+          "startupMs": 3682.5,
+          "sceneLoadMs": 96.0,
+          "peakAllocMb": 734.4,
+          "peakResMb": 1065.5
+        },
+        {
+          "label": "release_run_02",
+          "avgFps": 154.78,
+          "gpuMsAvg": 2.64,
+          "gpuMsP95": 3.649,
+          "setPassAvg": 153.2,
+          "trianglesAvg": 875288.0,
+          "startupMs": 3646.2,
+          "sceneLoadMs": 83.2,
+          "peakAllocMb": 731.53,
+          "peakResMb": 1065.44
+        },
+        {
+          "label": "release_run_03",
+          "avgFps": 154.79,
+          "gpuMsAvg": 2.641,
+          "gpuMsP95": 3.684,
+          "setPassAvg": 153.2,
+          "trianglesAvg": 876326.0,
+          "startupMs": 3563.1,
+          "sceneLoadMs": 90.8,
+          "peakAllocMb": 716.56,
+          "peakResMb": 1065.44
+        }
+      ]
+    },
+    "dev": {
+      "runCount": 2,
+      "gpu": "NVIDIA GeForce RTX 4060",
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12600KF",
+      "ramMb": 32607,
+      "resolution": "1280x720",
+      "unityVersion": "6000.6.0f1",
+      "framesAvg": 2168.0,
+      "afterAssembliesMs": 491.9,
+      "startupToFirstFrameMs": 3591.3,
+      "sceneLoadMs": 100.9,
+      "avgFps": 154.71,
+      "medianFps": 154.99,
+      "frameMsAvg": 6.463,
+      "frameMsP95": 6.456,
+      "cpuMsAvg": 6.463,
+      "gpuMsAvg": 2.868,
+      "gpuMsP95": 4.075,
+      "gcAllocBytesAvg": 897.4,
+      "gcAllocCountAvg": 11.34,
+      "gcGen0": 1,
+      "setPassAvg": 154.3,
+      "setPassMax": 214,
+      "trianglesAvg": 879604.0,
+      "trianglesMax": 1673771,
+      "verticesAvg": 1822812.0,
+      "peakTotalAllocatedMb": 365.21,
+      "peakTotalReservedMb": 1070.69,
+      "peakMonoUsedMb": 8.3,
+      "peakTotalUsedRecorderMb": 789.24,
+      "peakTextureMb": 394.47,
+      "peakMeshMb": 24.03,
+      "peakGfxMb": 418.21,
+      "peakAudioMb": 50.27,
+      "segments": {
+        "exterior_facade": {
+          "avgFps": 154.87,
+          "frameMsAvg": 6.457,
+          "cpuMsAvg": 6.457,
+          "gpuMsAvg": 2.12,
+          "setPassAvg": 141.2,
+          "trianglesAvg": 672907.0,
+          "gcAllocBytesAvg": 1272.3
+        },
+        "sales_hall_desk": {
+          "avgFps": 154.66,
+          "frameMsAvg": 6.466,
+          "cpuMsAvg": 6.466,
+          "gpuMsAvg": 3.68,
+          "setPassAvg": 202.8,
+          "trianglesAvg": 1534144.0,
+          "gcAllocBytesAvg": 692.5
+        },
+        "fitting_rooms_mirrors": {
+          "avgFps": 154.37,
+          "frameMsAvg": 6.478,
+          "cpuMsAvg": 6.478,
+          "gpuMsAvg": 3.5,
+          "setPassAvg": 179.2,
+          "trianglesAvg": 1183133.0,
+          "gcAllocBytesAvg": 940.4
+        },
+        "warehouse_corridor": {
+          "avgFps": 154.94,
+          "frameMsAvg": 6.454,
+          "cpuMsAvg": 6.454,
+          "gpuMsAvg": 2.175,
+          "setPassAvg": 94.3,
+          "trianglesAvg": 130364.0,
+          "gcAllocBytesAvg": 684.5
+        }
+      },
+      "perRun": [
+        {
+          "label": "dev_run_01",
+          "avgFps": 154.67,
+          "gpuMsAvg": 2.914,
+          "gpuMsP95": 4.145,
+          "setPassAvg": 154.3,
+          "trianglesAvg": 879297.0,
+          "startupMs": 3598.2,
+          "sceneLoadMs": 104.0,
+          "peakAllocMb": 381.91,
+          "peakResMb": 1070.69
+        },
+        {
+          "label": "dev_run_02",
+          "avgFps": 154.75,
+          "gpuMsAvg": 2.821,
+          "gpuMsP95": 4.006,
+          "setPassAvg": 154.3,
+          "trianglesAvg": 879911.0,
+          "startupMs": 3584.4,
+          "sceneLoadMs": 97.8,
+          "peakAllocMb": 348.51,
+          "peakResMb": 1070.69
+        }
+      ]
+    },
+    "buildRelease": {
+      "result": "Succeeded",
+      "mode": "release",
+      "compression": "lz4",
+      "buildTimeSeconds": 59.96,
+      "summaryTotalSizeBytes": 199937240,
+      "diskTotalSizeBytes": 199937240,
+      "diskTotalSizeMb": 190.68,
+      "totalErrors": 0,
+      "totalWarnings": 6,
+      "fileCount": 225,
+      "topFiles": [
+        {
+          "path": "Very Wild Berries_Data/data.unity3d",
+          "bytes": 50875789,
+          "mb": 48.52
+        },
+        {
+          "path": "UnityPlayer.dll",
+          "bytes": 38669232,
+          "mb": 36.88
+        },
+        {
+          "path": "Very Wild Berries_Data/sharedassets0.resource",
+          "bytes": 37197504,
+          "mb": 35.47
+        },
+        {
+          "path": "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+          "bytes": 7834544,
+          "mb": 7.47
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/Microsoft.CodeAnalysis.CSharp.dll",
+          "bytes": 6098320,
+          "mb": 5.82
+        },
+        {
+          "path": "Very Wild Berries_Data/Resources/unity default resources",
+          "bytes": 5919584,
+          "mb": 5.65
+        },
+        {
+          "path": "D3D12/D3D12Core.dll",
+          "bytes": 4725304,
+          "mb": 4.51
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/mscorlib.dll",
+          "bytes": 4632064,
+          "mb": 4.42
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/System.Xml.dll",
+          "bytes": 3160064,
+          "mb": 3.01
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/Microsoft.CodeAnalysis.dll",
+          "bytes": 2903440,
+          "mb": 2.77
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/System.dll",
+          "bytes": 2641920,
+          "mb": 2.52
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/UnityEngine.UIElementsModule.dll",
+          "bytes": 2532264,
+          "mb": 2.41
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/System.Data.dll",
+          "bytes": 2125312,
+          "mb": 2.03
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/UnityEngine.CoreModule.dll",
+          "bytes": 2026920,
+          "mb": 1.93
+        },
+        {
+          "path": "UnityCrashHandler64.exe",
+          "bytes": 1772976,
+          "mb": 1.69
+        }
+      ],
+      "packedByType": [
+        {
+          "type": "Texture2D",
+          "count": 230,
+          "bytes": 127897808,
+          "mb": 121.97
+        },
+        {
+          "type": "AudioClip",
+          "count": 82,
+          "bytes": 37218040,
+          "mb": 35.49
+        },
+        {
+          "type": "Mesh",
+          "count": 235,
+          "bytes": 20618364,
+          "mb": 19.66
+        },
+        {
+          "type": "Shader",
+          "count": 90,
+          "bytes": 17193840,
+          "mb": 16.4
+        },
+        {
+          "type": "Cubemap",
+          "count": 6,
+          "bytes": 4981764,
+          "mb": 4.75
+        },
+        {
+          "type": "ComputeShader",
+          "count": 33,
+          "bytes": 652728,
+          "mb": 0.62
+        },
+        {
+          "type": "AnimationClip",
+          "count": 37,
+          "bytes": 641784,
+          "mb": 0.61
+        },
+        {
+          "type": "MonoScript",
+          "count": 2877,
+          "bytes": 353648,
+          "mb": 0.34
+        },
+        {
+          "type": "Font",
+          "count": 1,
+          "bytes": 352462,
+          "mb": 0.34
+        },
+        {
+          "type": "MonoBehaviour",
+          "count": 1401,
+          "bytes": 326948,
+          "mb": 0.31
+        },
+        {
+          "type": "LightProbes",
+          "count": 1,
+          "bytes": 210045,
+          "mb": 0.2
+        },
+        {
+          "type": "GameObject",
+          "count": 2233,
+          "bytes": 134351,
+          "mb": 0.13
+        },
+        {
+          "type": "MeshRenderer",
+          "count": 667,
+          "bytes": 117088,
+          "mb": 0.11
+        },
+        {
+          "type": "Transform",
+          "count": 1432,
+          "bytes": 113936,
+          "mb": 0.11
+        },
+        {
+          "type": "Material",
+          "count": 130,
+          "bytes": 108604,
+          "mb": 0.1
+        },
+        {
+          "type": "ParticleSystem",
+          "count": 14,
+          "bytes": 102872,
+          "mb": 0.1
+        },
+        {
+          "type": "RectTransform",
+          "count": 801,
+          "bytes": 95952,
+          "mb": 0.09
+        },
+        {
+          "type": "NavMeshData",
+          "count": 1,
+          "bytes": 89432,
+          "mb": 0.09
+        },
+        {
+          "type": "Sprite",
+          "count": 26,
+          "bytes": 42920,
+          "mb": 0.04
+        },
+        {
+          "type": "VisualEffectAsset",
+          "count": 8,
+          "bytes": 31008,
+          "mb": 0.03
+        }
+      ],
+      "topPackedAssets": [
+        {
+          "path": "Assets/Game/Scenes/Game/Store/Lightmap-0_comp_light.exr",
+          "type": "Texture2D",
+          "bytes": 44739404,
+          "mb": 42.67
+        },
+        {
+          "path": "Assets/Game/Scenes/Game/Store/Lightmap-0_comp_shadowmask.png",
+          "type": "Texture2D",
+          "bytes": 22369788,
+          "mb": 21.33
+        },
+        {
+          "path": "Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader",
+          "type": "Shader",
+          "bytes": 12489580,
+          "mb": 11.91
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/WM_1.wav",
+          "type": "AudioClip",
+          "bytes": 12190808,
+          "mb": 11.63
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/Lezginka_-_Original_72502070.mp3",
+          "type": "AudioClip",
+          "bytes": 7482096,
+          "mb": 7.14
+        },
+        {
+          "path": "Assets/ThirdParty/Fantasy Skybox FREE/Cubemaps/Classic/FS000_Day_04_Sunless.png",
+          "type": "Cubemap",
+          "bytes": 4718828,
+          "mb": 4.5
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Textures/Icons/UI/Rectangle 1 (4).png",
+          "type": "Sprite",
+          "bytes": 4203672,
+          "mb": 4.01
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Models/City/fbx (unity)/citybits_texture.png",
+          "type": "Texture2D",
+          "bytes": 4194459,
+          "mb": 4
+        },
+        {
+          "path": "Assets/Game/Audio/MemoryLab/Resources/MemoryLab/BoxesRGBA32.png",
+          "type": "Texture2D",
+          "bytes": 4194452,
+          "mb": 4
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/свет.mp3",
+          "type": "AudioClip",
+          "bytes": 4059772,
+          "mb": 3.87
+        },
+        {
+          "path": "Assets/Game/UI/Content/Sprites/Indicator.png",
+          "type": "Texture2D",
+          "bytes": 4002740,
+          "mb": 3.82
+        },
+        {
+          "path": "Built-in Texture2D: Splash Screen Unity Logo",
+          "type": "Texture2D",
+          "bytes": 2796408,
+          "mb": 2.67
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 3",
+          "type": "Mesh",
+          "bytes": 2556320,
+          "mb": 2.44
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 4",
+          "type": "Mesh",
+          "bytes": 2545760,
+          "mb": 2.43
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Receiving_Floor_English.png",
+          "type": "Texture2D",
+          "bytes": 2534112,
+          "mb": 2.42
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Receiving_Floor.png",
+          "type": "Texture2D",
+          "bytes": 2534104,
+          "mb": 2.42
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 5",
+          "type": "Mesh",
+          "bytes": 2356720,
+          "mb": 2.25
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Staff_Only_Russian.png",
+          "type": "Texture2D",
+          "bytes": 2097313,
+          "mb": 2
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Textures/Decals/StaffOnly_1.png",
+          "type": "Texture2D",
+          "bytes": 2097305,
+          "mb": 2
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Ambiences/Room.wav",
+          "type": "AudioClip",
+          "bytes": 2047320,
+          "mb": 1.95
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Banner_Pickup_English.png",
+          "type": "Texture2D",
+          "bytes": 2045966,
+          "mb": 1.95
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Banner_Pickup.png",
+          "type": "Texture2D",
+          "bytes": 2045958,
+          "mb": 1.95
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Banner_Brand.png",
+          "type": "Texture2D",
+          "bytes": 2045954,
+          "mb": 1.95
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/центр.mp3",
+          "type": "AudioClip",
+          "bytes": 2025760,
+          "mb": 1.93
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/ваня проектная песня вшэ.mp3",
+          "type": "AudioClip",
+          "bytes": 1995204,
+          "mb": 1.9
+        },
+        {
+          "path": "Assets/Game/Scenes/Game/Store.unity",
+          "type": "MonoBehaviour",
+          "bytes": 1970682,
+          "mb": 1.88
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 7",
+          "type": "Mesh",
+          "bytes": 1785532,
+          "mb": 1.7
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 6",
+          "type": "Mesh",
+          "bytes": 1781864,
+          "mb": 1.7
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 8",
+          "type": "Mesh",
+          "bytes": 1771000,
+          "mb": 1.69
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/улица, хоженная сотни раз.mp3",
+          "type": "AudioClip",
+          "bytes": 1673732,
+          "mb": 1.6
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreSurfaces/Textures/Store_Linoleum_Rolls.png",
+          "type": "Texture2D",
+          "bytes": 1398288,
+          "mb": 1.33
+        },
+        {
+          "path": "Assets/Game/UI/Content/Sprites/Crosshair.png",
+          "type": "Texture2D",
+          "bytes": 1398280,
+          "mb": 1.33
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Textures/Items/pivo uv.png",
+          "type": "Texture2D",
+          "bytes": 1398276,
+          "mb": 1.33
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/окраины.mp3",
+          "type": "AudioClip",
+          "bytes": 1384196,
+          "mb": 1.32
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/метро.mp3",
+          "type": "AudioClip",
+          "bytes": 1289504,
+          "mb": 1.23
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/самый криминальный район.mp3",
+          "type": "AudioClip",
+          "bytes": 1250756,
+          "mb": 1.19
+        },
+        {
+          "path": "Assets/ThirdParty/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "type": "Texture2D",
+          "bytes": 1078508,
+          "mb": 1.03
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Textures/Icons/icons/ffffff/transparent/1x1/sbed/hand.png",
+          "type": "Texture2D",
+          "bytes": 1051448,
+          "mb": 1
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Textures/Icons/UI/Rectangle 1 (1).png",
+          "type": "Texture2D",
+          "bytes": 1051244,
+          "mb": 1
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Textures/Icons/icons/ffffff/transparent/1x1/delapouite/money-stack.png",
+          "type": "Texture2D",
+          "bytes": 1048728,
+          "mb": 1
+        }
+      ]
+    },
+    "buildDev": {
+      "result": "Succeeded",
+      "mode": "dev",
+      "compression": "lz4",
+      "buildTimeSeconds": 55.48,
+      "summaryTotalSizeBytes": 271166673,
+      "diskTotalSizeBytes": 271166673,
+      "diskTotalSizeMb": 258.6,
+      "totalErrors": 0,
+      "totalWarnings": 6,
+      "fileCount": 383,
+      "topFiles": [
+        {
+          "path": "UnityPlayer.dll",
+          "bytes": 91080616,
+          "mb": 86.86
+        },
+        {
+          "path": "Very Wild Berries_Data/data.unity3d",
+          "bytes": 50875805,
+          "mb": 48.52
+        },
+        {
+          "path": "Very Wild Berries_Data/sharedassets0.resource",
+          "bytes": 37197504,
+          "mb": 35.47
+        },
+        {
+          "path": "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+          "bytes": 7834536,
+          "mb": 7.47
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/Microsoft.CodeAnalysis.CSharp.dll",
+          "bytes": 6098320,
+          "mb": 5.82
+        },
+        {
+          "path": "Very Wild Berries_Data/Resources/unity default resources",
+          "bytes": 5919584,
+          "mb": 5.65
+        },
+        {
+          "path": "D3D12/d3d12SDKLayers.dll",
+          "bytes": 4930104,
+          "mb": 4.7
+        },
+        {
+          "path": "D3D12/D3D12Core.dll",
+          "bytes": 4725304,
+          "mb": 4.51
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/mscorlib.dll",
+          "bytes": 4632064,
+          "mb": 4.42
+        },
+        {
+          "path": "Very Wild Berries_Data/Plugins/x86_64/lib_burst_generated.pdb",
+          "bytes": 3248128,
+          "mb": 3.1
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/System.Xml.dll",
+          "bytes": 3160064,
+          "mb": 3.01
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/Microsoft.CodeAnalysis.dll",
+          "bytes": 2903440,
+          "mb": 2.77
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/System.dll",
+          "bytes": 2641920,
+          "mb": 2.52
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/UnityEngine.UIElementsModule.dll",
+          "bytes": 2532264,
+          "mb": 2.41
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/Newtonsoft.Json.pdb",
+          "bytes": 2174464,
+          "mb": 2.07
+        }
+      ],
+      "packedByType": [
+        {
+          "type": "Texture2D",
+          "count": 230,
+          "bytes": 127897808,
+          "mb": 121.97
+        },
+        {
+          "type": "AudioClip",
+          "count": 82,
+          "bytes": 37218040,
+          "mb": 35.49
+        },
+        {
+          "type": "Mesh",
+          "count": 235,
+          "bytes": 20618364,
+          "mb": 19.66
+        },
+        {
+          "type": "Shader",
+          "count": 90,
+          "bytes": 17193840,
+          "mb": 16.4
+        },
+        {
+          "type": "Cubemap",
+          "count": 6,
+          "bytes": 4981764,
+          "mb": 4.75
+        },
+        {
+          "type": "ComputeShader",
+          "count": 33,
+          "bytes": 652728,
+          "mb": 0.62
+        },
+        {
+          "type": "AnimationClip",
+          "count": 37,
+          "bytes": 641784,
+          "mb": 0.61
+        },
+        {
+          "type": "MonoScript",
+          "count": 2877,
+          "bytes": 353648,
+          "mb": 0.34
+        },
+        {
+          "type": "Font",
+          "count": 1,
+          "bytes": 352462,
+          "mb": 0.34
+        },
+        {
+          "type": "MonoBehaviour",
+          "count": 1401,
+          "bytes": 326948,
+          "mb": 0.31
+        },
+        {
+          "type": "LightProbes",
+          "count": 1,
+          "bytes": 210045,
+          "mb": 0.2
+        },
+        {
+          "type": "GameObject",
+          "count": 2233,
+          "bytes": 134351,
+          "mb": 0.13
+        },
+        {
+          "type": "MeshRenderer",
+          "count": 667,
+          "bytes": 117088,
+          "mb": 0.11
+        },
+        {
+          "type": "Transform",
+          "count": 1432,
+          "bytes": 113936,
+          "mb": 0.11
+        },
+        {
+          "type": "Material",
+          "count": 130,
+          "bytes": 108604,
+          "mb": 0.1
+        },
+        {
+          "type": "ParticleSystem",
+          "count": 14,
+          "bytes": 102872,
+          "mb": 0.1
+        },
+        {
+          "type": "RectTransform",
+          "count": 801,
+          "bytes": 95952,
+          "mb": 0.09
+        },
+        {
+          "type": "NavMeshData",
+          "count": 1,
+          "bytes": 89432,
+          "mb": 0.09
+        },
+        {
+          "type": "Sprite",
+          "count": 26,
+          "bytes": 42920,
+          "mb": 0.04
+        },
+        {
+          "type": "VisualEffectAsset",
+          "count": 8,
+          "bytes": 31008,
+          "mb": 0.03
+        }
+      ],
+      "topPackedAssets": [
+        {
+          "path": "Assets/Game/Scenes/Game/Store/Lightmap-0_comp_light.exr",
+          "type": "Texture2D",
+          "bytes": 44739404,
+          "mb": 42.67
+        },
+        {
+          "path": "Assets/Game/Scenes/Game/Store/Lightmap-0_comp_shadowmask.png",
+          "type": "Texture2D",
+          "bytes": 22369788,
+          "mb": 21.33
+        },
+        {
+          "path": "Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader",
+          "type": "Shader",
+          "bytes": 12489580,
+          "mb": 11.91
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/WM_1.wav",
+          "type": "AudioClip",
+          "bytes": 12190808,
+          "mb": 11.63
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/Lezginka_-_Original_72502070.mp3",
+          "type": "AudioClip",
+          "bytes": 7482096,
+          "mb": 7.14
+        },
+        {
+          "path": "Assets/ThirdParty/Fantasy Skybox FREE/Cubemaps/Classic/FS000_Day_04_Sunless.png",
+          "type": "Cubemap",
+          "bytes": 4718828,
+          "mb": 4.5
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Textures/Icons/UI/Rectangle 1 (4).png",
+          "type": "Sprite",
+          "bytes": 4203672,
+          "mb": 4.01
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Models/City/fbx (unity)/citybits_texture.png",
+          "type": "Texture2D",
+          "bytes": 4194459,
+          "mb": 4
+        },
+        {
+          "path": "Assets/Game/Audio/MemoryLab/Resources/MemoryLab/BoxesRGBA32.png",
+          "type": "Texture2D",
+          "bytes": 4194452,
+          "mb": 4
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/свет.mp3",
+          "type": "AudioClip",
+          "bytes": 4059772,
+          "mb": 3.87
+        },
+        {
+          "path": "Assets/Game/UI/Content/Sprites/Indicator.png",
+          "type": "Texture2D",
+          "bytes": 4002740,
+          "mb": 3.82
+        },
+        {
+          "path": "Built-in Texture2D: Splash Screen Unity Logo",
+          "type": "Texture2D",
+          "bytes": 2796408,
+          "mb": 2.67
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 3",
+          "type": "Mesh",
+          "bytes": 2556320,
+          "mb": 2.44
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 4",
+          "type": "Mesh",
+          "bytes": 2545760,
+          "mb": 2.43
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Receiving_Floor_English.png",
+          "type": "Texture2D",
+          "bytes": 2534112,
+          "mb": 2.42
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Receiving_Floor.png",
+          "type": "Texture2D",
+          "bytes": 2534104,
+          "mb": 2.42
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 5",
+          "type": "Mesh",
+          "bytes": 2356720,
+          "mb": 2.25
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Staff_Only_Russian.png",
+          "type": "Texture2D",
+          "bytes": 2097313,
+          "mb": 2
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Textures/Decals/StaffOnly_1.png",
+          "type": "Texture2D",
+          "bytes": 2097305,
+          "mb": 2
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Ambiences/Room.wav",
+          "type": "AudioClip",
+          "bytes": 2047320,
+          "mb": 1.95
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Banner_Pickup_English.png",
+          "type": "Texture2D",
+          "bytes": 2045966,
+          "mb": 1.95
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Banner_Pickup.png",
+          "type": "Texture2D",
+          "bytes": 2045958,
+          "mb": 1.95
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Banner_Brand.png",
+          "type": "Texture2D",
+          "bytes": 2045954,
+          "mb": 1.95
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/центр.mp3",
+          "type": "AudioClip",
+          "bytes": 2025760,
+          "mb": 1.93
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/ваня проектная песня вшэ.mp3",
+          "type": "AudioClip",
+          "bytes": 1995204,
+          "mb": 1.9
+        },
+        {
+          "path": "Assets/Game/Scenes/Game/Store.unity",
+          "type": "MonoBehaviour",
+          "bytes": 1970682,
+          "mb": 1.88
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 7",
+          "type": "Mesh",
+          "bytes": 1785532,
+          "mb": 1.7
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 6",
+          "type": "Mesh",
+          "bytes": 1781864,
+          "mb": 1.7
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 8",
+          "type": "Mesh",
+          "bytes": 1771000,
+          "mb": 1.69
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/улица, хоженная сотни раз.mp3",
+          "type": "AudioClip",
+          "bytes": 1673732,
+          "mb": 1.6
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreSurfaces/Textures/Store_Linoleum_Rolls.png",
+          "type": "Texture2D",
+          "bytes": 1398288,
+          "mb": 1.33
+        },
+        {
+          "path": "Assets/Game/UI/Content/Sprites/Crosshair.png",
+          "type": "Texture2D",
+          "bytes": 1398280,
+          "mb": 1.33
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Textures/Items/pivo uv.png",
+          "type": "Texture2D",
+          "bytes": 1398276,
+          "mb": 1.33
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/окраины.mp3",
+          "type": "AudioClip",
+          "bytes": 1384196,
+          "mb": 1.32
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/метро.mp3",
+          "type": "AudioClip",
+          "bytes": 1289504,
+          "mb": 1.23
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/самый криминальный район.mp3",
+          "type": "AudioClip",
+          "bytes": 1250756,
+          "mb": 1.19
+        },
+        {
+          "path": "Assets/ThirdParty/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "type": "Texture2D",
+          "bytes": 1078508,
+          "mb": 1.03
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Textures/Icons/icons/ffffff/transparent/1x1/sbed/hand.png",
+          "type": "Texture2D",
+          "bytes": 1051448,
+          "mb": 1
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Textures/Icons/UI/Rectangle 1 (1).png",
+          "type": "Texture2D",
+          "bytes": 1051244,
+          "mb": 1
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Textures/Icons/icons/ffffff/transparent/1x1/delapouite/money-stack.png",
+          "type": "Texture2D",
+          "bytes": 1048728,
+          "mb": 1
+        }
+      ]
+    },
+    "profilerHotspots": {
+      "totalFramesInProfile": 2000,
+      "framesScanned": 220,
+      "avgActiveCpuMs": 3.229,
+      "avgWaitMs": 3.223,
+      "topGcAllocSources": [
+        {
+          "method": "UnityEngine.IMGUIModule.dll!UnityEngine::GUIUtility.BeginGUI() [Invoke]",
+          "bytesPerFrame": 368,
+          "totalBytes": 80960,
+          "allocCount": 880
+        },
+        {
+          "method": "Game.Runtime.dll!Debugging::CourseworkBenchmarkRunner.RunBenchmarkCoroutine() [Coroutine: MoveNext] [Invoke]",
+          "bytesPerFrame": 366.9,
+          "totalBytes": 80728,
+          "allocCount": 38
+        },
+        {
+          "method": "UnityEngine.CoreModule.dll!::UpdateFunction.Invoke() [Invoke]",
+          "bytesPerFrame": 96,
+          "totalBytes": 21120,
+          "allocCount": 880
+        },
+        {
+          "method": "Game.Runtime.dll!::PlayerLookDetector.Update() [Invoke]",
+          "bytesPerFrame": 47.1,
+          "totalBytes": 10368,
+          "allocCount": 81
+        },
+        {
+          "method": "UnityEngine.InputModule.dll!UnityEngineInternal.Input::NativeInputSystem.NotifyBeforeUpdate() [Invoke]",
+          "bytesPerFrame": 39.7,
+          "totalBytes": 8738,
+          "allocCount": 514
+        },
+        {
+          "method": "Inl_NRPRGComp_SetupContextData",
+          "bytesPerFrame": 33.4,
+          "totalBytes": 7344,
+          "allocCount": 12
+        },
+        {
+          "method": "Game.Runtime.dll!::PlayerInteract.Update() [Invoke]",
+          "bytesPerFrame": 8.3,
+          "totalBytes": 1824,
+          "allocCount": 14
+        },
+        {
+          "method": "Inl_NRPRGComp_ExecuteInitializeResources",
+          "bytesPerFrame": 7.7,
+          "totalBytes": 1696,
+          "allocCount": 34
+        },
+        {
+          "method": "Inl_NRPRGComp_ExecuteDestroyResources",
+          "bytesPerFrame": 5.3,
+          "totalBytes": 1160,
+          "allocCount": 15
+        },
+        {
+          "method": "Game.Runtime.dll!::CrosshairUI.Update() [Invoke]",
+          "bytesPerFrame": 3.1,
+          "totalBytes": 672,
+          "allocCount": 5
+        },
+        {
+          "method": "Game.Runtime.dll!::CameraController.Update() [Invoke]",
+          "bytesPerFrame": 2.4,
+          "totalBytes": 520,
+          "allocCount": 13
+        },
+        {
+          "method": "Inl_UniversalRenderTotal",
+          "bytesPerFrame": 0.9,
+          "totalBytes": 192,
+          "allocCount": 8
+        }
+      ],
+      "topCpuMarkers": [
+        {
+          "marker": "Inl_UniversalRenderPipeline.RenderSingleCameraInternal: PlanarMirrorCam_Glass",
+          "msPerFrame": 0.5994,
+          "calls": 237
+        },
+        {
+          "marker": "UniversalRenderPipeline.RenderSingleCameraInternal: PlanarMirrorCam_Glass",
+          "msPerFrame": 0.1889,
+          "calls": 237
+        },
+        {
+          "marker": "Shadows.PrepareDrawShadows",
+          "msPerFrame": 0.1422,
+          "calls": 3898
+        },
+        {
+          "marker": "Shadows.ExecuteDrawShadows",
+          "msPerFrame": 0.1121,
+          "calls": 3320
+        },
+        {
+          "marker": "BehaviourUpdate",
+          "msPerFrame": 0.1117,
+          "calls": 220
+        },
+        {
+          "marker": "Shadows.ScheduleRenderJobs",
+          "msPerFrame": 0.079,
+          "calls": 3320
+        },
+        {
+          "marker": "Physics.Simulate",
+          "msPerFrame": 0.0514,
+          "calls": 74
+        },
+        {
+          "marker": "Shadows.ExtractShaderPassContext",
+          "msPerFrame": 0.04,
+          "calls": 4428
+        },
+        {
+          "marker": "Inl_Setup Additional Shadows",
+          "msPerFrame": 0.0269,
+          "calls": 677
+        },
+        {
+          "marker": "Game.Runtime.dll!Rendering.PlanarMirror::PlanarMirror.LateUpdate() [Invoke]",
+          "msPerFrame": 0.0227,
+          "calls": 660
+        },
+        {
+          "marker": "Shadows.CullDirectionalShadowCasters",
+          "msPerFrame": 0.0112,
+          "calls": 457
+        },
+        {
+          "marker": "Canvas.BuildBatch",
+          "msPerFrame": 0.0067,
+          "calls": 232
+        },
+        {
+          "marker": "Shadows.CullingCallbacks",
+          "msPerFrame": 0.0067,
+          "calls": 1949
+        },
+        {
+          "marker": "Game.Runtime.dll!Debugging::RuntimeDebugOverlay.OnGUI() [Invoke]",
+          "msPerFrame": 0.001,
+          "calls": 440
+        },
+        {
+          "marker": "Camera.Render",
+          "msPerFrame": 0.0005,
+          "calls": 440
+        }
+      ]
+    },
+    "frameAudit": {
+      "scene": "Assets/Game/Scenes/Game/Store.unity",
+      "meshRenderers": 569,
+      "staticRenderers": 484,
+      "shadowCastersInScene": 501,
+      "lodGroups": 0,
+      "totalSceneTriangles": 14114911,
+      "uniqueMaterials": 56,
+      "hasOcclusionCulling": false,
+      "occlusionDataBytes": 0,
+      "lights": {
+        "baked": 22,
+        "mixed": 1,
+        "realtime": 5,
+        "realtimeShadows": 4
+      },
+      "unityStats": {
+        "drawCalls": 2861,
+        "setPassCalls": 188,
+        "triangles": 1198743,
+        "vertices": 2478430,
+        "staticBatches": 60,
+        "staticBatchedDrawCalls": 2982,
+        "dynamicBatches": 0,
+        "dynamicBatchedDrawCalls": 0,
+        "instancedBatches": 0,
+        "instancedBatchedDrawCalls": 0,
+        "shadowCasters": 2979
+      },
+      "shaders": [
+        {
+          "name": "Very Wild Berries/Sandbox/SemiToon Stylized",
+          "rendererSlots": 746
+        },
+        {
+          "name": "Universal Render Pipeline/Lit",
+          "rendererSlots": 5
+        },
+        {
+          "name": "Universal Render Pipeline/Unlit",
+          "rendererSlots": 3
+        },
+        {
+          "name": "VWB/PlanarMirror",
+          "rendererSlots": 3
+        }
+      ]
+    }
+  },
+  "after": {
+    "release": {
+      "runCount": 3,
+      "gpu": "NVIDIA GeForce RTX 4060",
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12600KF",
+      "ramMb": 32607,
+      "resolution": "1280x720",
+      "unityVersion": "6000.6.0f1",
+      "framesAvg": 2167,
+      "afterAssembliesMs": 135.3,
+      "startupToFirstFrameMs": 2818.1,
+      "sceneLoadMs": 83.3,
+      "avgFps": 154.72,
+      "medianFps": 154.99,
+      "frameMsAvg": 6.463,
+      "frameMsP95": 6.454,
+      "cpuMsAvg": 6.463,
+      "gpuMsAvg": 2.294,
+      "gpuMsP95": 3.145,
+      "gcAllocBytesAvg": 0,
+      "gcAllocCountAvg": 0,
+      "gcGen0": 1,
+      "setPassAvg": 124.1,
+      "setPassMax": 163,
+      "trianglesAvg": 364600.0,
+      "trianglesMax": 587734,
+      "verticesAvg": 737187.0,
+      "peakTotalAllocatedMb": 610.46,
+      "peakTotalReservedMb": 813.73,
+      "peakMonoUsedMb": 8.15,
+      "peakTotalUsedRecorderMb": 618.56,
+      "peakTextureMb": 0.0,
+      "peakMeshMb": 0.0,
+      "peakGfxMb": 0.0,
+      "peakAudioMb": 0.0,
+      "segments": {
+        "exterior_facade": {
+          "avgFps": 154.94,
+          "frameMsAvg": 6.454,
+          "cpuMsAvg": 6.454,
+          "gpuMsAvg": 1.657,
+          "setPassAvg": 130.6,
+          "trianglesAvg": 420483.0,
+          "gcAllocBytesAvg": 0
+        },
+        "sales_hall_desk": {
+          "avgFps": 154.55,
+          "frameMsAvg": 6.47,
+          "cpuMsAvg": 6.471,
+          "gpuMsAvg": 2.545,
+          "setPassAvg": 129.2,
+          "trianglesAvg": 437025.0,
+          "gcAllocBytesAvg": 0
+        },
+        "fitting_rooms_mirrors": {
+          "avgFps": 154.44,
+          "frameMsAvg": 6.475,
+          "cpuMsAvg": 6.475,
+          "gpuMsAvg": 2.831,
+          "setPassAvg": 145.4,
+          "trianglesAvg": 504873.0,
+          "gcAllocBytesAvg": 0
+        },
+        "warehouse_corridor": {
+          "avgFps": 154.93,
+          "frameMsAvg": 6.454,
+          "cpuMsAvg": 6.454,
+          "gpuMsAvg": 2.149,
+          "setPassAvg": 91.2,
+          "trianglesAvg": 96758.0,
+          "gcAllocBytesAvg": 0
+        }
+      },
+      "perRun": [
+        {
+          "label": "release_run_01",
+          "avgFps": 154.53,
+          "gpuMsAvg": 2.43,
+          "gpuMsP95": 3.36,
+          "setPassAvg": 124.1,
+          "trianglesAvg": 364767.0,
+          "startupMs": 2830.8,
+          "sceneLoadMs": 80.8,
+          "peakAllocMb": 634.15,
+          "peakResMb": 814.44
+        },
+        {
+          "label": "release_run_02",
+          "avgFps": 154.8,
+          "gpuMsAvg": 2.211,
+          "gpuMsP95": 2.996,
+          "setPassAvg": 124.1,
+          "trianglesAvg": 364512.0,
+          "startupMs": 2812.5,
+          "sceneLoadMs": 88.3,
+          "peakAllocMb": 589.16,
+          "peakResMb": 812.38
+        },
+        {
+          "label": "release_run_03",
+          "avgFps": 154.81,
+          "gpuMsAvg": 2.241,
+          "gpuMsP95": 3.079,
+          "setPassAvg": 124.1,
+          "trianglesAvg": 364521.0,
+          "startupMs": 2811.1,
+          "sceneLoadMs": 80.8,
+          "peakAllocMb": 608.06,
+          "peakResMb": 814.38
+        }
+      ]
+    },
+    "dev": {
+      "runCount": 2,
+      "gpu": "NVIDIA GeForce RTX 4060",
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12600KF",
+      "ramMb": 32607,
+      "resolution": "1280x720",
+      "unityVersion": "6000.6.0f1",
+      "framesAvg": 2168.0,
+      "afterAssembliesMs": 234.8,
+      "startupToFirstFrameMs": 2858.4,
+      "sceneLoadMs": 97.9,
+      "avgFps": 154.76,
+      "medianFps": 155.0,
+      "frameMsAvg": 6.462,
+      "frameMsP95": 6.456,
+      "cpuMsAvg": 6.462,
+      "gpuMsAvg": 2.47,
+      "gpuMsP95": 3.646,
+      "gcAllocBytesAvg": 529.6,
+      "gcAllocCountAvg": 7.29,
+      "gcGen0": 0,
+      "setPassAvg": 125.1,
+      "setPassMax": 164.0,
+      "trianglesAvg": 365116.0,
+      "trianglesMax": 587736,
+      "verticesAvg": 738247.0,
+      "peakTotalAllocatedMb": 286.72,
+      "peakTotalReservedMb": 819.25,
+      "peakMonoUsedMb": 8.25,
+      "peakTotalUsedRecorderMb": 523.73,
+      "peakTextureMb": 201.01,
+      "peakMeshMb": 24.51,
+      "peakGfxMb": 229.12,
+      "peakAudioMb": 3.78,
+      "segments": {
+        "exterior_facade": {
+          "avgFps": 154.89,
+          "frameMsAvg": 6.456,
+          "cpuMsAvg": 6.456,
+          "gpuMsAvg": 1.741,
+          "setPassAvg": 131.7,
+          "trianglesAvg": 420800.0,
+          "gcAllocBytesAvg": 901.9
+        },
+        "sales_hall_desk": {
+          "avgFps": 154.81,
+          "frameMsAvg": 6.46,
+          "cpuMsAvg": 6.46,
+          "gpuMsAvg": 2.75,
+          "setPassAvg": 130.2,
+          "trianglesAvg": 437681.0,
+          "gcAllocBytesAvg": 338.3
+        },
+        "fitting_rooms_mirrors": {
+          "avgFps": 154.37,
+          "frameMsAvg": 6.478,
+          "cpuMsAvg": 6.478,
+          "gpuMsAvg": 3.211,
+          "setPassAvg": 146.5,
+          "trianglesAvg": 505836.0,
+          "gcAllocBytesAvg": 563.9
+        },
+        "warehouse_corridor": {
+          "avgFps": 154.96,
+          "frameMsAvg": 6.454,
+          "cpuMsAvg": 6.454,
+          "gpuMsAvg": 2.181,
+          "setPassAvg": 92.3,
+          "trianglesAvg": 96850.0,
+          "gcAllocBytesAvg": 314.3
+        }
+      },
+      "perRun": [
+        {
+          "label": "dev_run_01",
+          "avgFps": 154.73,
+          "gpuMsAvg": 2.474,
+          "gpuMsP95": 3.708,
+          "setPassAvg": 125.2,
+          "trianglesAvg": 365252.0,
+          "startupMs": 2873.2,
+          "sceneLoadMs": 94.5,
+          "peakAllocMb": 303.65,
+          "peakResMb": 819.75
+        },
+        {
+          "label": "dev_run_02",
+          "avgFps": 154.79,
+          "gpuMsAvg": 2.466,
+          "gpuMsP95": 3.583,
+          "setPassAvg": 125.1,
+          "trianglesAvg": 364980.0,
+          "startupMs": 2843.5,
+          "sceneLoadMs": 101.3,
+          "peakAllocMb": 269.8,
+          "peakResMb": 818.75
+        }
+      ]
+    },
+    "buildRelease": {
+      "result": "Succeeded",
+      "mode": "release",
+      "compression": "lz4hc",
+      "buildTimeSeconds": 889.76,
+      "summaryTotalSizeBytes": 126722591,
+      "diskTotalSizeBytes": 126722591,
+      "diskTotalSizeMb": 120.85,
+      "totalErrors": 3,
+      "totalWarnings": 7,
+      "fileCount": 130,
+      "topFiles": [
+        {
+          "path": "UnityPlayer.dll",
+          "bytes": 38669232,
+          "mb": 36.88
+        },
+        {
+          "path": "Very Wild Berries_Data/data.unity3d",
+          "bytes": 24449806,
+          "mb": 23.32
+        },
+        {
+          "path": "Very Wild Berries_Data/sharedassets0.resource",
+          "bytes": 22610944,
+          "mb": 21.56
+        },
+        {
+          "path": "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+          "bytes": 7834544,
+          "mb": 7.47
+        },
+        {
+          "path": "Very Wild Berries_Data/Resources/unity default resources",
+          "bytes": 5919584,
+          "mb": 5.65
+        },
+        {
+          "path": "D3D12/D3D12Core.dll",
+          "bytes": 4725304,
+          "mb": 4.51
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/mscorlib.dll",
+          "bytes": 2649088,
+          "mb": 2.53
+        },
+        {
+          "path": "UnityCrashHandler64.exe",
+          "bytes": 1772976,
+          "mb": 1.69
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/UnityEngine.UIElementsModule.dll",
+          "bytes": 1558016,
+          "mb": 1.49
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/System.Xml.dll",
+          "bytes": 1490432,
+          "mb": 1.42
+        },
+        {
+          "path": "dstoragecore.dll",
+          "bytes": 1482784,
+          "mb": 1.41
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/System.dll",
+          "bytes": 1216000,
+          "mb": 1.16
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/Unity.InputSystem.dll",
+          "bytes": 1092096,
+          "mb": 1.04
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll",
+          "bytes": 1077248,
+          "mb": 1.03
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/UnityEngine.CoreModule.dll",
+          "bytes": 867328,
+          "mb": 0.83
+        }
+      ],
+      "packedByType": [
+        {
+          "type": "Texture2D",
+          "count": 231,
+          "bytes": 46682381,
+          "mb": 44.52
+        },
+        {
+          "type": "AudioClip",
+          "count": 82,
+          "bytes": 22665624,
+          "mb": 21.62
+        },
+        {
+          "type": "Mesh",
+          "count": 237,
+          "bytes": 21202952,
+          "mb": 20.22
+        },
+        {
+          "type": "Shader",
+          "count": 90,
+          "bytes": 8926520,
+          "mb": 8.51
+        },
+        {
+          "type": "Cubemap",
+          "count": 6,
+          "bytes": 1836036,
+          "mb": 1.75
+        },
+        {
+          "type": "AnimationClip",
+          "count": 37,
+          "bytes": 641784,
+          "mb": 0.61
+        },
+        {
+          "type": "Object",
+          "count": 3,
+          "bytes": 563496,
+          "mb": 0.54
+        },
+        {
+          "type": "MonoScript",
+          "count": 2878,
+          "bytes": 353756,
+          "mb": 0.34
+        },
+        {
+          "type": "Font",
+          "count": 1,
+          "bytes": 352462,
+          "mb": 0.34
+        },
+        {
+          "type": "ComputeShader",
+          "count": 33,
+          "bytes": 327084,
+          "mb": 0.31
+        },
+        {
+          "type": "MonoBehaviour",
+          "count": 1401,
+          "bytes": 326960,
+          "mb": 0.31
+        },
+        {
+          "type": "LightProbes",
+          "count": 1,
+          "bytes": 210045,
+          "mb": 0.2
+        },
+        {
+          "type": "GameObject",
+          "count": 2275,
+          "bytes": 139301,
+          "mb": 0.13
+        },
+        {
+          "type": "MeshRenderer",
+          "count": 709,
+          "bytes": 125824,
+          "mb": 0.12
+        },
+        {
+          "type": "Transform",
+          "count": 1474,
+          "bytes": 117296,
+          "mb": 0.11
+        },
+        {
+          "type": "Material",
+          "count": 130,
+          "bytes": 108604,
+          "mb": 0.1
+        },
+        {
+          "type": "ParticleSystem",
+          "count": 14,
+          "bytes": 102872,
+          "mb": 0.1
+        },
+        {
+          "type": "RectTransform",
+          "count": 801,
+          "bytes": 95952,
+          "mb": 0.09
+        },
+        {
+          "type": "NavMeshData",
+          "count": 1,
+          "bytes": 89432,
+          "mb": 0.09
+        },
+        {
+          "type": "VisualEffectAsset",
+          "count": 8,
+          "bytes": 31008,
+          "mb": 0.03
+        }
+      ],
+      "topPackedAssets": [
+        {
+          "path": "Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader",
+          "type": "Shader",
+          "bytes": 6255760,
+          "mb": 5.97
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/WM_1.wav",
+          "type": "AudioClip",
+          "bytes": 5845336,
+          "mb": 5.57
+        },
+        {
+          "path": "Assets/Game/Scenes/Game/Store/Lightmap-0_comp_light.exr",
+          "type": "Texture2D",
+          "bytes": 5592596,
+          "mb": 5.33
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/Lezginka_-_Original_72502070.mp3",
+          "type": "AudioClip",
+          "bytes": 5055568,
+          "mb": 4.82
+        },
+        {
+          "path": "Assets/Game/Audio/MemoryLab/Resources/MemoryLab/BoxesRGBA32.png",
+          "type": "Texture2D",
+          "bytes": 4194452,
+          "mb": 4
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/свет.mp3",
+          "type": "AudioClip",
+          "bytes": 2826588,
+          "mb": 2.7
+        },
+        {
+          "path": "Built-in Texture2D: Splash Screen Unity Logo",
+          "type": "Texture2D",
+          "bytes": 2796408,
+          "mb": 2.67
+        },
+        {
+          "path": "Assets/Game/Scenes/Game/Store/Lightmap-0_comp_shadowmask.png",
+          "type": "Texture2D",
+          "bytes": 2796370,
+          "mb": 2.67
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 3",
+          "type": "Mesh",
+          "bytes": 2556320,
+          "mb": 2.44
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 4",
+          "type": "Mesh",
+          "bytes": 2545760,
+          "mb": 2.43
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Receiving_Floor_English.png",
+          "type": "Texture2D",
+          "bytes": 2534112,
+          "mb": 2.42
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Receiving_Floor.png",
+          "type": "Texture2D",
+          "bytes": 2534104,
+          "mb": 2.42
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 5",
+          "type": "Mesh",
+          "bytes": 2356720,
+          "mb": 2.25
+        },
+        {
+          "path": "Assets/Game/Scenes/Game/Store.unity",
+          "type": "MonoBehaviour",
+          "bytes": 2168620,
+          "mb": 2.07
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Banner_Pickup_English.png",
+          "type": "Texture2D",
+          "bytes": 2045966,
+          "mb": 1.95
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Banner_Pickup.png",
+          "type": "Texture2D",
+          "bytes": 2045958,
+          "mb": 1.95
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Banner_Brand.png",
+          "type": "Texture2D",
+          "bytes": 2045954,
+          "mb": 1.95
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 8",
+          "type": "Mesh",
+          "bytes": 1785532,
+          "mb": 1.7
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 7",
+          "type": "Mesh",
+          "bytes": 1781864,
+          "mb": 1.7
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 9",
+          "type": "Mesh",
+          "bytes": 1771000,
+          "mb": 1.69
+        },
+        {
+          "path": "Assets/ThirdParty/Fantasy Skybox FREE/Cubemaps/Classic/FS000_Day_04_Sunless.png",
+          "type": "Cubemap",
+          "bytes": 1573100,
+          "mb": 1.5
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/ваня проектная песня вшэ.mp3",
+          "type": "AudioClip",
+          "bytes": 1543108,
+          "mb": 1.47
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/центр.mp3",
+          "type": "AudioClip",
+          "bytes": 1482912,
+          "mb": 1.41
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreSurfaces/Textures/Store_Linoleum_Rolls.png",
+          "type": "Texture2D",
+          "bytes": 1398288,
+          "mb": 1.33
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Models/City/fbx (unity)/citybits_texture.png",
+          "type": "Texture2D",
+          "bytes": 1398284,
+          "mb": 1.33
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/улица, хоженная сотни раз.mp3",
+          "type": "AudioClip",
+          "bytes": 1162436,
+          "mb": 1.11
+        },
+        {
+          "path": "Assets/ThirdParty/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "type": "Texture2D",
+          "bytes": 1078508,
+          "mb": 1.03
+        },
+        {
+          "path": "Assets/Game/Audio/MemoryLab/Resources/MemoryLab/BoxesBC3.png",
+          "type": "Texture2D",
+          "bytes": 1048720,
+          "mb": 1
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/окраины.mp3",
+          "type": "AudioClip",
+          "bytes": 990084,
+          "mb": 0.94
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Fitting_Rooms_English.png",
+          "type": "Texture2D",
+          "bytes": 892385,
+          "mb": 0.85
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Fitting_Rooms.png",
+          "type": "Texture2D",
+          "bytes": 892377,
+          "mb": 0.85
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Ambiences/Room.wav",
+          "type": "AudioClip",
+          "bytes": 889496,
+          "mb": 0.85
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/метро.mp3",
+          "type": "AudioClip",
+          "bytes": 889248,
+          "mb": 0.85
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/самый криминальный район.mp3",
+          "type": "AudioClip",
+          "bytes": 881476,
+          "mb": 0.84
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Fitting_Notice_English.png",
+          "type": "Texture2D",
+          "bytes": 872276,
+          "mb": 0.83
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Fitting_Notice.png",
+          "type": "Texture2D",
+          "bytes": 872268,
+          "mb": 0.83
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Row_D.png",
+          "type": "Texture2D",
+          "bytes": 589957,
+          "mb": 0.56
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Row_C.png",
+          "type": "Texture2D",
+          "bytes": 589957,
+          "mb": 0.56
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Row_A.png",
+          "type": "Texture2D",
+          "bytes": 589957,
+          "mb": 0.56
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Row_B.png",
+          "type": "Texture2D",
+          "bytes": 589957,
+          "mb": 0.56
+        }
+      ]
+    },
+    "buildDev": {
+      "result": "Succeeded",
+      "mode": "dev",
+      "compression": "lz4hc",
+      "buildTimeSeconds": 81.22,
+      "summaryTotalSizeBytes": 195148072,
+      "diskTotalSizeBytes": 195148072,
+      "diskTotalSizeMb": 186.11,
+      "totalErrors": 0,
+      "totalWarnings": 6,
+      "fileCount": 186,
+      "topFiles": [
+        {
+          "path": "UnityPlayer.dll",
+          "bytes": 91080616,
+          "mb": 86.86
+        },
+        {
+          "path": "Very Wild Berries_Data/data.unity3d",
+          "bytes": 24449806,
+          "mb": 23.32
+        },
+        {
+          "path": "Very Wild Berries_Data/sharedassets0.resource",
+          "bytes": 22610944,
+          "mb": 21.56
+        },
+        {
+          "path": "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+          "bytes": 7834536,
+          "mb": 7.47
+        },
+        {
+          "path": "Very Wild Berries_Data/Resources/unity default resources",
+          "bytes": 5919584,
+          "mb": 5.65
+        },
+        {
+          "path": "D3D12/d3d12SDKLayers.dll",
+          "bytes": 4930104,
+          "mb": 4.7
+        },
+        {
+          "path": "D3D12/D3D12Core.dll",
+          "bytes": 4725304,
+          "mb": 4.51
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/mscorlib.dll",
+          "bytes": 2717184,
+          "mb": 2.59
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/UnityEngine.UIElementsModule.dll",
+          "bytes": 2520576,
+          "mb": 2.4
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/UnityEngine.CoreModule.dll",
+          "bytes": 2014720,
+          "mb": 1.92
+        },
+        {
+          "path": "UnityCrashHandler64.exe",
+          "bytes": 1843120,
+          "mb": 1.76
+        },
+        {
+          "path": "Very Wild Berries_Data/Plugins/x86_64/lib_burst_generated.pdb",
+          "bytes": 1654784,
+          "mb": 1.58
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/System.Xml.dll",
+          "bytes": 1559552,
+          "mb": 1.49
+        },
+        {
+          "path": "dstoragecore.dll",
+          "bytes": 1482784,
+          "mb": 1.41
+        },
+        {
+          "path": "Very Wild Berries_Data/Managed/System.dll",
+          "bytes": 1290752,
+          "mb": 1.23
+        }
+      ],
+      "packedByType": [
+        {
+          "type": "Texture2D",
+          "count": 231,
+          "bytes": 46682381,
+          "mb": 44.52
+        },
+        {
+          "type": "AudioClip",
+          "count": 82,
+          "bytes": 22665624,
+          "mb": 21.62
+        },
+        {
+          "type": "Mesh",
+          "count": 237,
+          "bytes": 21202952,
+          "mb": 20.22
+        },
+        {
+          "type": "Shader",
+          "count": 90,
+          "bytes": 8926520,
+          "mb": 8.51
+        },
+        {
+          "type": "Cubemap",
+          "count": 6,
+          "bytes": 1836036,
+          "mb": 1.75
+        },
+        {
+          "type": "AnimationClip",
+          "count": 37,
+          "bytes": 641784,
+          "mb": 0.61
+        },
+        {
+          "type": "Object",
+          "count": 3,
+          "bytes": 563496,
+          "mb": 0.54
+        },
+        {
+          "type": "MonoScript",
+          "count": 2878,
+          "bytes": 353756,
+          "mb": 0.34
+        },
+        {
+          "type": "Font",
+          "count": 1,
+          "bytes": 352462,
+          "mb": 0.34
+        },
+        {
+          "type": "ComputeShader",
+          "count": 33,
+          "bytes": 327084,
+          "mb": 0.31
+        },
+        {
+          "type": "MonoBehaviour",
+          "count": 1401,
+          "bytes": 326960,
+          "mb": 0.31
+        },
+        {
+          "type": "LightProbes",
+          "count": 1,
+          "bytes": 210045,
+          "mb": 0.2
+        },
+        {
+          "type": "GameObject",
+          "count": 2275,
+          "bytes": 139301,
+          "mb": 0.13
+        },
+        {
+          "type": "MeshRenderer",
+          "count": 709,
+          "bytes": 125824,
+          "mb": 0.12
+        },
+        {
+          "type": "Transform",
+          "count": 1474,
+          "bytes": 117296,
+          "mb": 0.11
+        },
+        {
+          "type": "Material",
+          "count": 130,
+          "bytes": 108604,
+          "mb": 0.1
+        },
+        {
+          "type": "ParticleSystem",
+          "count": 14,
+          "bytes": 102872,
+          "mb": 0.1
+        },
+        {
+          "type": "RectTransform",
+          "count": 801,
+          "bytes": 95952,
+          "mb": 0.09
+        },
+        {
+          "type": "NavMeshData",
+          "count": 1,
+          "bytes": 89432,
+          "mb": 0.09
+        },
+        {
+          "type": "VisualEffectAsset",
+          "count": 8,
+          "bytes": 31008,
+          "mb": 0.03
+        }
+      ],
+      "topPackedAssets": [
+        {
+          "path": "Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader",
+          "type": "Shader",
+          "bytes": 6255760,
+          "mb": 5.97
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/WM_1.wav",
+          "type": "AudioClip",
+          "bytes": 5845336,
+          "mb": 5.57
+        },
+        {
+          "path": "Assets/Game/Scenes/Game/Store/Lightmap-0_comp_light.exr",
+          "type": "Texture2D",
+          "bytes": 5592596,
+          "mb": 5.33
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/Lezginka_-_Original_72502070.mp3",
+          "type": "AudioClip",
+          "bytes": 5055568,
+          "mb": 4.82
+        },
+        {
+          "path": "Assets/Game/Audio/MemoryLab/Resources/MemoryLab/BoxesRGBA32.png",
+          "type": "Texture2D",
+          "bytes": 4194452,
+          "mb": 4
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/свет.mp3",
+          "type": "AudioClip",
+          "bytes": 2826588,
+          "mb": 2.7
+        },
+        {
+          "path": "Built-in Texture2D: Splash Screen Unity Logo",
+          "type": "Texture2D",
+          "bytes": 2796408,
+          "mb": 2.67
+        },
+        {
+          "path": "Assets/Game/Scenes/Game/Store/Lightmap-0_comp_shadowmask.png",
+          "type": "Texture2D",
+          "bytes": 2796370,
+          "mb": 2.67
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 3",
+          "type": "Mesh",
+          "bytes": 2556320,
+          "mb": 2.44
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 4",
+          "type": "Mesh",
+          "bytes": 2545760,
+          "mb": 2.43
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Receiving_Floor_English.png",
+          "type": "Texture2D",
+          "bytes": 2534112,
+          "mb": 2.42
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Receiving_Floor.png",
+          "type": "Texture2D",
+          "bytes": 2534104,
+          "mb": 2.42
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 5",
+          "type": "Mesh",
+          "bytes": 2356720,
+          "mb": 2.25
+        },
+        {
+          "path": "Assets/Game/Scenes/Game/Store.unity",
+          "type": "MonoBehaviour",
+          "bytes": 2168620,
+          "mb": 2.07
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Banner_Pickup_English.png",
+          "type": "Texture2D",
+          "bytes": 2045966,
+          "mb": 1.95
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Banner_Pickup.png",
+          "type": "Texture2D",
+          "bytes": 2045958,
+          "mb": 1.95
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Banner_Brand.png",
+          "type": "Texture2D",
+          "bytes": 2045954,
+          "mb": 1.95
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 8",
+          "type": "Mesh",
+          "bytes": 1785532,
+          "mb": 1.7
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 7",
+          "type": "Mesh",
+          "bytes": 1781864,
+          "mb": 1.7
+        },
+        {
+          "path": "Built-in Mesh: Combined Mesh (root: scene) 9",
+          "type": "Mesh",
+          "bytes": 1771000,
+          "mb": 1.69
+        },
+        {
+          "path": "Assets/ThirdParty/Fantasy Skybox FREE/Cubemaps/Classic/FS000_Day_04_Sunless.png",
+          "type": "Cubemap",
+          "bytes": 1573100,
+          "mb": 1.5
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/ваня проектная песня вшэ.mp3",
+          "type": "AudioClip",
+          "bytes": 1543108,
+          "mb": 1.47
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/центр.mp3",
+          "type": "AudioClip",
+          "bytes": 1482912,
+          "mb": 1.41
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreSurfaces/Textures/Store_Linoleum_Rolls.png",
+          "type": "Texture2D",
+          "bytes": 1398288,
+          "mb": 1.33
+        },
+        {
+          "path": "Assets/Game/Shared/Art/Models/City/fbx (unity)/citybits_texture.png",
+          "type": "Texture2D",
+          "bytes": 1398284,
+          "mb": 1.33
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/улица, хоженная сотни раз.mp3",
+          "type": "AudioClip",
+          "bytes": 1162436,
+          "mb": 1.11
+        },
+        {
+          "path": "Assets/ThirdParty/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+          "type": "Texture2D",
+          "bytes": 1078508,
+          "mb": 1.03
+        },
+        {
+          "path": "Assets/Game/Audio/MemoryLab/Resources/MemoryLab/BoxesBC3.png",
+          "type": "Texture2D",
+          "bytes": 1048720,
+          "mb": 1
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/окраины.mp3",
+          "type": "AudioClip",
+          "bytes": 990084,
+          "mb": 0.94
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Fitting_Rooms_English.png",
+          "type": "Texture2D",
+          "bytes": 892385,
+          "mb": 0.85
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Fitting_Rooms.png",
+          "type": "Texture2D",
+          "bytes": 892377,
+          "mb": 0.85
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Ambiences/Room.wav",
+          "type": "AudioClip",
+          "bytes": 889496,
+          "mb": 0.85
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/метро.mp3",
+          "type": "AudioClip",
+          "bytes": 889248,
+          "mb": 0.85
+        },
+        {
+          "path": "Assets/Game/Audio/Content/Clips/Music/самый криминальный район.mp3",
+          "type": "AudioClip",
+          "bytes": 881476,
+          "mb": 0.84
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Fitting_Notice_English.png",
+          "type": "Texture2D",
+          "bytes": 872276,
+          "mb": 0.83
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Fitting_Notice.png",
+          "type": "Texture2D",
+          "bytes": 872268,
+          "mb": 0.83
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Row_D.png",
+          "type": "Texture2D",
+          "bytes": 589957,
+          "mb": 0.56
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Row_C.png",
+          "type": "Texture2D",
+          "bytes": 589957,
+          "mb": 0.56
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Row_A.png",
+          "type": "Texture2D",
+          "bytes": 589957,
+          "mb": 0.56
+        },
+        {
+          "path": "Assets/Game/World/Art/StoreWayfinding/Textures/Row_B.png",
+          "type": "Texture2D",
+          "bytes": 589957,
+          "mb": 0.56
+        }
+      ]
+    },
+    "profilerHotspots": {
+      "totalFramesInProfile": 2000,
+      "framesScanned": 220,
+      "avgActiveCpuMs": 2.795,
+      "avgWaitMs": 3.657,
+      "topGcAllocSources": [
+        {
+          "method": "Game.Runtime.dll!Debugging::CourseworkBenchmarkRunner.RunBenchmarkCoroutine() [Coroutine: MoveNext] [Invoke]",
+          "bytesPerFrame": 367,
+          "totalBytes": 80740,
+          "allocCount": 38
+        },
+        {
+          "method": "UnityEngine.CoreModule.dll!::UpdateFunction.Invoke() [Invoke]",
+          "bytesPerFrame": 96.1,
+          "totalBytes": 21144,
+          "allocCount": 881
+        },
+        {
+          "method": "Game.Runtime.dll!::PlayerLookDetector.Update() [Invoke]",
+          "bytesPerFrame": 47.1,
+          "totalBytes": 10368,
+          "allocCount": 81
+        },
+        {
+          "method": "UnityEngine.InputModule.dll!UnityEngineInternal.Input::NativeInputSystem.NotifyBeforeUpdate() [Invoke]",
+          "bytesPerFrame": 39.7,
+          "totalBytes": 8738,
+          "allocCount": 514
+        },
+        {
+          "method": "Inl_NRPRGComp_SetupContextData",
+          "bytesPerFrame": 11,
+          "totalBytes": 2416,
+          "allocCount": 4
+        },
+        {
+          "method": "Game.Runtime.dll!::PlayerInteract.Update() [Invoke]",
+          "bytesPerFrame": 8.3,
+          "totalBytes": 1824,
+          "allocCount": 14
+        },
+        {
+          "method": "Inl_NRPRGComp_ExecuteInitializeResources",
+          "bytesPerFrame": 4.7,
+          "totalBytes": 1028,
+          "allocCount": 16
+        },
+        {
+          "method": "Game.Runtime.dll!::CrosshairUI.Update() [Invoke]",
+          "bytesPerFrame": 3.1,
+          "totalBytes": 672,
+          "allocCount": 5
+        }
+      ],
+      "topCpuMarkers": [
+        {
+          "marker": "Inl_UniversalRenderPipeline.RenderSingleCameraInternal: PlanarMirrorCam_Glass",
+          "msPerFrame": 0.4047,
+          "calls": 173
+        },
+        {
+          "marker": "BehaviourUpdate",
+          "msPerFrame": 0.1022,
+          "calls": 220
+        },
+        {
+          "marker": "UniversalRenderPipeline.RenderSingleCameraInternal: PlanarMirrorCam_Glass",
+          "msPerFrame": 0.084,
+          "calls": 173
+        },
+        {
+          "marker": "Shadows.PrepareDrawShadows",
+          "msPerFrame": 0.0601,
+          "calls": 1526
+        },
+        {
+          "marker": "Physics.Simulate",
+          "msPerFrame": 0.0526,
+          "calls": 74
+        },
+        {
+          "marker": "Shadows.ExecuteDrawShadows",
+          "msPerFrame": 0.0309,
+          "calls": 983
+        },
+        {
+          "marker": "Shadows.ScheduleRenderJobs",
+          "msPerFrame": 0.0215,
+          "calls": 983
+        },
+        {
+          "marker": "Inl_Setup Additional Shadows",
+          "msPerFrame": 0.0196,
+          "calls": 613
+        },
+        {
+          "marker": "Game.Runtime.dll!Rendering.PlanarMirror::PlanarMirror.LateUpdate() [Invoke]",
+          "msPerFrame": 0.0143,
+          "calls": 660
+        },
+        {
+          "marker": "Shadows.ExtractShaderPassContext",
+          "msPerFrame": 0.0101,
+          "calls": 1053
+        },
+        {
+          "marker": "Canvas.BuildBatch",
+          "msPerFrame": 0.0067,
+          "calls": 231
+        },
+        {
+          "marker": "Shadows.CullDirectionalShadowCasters",
+          "msPerFrame": 0.0059,
+          "calls": 220
+        },
+        {
+          "marker": "Shadows.CullingCallbacks",
+          "msPerFrame": 0.0027,
+          "calls": 763
+        },
+        {
+          "marker": "Camera.Render",
+          "msPerFrame": 0.0005,
+          "calls": 440
+        }
+      ]
+    },
+    "frameAudit": {
+      "scene": "Assets/Game/Scenes/Game/Store.unity",
+      "meshRenderers": 613,
+      "staticRenderers": 526,
+      "shadowCastersInScene": 393,
+      "lodGroups": 162,
+      "totalSceneTriangles": 256727,
+      "uniqueMaterials": 58,
+      "hasOcclusionCulling": true,
+      "occlusionDataBytes": 557072,
+      "lights": {
+        "baked": 22,
+        "mixed": 1,
+        "realtime": 5,
+        "realtimeShadows": 4
+      },
+      "unityStats": {
+        "drawCalls": 2184,
+        "setPassCalls": 138,
+        "triangles": 837682,
+        "vertices": 1687671,
+        "staticBatches": 45,
+        "staticBatchedDrawCalls": 1964,
+        "dynamicBatches": 0,
+        "dynamicBatchedDrawCalls": 0,
+        "instancedBatches": 0,
+        "instancedBatchedDrawCalls": 0,
+        "shadowCasters": 2210
+      },
+      "shaders": [
+        {
+          "name": "Very Wild Berries/Sandbox/SemiToon Stylized",
+          "rendererSlots": 918
+        },
+        {
+          "name": "Universal Render Pipeline/Lit",
+          "rendererSlots": 3
+        },
+        {
+          "name": "VWB/PlanarMirror",
+          "rendererSlots": 3
+        },
+        {
+          "name": "Universal Render Pipeline/Unlit",
+          "rendererSlots": 3
+        }
+      ]
+    }
+  }
+}
