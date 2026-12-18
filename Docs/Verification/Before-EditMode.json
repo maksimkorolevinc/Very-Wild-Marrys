@@ -1,0 +1,76 @@
+{
+  "status": "completed",
+  "duration": 0.28,
+  "summary": {
+    "total": 9,
+    "passed": 7,
+    "failed": 2,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "ArchitectureRegressionTests.CustomerPrefab_HasExplicitPhoneAndLifetimeWiring",
+      "Status": "Passed",
+      "Duration": 0.0584083,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ArchitectureRegressionTests.CustomerPrefab_UsesNavigationStrategy_NotCrowdAvoidanceMonoBehaviour",
+      "Status": "Passed",
+      "Duration": 0.0009203,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ArchitectureRegressionTests.MigratedPickupPrefabs_ExposeHoldableCapability",
+      "Status": "Passed",
+      "Duration": 0.0290197,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ArchitectureRegressionTests.OrderBoxPrefab_ExposesScanCapability",
+      "Status": "Passed",
+      "Duration": 0.0007926,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.CameraIndicator_NormalizesOversizedIndicatorGraphic",
+      "Status": "Passed",
+      "Duration": 0.0095954,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.PlayerStress_UpdatesFillAndColorFromCurrentPercent",
+      "Status": "Failed",
+      "Duration": 0.012492,
+      "Message": "System.Reflection.TargetInvocationException : Exception has been thrown by the target of an invocation.\r\n  ----> System.NullReferenceException : Object reference not set to an instance of an object",
+      "StackTrace": "  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 \r\n  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 \r\n  at UIRuntimeBehaviourTests.InvokePrivateMethod (System.Object target, System.String methodName) [0x0004f] in C:\\Projects\\Very Wild Berries\\Assets\\Scripts\\Editor\\Tests\\UIRuntimeBehaviourTests.cs:170 \r\n  at UIRuntimeBehaviourTests.PlayerStress_UpdatesFillAndColorFromCurrentPercent () [0x000a2] in C:\\Projects\\Very Wild Berries\\Assets\\Scripts\\Editor\\Tests\\UIRuntimeBehaviourTests.cs:92 \r\n  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)\r\n  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 \r\n--NullReferenceException\r\n  at PlayerStress.ResetStress () [0x00000] in C:\\Projects\\Very Wild Berries\\Assets\\Scripts\\Player\\PlayerStress.cs:141 \r\n  at PlayerStress.Start () [0x00006] in C:\\Projects\\Very Wild Berries\\Assets\\Scripts\\Player\\PlayerStress.cs:126 \r\n  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)\r\n  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 "
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.PlayerStress_UsesRectWidthForStressBar",
+      "Status": "Failed",
+      "Duration": 0.0018067,
+      "Message": "System.Reflection.TargetInvocationException : Exception has been thrown by the target of an invocation.\r\n  ----> System.NullReferenceException : Object reference not set to an instance of an object",
+      "StackTrace": "  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 \r\n  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 \r\n  at UIRuntimeBehaviourTests.InvokePrivateMethod (System.Object target, System.String methodName) [0x0004f] in C:\\Projects\\Very Wild Berries\\Assets\\Scripts\\Editor\\Tests\\UIRuntimeBehaviourTests.cs:170 \r\n  at UIRuntimeBehaviourTests.PlayerStress_UsesRectWidthForStressBar () [0x00049] in C:\\Projects\\Very Wild Berries\\Assets\\Scripts\\Editor\\Tests\\UIRuntimeBehaviourTests.cs:63 \r\n  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)\r\n  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 \r\n--NullReferenceException\r\n  at PlayerStress.ResetStress () [0x00000] in C:\\Projects\\Very Wild Berries\\Assets\\Scripts\\Player\\PlayerStress.cs:141 \r\n  at PlayerStress.Start () [0x00006] in C:\\Projects\\Very Wild Berries\\Assets\\Scripts\\Player\\PlayerStress.cs:126 \r\n  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)\r\n  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 "
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.ReputationView_UsesRectHeightForVerticalBar",
+      "Status": "Passed",
+      "Duration": 0.0040975,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.ShowMainUI_RevealsGameplayCanvasGroup",
+      "Status": "Passed",
+      "Duration": 0.0132914,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

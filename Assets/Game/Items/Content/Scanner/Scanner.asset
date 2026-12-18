@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 323b45a4586c49e9b65fb5701fb6c185, type: 3}
+  m_Name: Scanner
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: scanner
+  displayName:
+    russian: "\u0421\u043A\u0430\u043D\u0435\u0440"
+    english: Scanner
+  icon: {fileID: 0}
+  worldPrefab: {fileID: 5523277450132696662, guid: fd354e0b806e68845ade465beb87b413, type: 3}
+  equippedPrefab: {fileID: 8072906740118352453, guid: 355f90c96a2d43e4e904d86fbb55ada4, type: 3}
+  occupancy: 0
+  consumedOnActivation: 0
+  dropOnCompletion: 0
+  allowParallelCopies: 0
+  resource: {fileID: 0}
+  resourceCost: 0
+  conduct: {fileID: 0}

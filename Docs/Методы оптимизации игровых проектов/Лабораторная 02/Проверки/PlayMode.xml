@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="12" result="Passed" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-17 18:38:58Z" end-time="2026-11-17 18:39:12Z" duration="14,5655754">
+  <test-suite type="TestSuite" id="1090" name="Very Wild Berries" fullname="Very Wild Berries" runstate="Runnable" testcasecount="69" result="Passed" start-time="2026-11-17 18:38:58Z" end-time="2026-11-17 18:39:12Z" duration="14.565575" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1086" name="Game.PlayModeTests.dll" fullname="C:/Projects/Very Wild Berries/Temp/Lab02Project/Library/ScriptAssemblies/Game.PlayModeTests.dll" runstate="Runnable" testcasecount="69" result="Passed" start-time="2026-11-17 18:38:58Z" end-time="2026-11-17 18:39:12Z" duration="14.555922" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="48860" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1057" name="ItemRuntimePlayModeTests" fullname="ItemRuntimePlayModeTests" classname="ItemRuntimePlayModeTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-11-17 18:38:58Z" end-time="2026-11-17 18:39:12Z" duration="14.553280" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1068" name="ActorPoseBindingsMatchTheirRealControllers" fullname="ItemRuntimePlayModeTests.ActorPoseBindingsMatchTheirRealControllers" methodname="ActorPoseBindingsMatchTheirRealControllers" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="2059424074" result="Passed" start-time="2026-11-17 18:38:58Z" end-time="2026-11-17 18:39:00Z" duration="2.557055" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 9,9s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 24,2s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Orders] CREATE order #60. Total=1
+[VWM:Orders] REGISTER order #60.
+[VWM:DebugAction] Debug order #60 created at (-18.79, 1.08, -25.42) | registered=True.
+[VWM:DebugAction] Prepared registered customer order #60.
+[VWM:ActorSpawn] Unsafe spawn (18.54, 1.68, -52.38) shifted to (20.79, 0.48, -48.48) (distance 4,66m).
+[VWM:ActorSpawn] DEBUG SPAWN 'Default Customer' at (-18.79, 1.08, -26.82) (requested (-18.79, 1.08, -26.82)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Default Customer' spawned near player. prepareDependencies=True.
+[VWM:Orders] ASSIGN order #60 -> actor=78832175b7704c7fb2d52896a1749b3e.
+[VWM:ActorFSM] Default Customer (78832175b7704c7fb2d52896a1749b3e): <none> -> OrderCustomerQueueingState
+[VWM:ActorSpawn] Unsafe spawn (-18.79, 3.01, -26.82) shifted to (-20.09, 1.08, -26.07) (distance 2,44m).
+[VWM:ActorSpawn] Unsafe spawn (18.54, 1.68, -52.38) shifted to (20.79, 0.48, -48.48) (distance 4,66m).
+[VWM:ActorSpawn] DEBUG SPAWN 'Pig' at (-20.09, 1.08, -26.07) (requested (-20.09, 1.08, -26.07)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Pig' spawned near player. prepareDependencies=True.
+[VWM:ActorFSM] Pig (30f2bc39c01c427f9d5b884939d23ed7): <none> -> PigActivityState
+[VWM:ActorSpawn] Unsafe spawn (-18.79, 3.00, -26.82) shifted to (-18.79, 1.08, -23.82) (distance 3,56m).
+[VWM:ActorSpawn] Unsafe spawn (18.54, 1.68, -52.38) shifted to (20.79, 0.48, -48.48) (distance 4,66m).
+[VWM:ActorSpawn] DEBUG SPAWN 'Thief' at (-18.79, 1.08, -23.82) (requested (-18.79, 1.08, -23.82)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Thief' spawned near player. prepareDependencies=True.
+[VWM:Thief] actor=fa65f32fa86d447598c7b23b71b749be reserved box target at (-18.54, 1.47, -25.35).
+[VWM:ActorFSM] Thief (fa65f32fa86d447598c7b23b71b749be): <none> -> ThiefSneakingState
+[VWM:ActorFSM] Thief (fa65f32fa86d447598c7b23b71b749be): ThiefSneakingState -> ThiefGrabbingState
+[VWM:ActorRoute] Thief (fa65f32fa86d447598c7b23b71b749be) escaping to (20.79, 0.48, -48.48).
+[VWM:ActorFSM] Thief (fa65f32fa86d447598c7b23b71b749be): ThiefGrabbingState -> ThiefEscapingState
+[VWM:Orders] RELEASE order #60; it is Registered again.
+[VWM:DebugAction] Destroy all Actors requested: 3.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1067" name="AllActorPrefabsCanSpawnWithTheirCapabilities" fullname="ItemRuntimePlayModeTests.AllActorPrefabsCanSpawnWithTheirCapabilities" methodname="AllActorPrefabsCanSpawnWithTheirCapabilities" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="1042622993" result="Passed" start-time="2026-11-17 18:39:00Z" end-time="2026-11-17 18:39:01Z" duration="0.405857" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 6,8s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 27,7s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Orders] CREATE order #21. Total=1
+[VWM:Orders] REGISTER order #21.
+[VWM:DebugAction] Debug order #21 created at (-18.79, 1.08, -25.42) | registered=True.
+[VWM:DebugAction] Prepared registered customer order #21.
+[VWM:ActorSpawn] Unsafe spawn (18.54, 1.68, -52.38) shifted to (20.79, 0.48, -48.48) (distance 4,66m).
+[VWM:ActorSpawn] DEBUG SPAWN 'Default Customer' at (-18.79, 1.08, -26.82) (requested (-18.79, 1.08, -26.82)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Default Customer' spawned near player. prepareDependencies=True.
+[VWM:Orders] ASSIGN order #21 -> actor=6498c0cfc3554c34b7383fe0187dfd63.
+[VWM:ActorFSM] Default Customer (6498c0cfc3554c34b7383fe0187dfd63): <none> -> OrderCustomerQueueingState
+[VWM:ActorSpawn] Unsafe spawn (-18.79, 3.02, -26.82) shifted to (-20.09, 1.08, -26.07) (distance 2,46m).
+[VWM:ActorSpawn] Unsafe spawn (18.54, 1.68, -52.38) shifted to (20.79, 0.48, -48.48) (distance 4,66m).
+[VWM:ActorSpawn] DEBUG SPAWN 'Pig' at (-20.09, 1.08, -26.07) (requested (-20.09, 1.08, -26.07)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Pig' spawned near player. prepareDependencies=True.
+[VWM:ActorFSM] Pig (c0ba36494d8c499aa42bdce9cb6574d0): <none> -> PigActivityState
+[VWM:ActorSpawn] Unsafe spawn (-18.79, 3.02, -26.82) shifted to (-18.79, 1.08, -23.82) (distance 3,57m).
+[VWM:ActorSpawn] Unsafe spawn (18.54, 1.68, -52.38) shifted to (20.79, 0.48, -48.48) (distance 4,66m).
+[VWM:ActorSpawn] DEBUG SPAWN 'Thief' at (-18.79, 1.08, -23.82) (requested (-18.79, 1.08, -23.82)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Thief' spawned near player. prepareDependencies=True.
+[VWM:Thief] actor=26cd992e998143fa8db521884b49703b reserved box target at (-18.79, 1.28, -25.42).
+[VWM:ActorFSM] Thief (26cd992e998143fa8db521884b49703b): <none> -> ThiefSneakingState
+[VWM:ActorFSM] Thief (26cd992e998143fa8db521884b49703b): ThiefSneakingState -> ThiefGrabbingState
+[VWM:ActorRoute] Thief (26cd992e998143fa8db521884b49703b) escaping to (20.79, 0.48, -48.48).
+[VWM:ActorFSM] Thief (26cd992e998143fa8db521884b49703b): ThiefGrabbingState -> ThiefEscapingState
+[VWM:Orders] RELEASE order #21; it is Registered again.
+[VWM:DebugAction] Destroy all Actors requested: 3.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1064" name="BeerSupplyDecrementsOnlyAfterAcceptedStart" fullname="ItemRuntimePlayModeTests.BeerSupplyDecrementsOnlyAfterAcceptedStart" methodname="BeerSupplyDecrementsOnlyAfterAcceptedStart" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="958486736" result="Passed" start-time="2026-11-17 18:39:01Z" end-time="2026-11-17 18:39:01Z" duration="0.171511" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 9,7s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 21,9s. Planned: Извержение вулкана.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector paused.
+[VWM:GameEvent] GameEventDirector paused.
+[VWM:GameFlow] Session state: Playing -> Paused.
+[VWM:Encounter] EncounterDirector resumed.
+[VWM:GameEvent] GameEventDirector resumed.
+[VWM:GameFlow] Session state: Paused -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1061" name="CancellationDoesNotRefundResource" fullname="ItemRuntimePlayModeTests.CancellationDoesNotRefundResource" methodname="CancellationDoesNotRefundResource" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="359802187" result="Passed" start-time="2026-11-17 18:39:01Z" end-time="2026-11-17 18:39:01Z" duration="0.176913" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 9,9s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 21,5s. Planned: Извержение вулкана.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1069" name="DoorInteractionBlocksTransitionButExplicitIntentCanReverseIt" fullname="ItemRuntimePlayModeTests.DoorInteractionBlocksTransitionButExplicitIntentCanReverseIt" methodname="DoorInteractionBlocksTransitionButExplicitIntentCanReverseIt" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="581075372" result="Passed" start-time="2026-11-17 18:39:01Z" end-time="2026-11-17 18:39:02Z" duration="0.767166" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 5,3s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 20,1s. Planned: Извержение вулкана.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1058" name="IndependentEffectsSurviveHandReplacement" fullname="ItemRuntimePlayModeTests.IndependentEffectsSurviveHandReplacement" methodname="IndependentEffectsSurviveHandReplacement" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="86600182" result="Passed" start-time="2026-11-17 18:39:02Z" end-time="2026-11-17 18:39:02Z" duration="0.168967" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 5,6s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 21,0s. Planned: Извержение вулкана.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1065" name="MeleeHitsMultiColliderReceiverOnce" fullname="ItemRuntimePlayModeTests.MeleeHitsMultiColliderReceiverOnce" methodname="MeleeHitsMultiColliderReceiverOnce" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="520930583" result="Passed" start-time="2026-11-17 18:39:02Z" end-time="2026-11-17 18:39:02Z" duration="0.159977" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 7,7s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 30,0s. Planned: Извержение вулкана.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1066" name="OldAudioHandleCannotStopReusedEmitter" fullname="ItemRuntimePlayModeTests.OldAudioHandleCannotStopReusedEmitter" methodname="OldAudioHandleCannotStopReusedEmitter" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="1499162600" result="Passed" start-time="2026-11-17 18:39:02Z" end-time="2026-11-17 18:39:03Z" duration="0.271859" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 7,4s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 27,9s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1059" name="PauseKeepsTimersAndDoesNotSpendAgain" fullname="ItemRuntimePlayModeTests.PauseKeepsTimersAndDoesNotSpendAgain" methodname="PauseKeepsTimersAndDoesNotSpendAgain" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="1869694822" result="Passed" start-time="2026-11-17 18:39:03Z" end-time="2026-11-17 18:39:12Z" duration="9.277283" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 9,0s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 24,8s. Planned: Извержение вулкана.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector paused.
+[VWM:GameEvent] GameEventDirector paused.
+[VWM:GameFlow] Session state: Playing -> Paused.
+[VWM:Encounter] EncounterDirector resumed.
+[VWM:GameEvent] GameEventDirector resumed.
+[VWM:GameFlow] Session state: Paused -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1063" name="PhoneBlocksHandsWhileIndependentEffectContinues" fullname="ItemRuntimePlayModeTests.PhoneBlocksHandsWhileIndependentEffectContinues" methodname="PhoneBlocksHandsWhileIndependentEffectContinues" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="1079319418" result="Passed" start-time="2026-11-17 18:39:12Z" end-time="2026-11-17 18:39:12Z" duration="0.259175" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 8,2s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 28,4s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1060" name="RejectedItemDoesNotDropHandsOrSpend" fullname="ItemRuntimePlayModeTests.RejectedItemDoesNotDropHandsOrSpend" methodname="RejectedItemDoesNotDropHandsOrSpend" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="922803289" result="Passed" start-time="2026-11-17 18:39:12Z" end-time="2026-11-17 18:39:12Z" duration="0.160295" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 5,7s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 21,0s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1062" name="ScannerDropAndPickupUseTheSameWorldInstance" fullname="ItemRuntimePlayModeTests.ScannerDropAndPickupUseTheSameWorldInstance" methodname="ScannerDropAndPickupUseTheSameWorldInstance" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="2040116307" result="Passed" start-time="2026-11-17 18:39:12Z" end-time="2026-11-17 18:39:12Z" duration="0.162001" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 7,8s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 28,1s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/шакал/AppData/LocalLow/DefaultCompany/Very Wild Berries\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "command": "command test_status",
+  "data": {
+    "command": "test_status",
+    "parameters": {},
+    "result": "{\r\n  \"status\": \"completed\",\r\n  \"duration\": 4.24,\r\n  \"summary\": {\r\n    \"total\": 3,\r\n    \"passed\": 0,\r\n    \"failed\": 3,\r\n    \"skipped\": 0,\r\n    \"inconclusive\": 0\r\n  },\r\n  \"results\": [\r\n    {\r\n      \"FullName\": \"MovementInteractionPlayModeTests.CrouchLowersTheEyeAndKeepsItStable\",\r\n      \"Status\": \"Failed\",\r\n      \"Duration\": 3.5187967,\r\n      \"Message\": \"  Ctrl must lower the eye, including when camera effects are disabled.\\r\\n  Expected: less than -0.699999988f\\r\\n  But was:  0.0f\\r\\n\",\r\n      \"StackTrace\": \"at MovementInteractionPlayModeTests+<CrouchLowersTheEyeAndKeepsItStable>d__0.MoveNext () [0x0013c] in C:\\\\Projects\\\\Very Wild Berries\\\\Assets\\\\Game\\\\Tests\\\\PlayMode\\\\MovementInteractionPlayModeTests.cs:34\\r\\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\\\Library\\\\PackageCache\\\\com.unity.test-framework@7a3849e09bd0\\\\UnityEngine.TestRunner\\\\NUnitExtensions\\\\Attributes\\\\TestEnumerator.cs:52\\r\\n\"\r\n    },\r\n    {\r\n      \"FullName\": \"MovementInteractionPlayModeTests.EquipmentDropsFromTheEyeAlongTheLookDirection\",\r\n      \"Status\": \"Failed\",\r\n      \"Duration\": 0.2192696,\r\n      \"Message\": \"  The dropped item's origin must be the camera centre.\\r\\n  Expected: less than 0.0299999993f\\r\\n  But was:  1.18988991f\\r\\n\",\r\n      \"StackTrace\": \"at MovementInteractionPlayModeTests+<EquipmentDropsFromTheEyeAlongTheLookDirection>d__1.MoveNext () [0x000ef] in C:\\\\Projects\\\\Very Wild Berries\\\\Assets\\\\Game\\\\Tests\\\\PlayMode\\\\MovementInteractionPlayModeTests.cs:64\\r\\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\\\Library\\\\PackageCache\\\\com.unity.test-framework@7a3849e09bd0\\\\UnityEngine.TestRunner\\\\NUnitExtensions\\\\Attributes\\\\TestEnumerator.cs:52\\r\\n\"\r\n    },\r\n    {\r\n      \"FullName\": \"MovementInteractionPlayModeTests.FTargetStillHighlightsWhileHoldingAPhysicalObject\",\r\n      \"Status\": \"Failed\",\r\n      \"Duration\": 0.4712482,\r\n      \"Message\": \"  Holding an object must not hide the F interaction outline.\\r\\n  Expected: True\\r\\n  But was:  False\\r\\n\",\r\n      \"StackTrace\": \"at MovementInteractionPlayModeTests+<FTargetStillHighlightsWhileHoldingAPhysicalObject>d__2.MoveNext () [0x001a7] in C:\\\\Projects\\\\Very Wild Berries\\\\Assets\\\\Game\\\\Tests\\\\PlayMode\\\\MovementInteractionPlayModeTests.cs:91\\r\\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\\\Library\\\\PackageCache\\\\com.unity.test-framework@7a3849e09bd0\\\\UnityEngine.TestRunner\\\\NUnitExtensions\\\\Attributes\\\\TestEnumerator.cs:52\\r\\n\"\r\n    }\r\n  ]\r\n}",
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

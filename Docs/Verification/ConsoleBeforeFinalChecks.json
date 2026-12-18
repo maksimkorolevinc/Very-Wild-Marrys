@@ -1,0 +1,56 @@
+{
+  "cursor": 2579,
+  "returned": 10,
+  "entries": [
+    {
+      "message": "Assets\\Game\\Tests\\PlayMode\\DoorLifetimePlayModeTests.cs(29,13): error CS0103: The name 'DOTween' does not exist in the current context",
+      "level": "error",
+      "seq": 2494
+    },
+    {
+      "message": "Assets\\Game\\Tests\\PlayMode\\DoorLifetimePlayModeTests.cs(29,13): error CS0103: The name 'DOTween' does not exist in the current context",
+      "level": "error",
+      "seq": 2495
+    },
+    {
+      "message": "Failed to handle /api/exec request: Main thread operation timed out after 30000ms",
+      "level": "error",
+      "seq": 2497
+    },
+    {
+      "message": "Failed to handle /api/exec request: Main thread operation timed out after 5000ms",
+      "level": "error",
+      "seq": 2498
+    },
+    {
+      "message": "Failed to handle /api/exec request: Main thread operation timed out after 30000ms",
+      "level": "error",
+      "seq": 2499
+    },
+    {
+      "message": "Failed to handle /api/exec request: Main thread operation timed out after 5000ms",
+      "level": "error",
+      "seq": 2500
+    },
+    {
+      "message": "NullReferenceException: Object reference not set to an instance of an object",
+      "level": "error",
+      "seq": 2540
+    },
+    {
+      "message": "Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)",
+      "level": "error",
+      "seq": 2547
+    },
+    {
+      "message": "Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)",
+      "level": "error",
+      "seq": 2577
+    },
+    {
+      "message": "Editor is already in edit mode",
+      "level": "warn",
+      "seq": 2579
+    }
+  ]
+}

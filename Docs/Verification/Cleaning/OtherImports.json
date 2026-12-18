@@ -1,0 +1,54 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Unity/OrganizeNewImports.cs",
+      "entry": "OrganizeNewImports.Run"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 1708,
+      "executeMs": 367,
+      "assemblyName": "PipelineRunScript_OrganizeNewImports_f0a366f350994d1481ecfa005b771fcf",
+      "success": true,
+      "result": {
+        "success": true,
+        "moves": [
+          {
+            "before": "Assets/Carpet.fbx",
+            "after": "Assets/Game/World/Content/Props/Art/Carpet.fbx",
+            "guid": "c00a246976186a849a36f832b5fc190d",
+            "subassetIdsPreserved": true,
+            "sceneMeshReferences": 1
+          },
+          {
+            "before": "Assets/Ventialtion_1.fbx",
+            "after": "Assets/Game/World/Content/Props/Art/Ventilation.fbx",
+            "guid": "1aaae85b0e0ae2a4cbafeb582f52f603",
+            "subassetIdsPreserved": true,
+            "sceneMeshReferences": 38
+          },
+          {
+            "before": "Assets/BlenderFbx_CommonPallet.preset",
+            "after": "Assets/Game/Editor/ImportSettings/CommonPaletteFbxImport.preset",
+            "guid": "e193b5d2be372624e82ffd9a8ca558f3",
+            "subassetIdsPreserved": true,
+            "sceneMeshReferences": 0
+          }
+        ],
+        "scene": "Assets/Game/Scenes/Game/Store.unity",
+        "sceneDirty": false
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

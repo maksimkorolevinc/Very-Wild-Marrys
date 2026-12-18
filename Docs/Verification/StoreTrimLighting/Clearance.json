@@ -1,0 +1,112 @@
+{
+  "pieces": 31,
+  "pairs": 465,
+  "trimOverlaps": [],
+  "staticModels": 60,
+  "staticOverlaps": [],
+  "doors": 10,
+  "poses": 4510,
+  "doorCollisions": 0,
+  "testedDoors": [
+    {
+      "door": "World/POINT/PVZ_Building/Interior/Furniture/Stash/Wardrobe/Wardrobe_handle_1",
+      "openAngle": -90.0,
+      "ease": "OutBack",
+      "lo": -99.00037,
+      "hi": 9.000366,
+      "samples": 451,
+      "reversible": false,
+      "collisions": {}
+    },
+    {
+      "door": "World/POINT/PVZ_Building/Interior/Furniture/Stash/Wardrobe/Wardrobe_handle_1 (2)",
+      "openAngle": -90.0,
+      "ease": "OutBack",
+      "lo": -99.00037,
+      "hi": 9.000366,
+      "samples": 451,
+      "reversible": false,
+      "collisions": {}
+    },
+    {
+      "door": "World/POINT/PVZ_Building/Interior/Furniture/Stash/Wardrobe/Wardrobe_handle_1 (1)",
+      "openAngle": -90.0,
+      "ease": "OutBack",
+      "lo": -99.00037,
+      "hi": 9.000366,
+      "samples": 451,
+      "reversible": false,
+      "collisions": {}
+    },
+    {
+      "door": "World/POINT/PVZ_Building/Interior/Furniture/Stash/Wardrobe/Wardrobe_handle_1 (3)",
+      "openAngle": -90.0,
+      "ease": "OutBack",
+      "lo": -99.00037,
+      "hi": 9.000366,
+      "samples": 451,
+      "reversible": false,
+      "collisions": {}
+    },
+    {
+      "door": "World/POINT/PVZ_Building/Interior/Interactables/Doors/Door_1 (3)",
+      "openAngle": 90.0,
+      "ease": "OutBack",
+      "lo": -10.000452,
+      "hi": 100.00045,
+      "samples": 451,
+      "reversible": true,
+      "collisions": {}
+    },
+    {
+      "door": "World/POINT/PVZ_Building/Interior/Interactables/Doors/Door_1 (4)",
+      "openAngle": -90.0,
+      "ease": "OutBack",
+      "lo": -100.00045,
+      "hi": 10.000452,
+      "samples": 451,
+      "reversible": true,
+      "collisions": {}
+    },
+    {
+      "door": "World/POINT/PVZ_Building/Interior/Interactables/Doors/Stash_Door/Cube.005",
+      "openAngle": 90.0,
+      "ease": "OutBack",
+      "lo": -9.000366,
+      "hi": 99.00037,
+      "samples": 451,
+      "reversible": false,
+      "collisions": {}
+    },
+    {
+      "door": "World/POINT/PVZ_Building/Interior/Interactables/Doors/Toilet_Door/Cube.005",
+      "openAngle": 90.0,
+      "ease": "OutBack",
+      "lo": -9.000366,
+      "hi": 99.00037,
+      "samples": 451,
+      "reversible": false,
+      "collisions": {}
+    },
+    {
+      "door": "World/POINT/PVZ_Building/Interior/Interactables/Doors/Door_1",
+      "openAngle": 90.0,
+      "ease": "OutBack",
+      "lo": -10.000452,
+      "hi": 100.00045,
+      "samples": 451,
+      "reversible": true,
+      "collisions": {}
+    },
+    {
+      "door": "World/POINT/PVZ_Building/Interior/Interactables/ElecPanel/ElecPanel_Door",
+      "openAngle": -90.0,
+      "ease": "OutBack",
+      "lo": -99.00037,
+      "hi": 9.000366,
+      "samples": 451,
+      "reversible": false,
+      "collisions": {}
+    }
+  ]
+}

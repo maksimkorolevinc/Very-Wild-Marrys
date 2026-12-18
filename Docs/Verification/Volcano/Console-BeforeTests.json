@@ -1,0 +1,53 @@
+{
+  "success": true,
+  "command": "command console",
+  "data": {
+    "command": "console",
+    "parameters": {
+      "level": "warn",
+      "tail": "35"
+    },
+    "result": {
+      "entries": [
+        {
+          "seq": 1,
+          "timestampUtc": "2026-11-04T18:26:18.1276431Z",
+          "level": "warn",
+          "message": "This project uses Input Manager, which is marked for deprecation. To manage input in your project, use the <a href=\"https://docs.unity3d.com/Packages/com.unity.inputsystem@latest\">Input System package</a> instead.",
+          "stackTrace": ""
+        },
+        {
+          "seq": 2,
+          "timestampUtc": "2026-11-04T19:23:57.4981601Z",
+          "level": "error",
+          "message": "Assets\\Game\\Composition\\Runtime\\GameLifetimeScope.cs(14,28): error CS0234: The type or namespace name 'GameEvents' does not exist in the namespace 'Infrastructure.Unity' (are you missing an assembly reference?)",
+          "stackTrace": ""
+        },
+        {
+          "seq": 3,
+          "timestampUtc": "2026-11-04T19:23:57.4981601Z",
+          "level": "error",
+          "message": "Assets\\Game\\Composition\\Runtime\\GameLifetimeScope.cs(103,30): error CS0246: The type or namespace name 'VolcanoEventScene' could not be found (are you missing a using directive or an assembly reference?)",
+          "stackTrace": ""
+        },
+        {
+          "seq": 4,
+          "timestampUtc": "2026-11-04T19:24:02.1636706Z",
+          "level": "error",
+          "message": "Failed to handle /api/exec request: Main thread operation timed out after 5000ms",
+          "stackTrace": "UnityEngine.Debug:LogError (object)\nUnity.Pipeline.BasePipelineServer/<HandleExecRequest>d__115:MoveNext () (at ./Library/PackageCache/com.unity.pipeline@9bb4172c603c/Runtime/Common/BasePipelineServer.cs:2071)\nSystem.Runtime.CompilerServices.AsyncTaskMethodBuilder:SetException (System.Exception)\nUnity.Pipeline.BasePipelineServer/<ExecuteGated>d__105:MoveNext () (at ./Library/PackageCache/com.unity.pipeline@9bb4172c603c/Runtime/Common/BasePipelineServer.cs:1403)\nSystem.Runtime.CompilerServices.AsyncTaskMethodBuilder:SetException (System.Exception)\nUnity.Pipeline.BasePipelineServer/<>c__DisplayClass115_0/<<HandleExecRequest>b__0>d:MoveNext () (at ./Library/PackageCache/com.unity.pipeline@9bb4172c603c/Runtime/Common/BasePipelineServer.cs:2032)\nSystem.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<object>:SetException (System.Exception)\nUnity.Pipeline.BasePipelineServer/<ExecuteCommandByName>d__133:MoveNext () (at ./Library/PackageCache/com.unity.pipeline@9bb4172c603c/Runtime/Common/BasePipelineServer.cs:2478)\nSystem.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<object>:SetException (System.Exception)\nUnity.Pipeline.BasePipelineServer/<ExecuteCommand>d__134:MoveNext () (at ./Library/PackageCache/com.unity.pipeline@9bb4172c603c/Runtime/Common/BasePipelineServer.cs:2517)\nSystem.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()\n"
+        }
+      ],
+      "cursor": 4,
+      "returned": 4,
+      "dropped": false
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

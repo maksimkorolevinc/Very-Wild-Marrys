@@ -1,0 +1,21 @@
+{
+  "path": "Assets/Game/Scenes/Game/Store.unity",
+  "isDirty": false,
+  "racks": {
+    "Rack A West": 3,
+    "Rack A East": 3,
+    "Rack B West": 3,
+    "Rack B East": 3,
+    "Rack C West": 3,
+    "Rack C East": 3,
+    "Rack D West": 3,
+    "Rack D East": 3
+  },
+  "rooms": {
+    "Cabin 01": 3,
+    "Cabin 02": 3,
+    "Signs": 2
+  },
+  "verifiedPoses": 41,
+  "source": "Assets/Game/World/Content/StoreWayfinding/Store_Wayfinding.prefab"
+}

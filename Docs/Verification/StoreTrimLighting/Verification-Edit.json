@@ -1,0 +1,182 @@
+{
+  "path": "Assets/Game/Scenes/Game/Store.unity",
+  "isDirty": false,
+  "playing": false,
+  "gameObjects": 31,
+  "racks": 8,
+  "trim": {
+    "Service Rooms": 9,
+    "Sales Hall": 7,
+    "Warehouse": 15
+  },
+  "lightmaps": 5,
+  "mapsMode": "NonDirectional",
+  "textures": [
+    [
+      {
+        "path": "Assets/Game/Scenes/Game/Store/Lightmap-0_comp_light.exr",
+        "width": 2048,
+        "height": 2048,
+        "mipmapCount": 12,
+        "format": "RGB_BC6H_UFloat",
+        "bytes": 11185792
+      }
+    ],
+    [
+      {
+        "path": "Assets/Game/Scenes/Game/Store/Lightmap-1_comp_light.exr",
+        "width": 2048,
+        "height": 2048,
+        "mipmapCount": 12,
+        "format": "RGB_BC6H_UFloat",
+        "bytes": 11185792
+      }
+    ],
+    [
+      {
+        "path": "Assets/Game/Scenes/Game/Store/Lightmap-2_comp_light.exr",
+        "width": 2048,
+        "height": 2048,
+        "mipmapCount": 12,
+        "format": "RGB_BC6H_UFloat",
+        "bytes": 11185792
+      }
+    ],
+    [
+      {
+        "path": "Assets/Game/Scenes/Game/Store/Lightmap-3_comp_light.exr",
+        "width": 2048,
+        "height": 2048,
+        "mipmapCount": 12,
+        "format": "RGB_BC6H_UFloat",
+        "bytes": 11185792
+      }
+    ],
+    [
+      {
+        "path": "Assets/Game/Scenes/Game/Store/Lightmap-4_comp_light.exr",
+        "width": 2048,
+        "height": 2048,
+        "mipmapCount": 12,
+        "format": "RGB_BC6H_UFloat",
+        "bytes": 11185792
+      }
+    ]
+  ],
+  "bytes": 55928960,
+  "interiorBaked": 143,
+  "floorBaked": 2,
+  "worktopBaked": 0,
+  "rays": 7,
+  "probes": 257,
+  "probeGroups": {
+    "Sales Hall": 44,
+    "Warehouse": 92,
+    "Service Rooms": 38,
+    "Customer Approach": 39,
+    "Receiving": 30,
+    "Ceiling Ducts": 14
+  },
+  "probeBytes": 264888,
+  "samples": [
+    [
+      {
+        "x": -23.3,
+        "y": 1.45,
+        "z": -22.4,
+        "r": 1.6635617,
+        "g": 1.59329915,
+        "b": 1.66047168
+      },
+      {
+        "x": -23.3,
+        "y": 2.7,
+        "z": -22.4,
+        "r": 1.84371936,
+        "g": 1.79739,
+        "b": 1.917187
+      }
+    ],
+    [
+      {
+        "x": -19.1,
+        "y": 1.45,
+        "z": -36.8,
+        "r": 1.20279825,
+        "g": 1.18314362,
+        "b": 1.23074436
+      },
+      {
+        "x": -19.1,
+        "y": 2.7,
+        "z": -36.8,
+        "r": 1.36550474,
+        "g": 1.31690252,
+        "b": 1.36432576
+      }
+    ],
+    [
+      {
+        "x": -30.8,
+        "y": 1.45,
+        "z": -37.4,
+        "r": 1.110384,
+        "g": 1.16503561,
+        "b": 1.24236882
+      },
+      {
+        "x": -30.8,
+        "y": 2.7,
+        "z": -37.4,
+        "r": 1.37765968,
+        "g": 1.44235468,
+        "b": 1.52676642
+      }
+    ],
+    [
+      {
+        "x": -11.2,
+        "y": 1.45,
+        "z": -22.5,
+        "r": 0.7298879,
+        "g": 0.7464129,
+        "b": 0.752572656
+      },
+      {
+        "x": -11.2,
+        "y": 2.7,
+        "z": -22.5,
+        "r": 0.6315422,
+        "g": 0.658866167,
+        "b": 0.6433497
+      }
+    ],
+    [
+      {
+        "x": -2.2,
+        "y": 1.45,
+        "z": -42.4,
+        "r": 0.617405355,
+        "g": 0.6619053,
+        "b": 0.7220471
+      },
+      {
+        "x": -2.2,
+        "y": 2.7,
+        "z": -42.4,
+        "r": 0.5848383,
+        "g": 0.691547036,
+        "b": 0.6747725
+      }
+    ]
+  ],
+  "missing": 0,
+  "intensity": 68.0,
+  "ducts": 38,
+  "ledPanels": 21,
+  "settings": "StoreBakeSettings",
+  "lightmapResolution": 8.0,
+  "lightmapMaxSize": 2048,
+  "compression": "HighQuality",
+  "indirectSamples": 256
+}

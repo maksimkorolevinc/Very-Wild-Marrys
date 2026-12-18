@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7dbabce9bb1bf445be0e9d677e1278c, type: 3}
+  m_Name: Robbery
+  m_EditorClassIdentifier: Encounters::Encounters.EncounterDefinition
+  stableId: encounter.robbery
+  displayName:
+    russian: "\u041E\u0433\u0440\u0430\u0431\u043B\u0435\u043D\u0438\u0435"
+    english: Robbery
+  weight: 0.09
+  cooldownSeconds: 100
+  maxConcurrent: 1
+  tags: []
+  conditions:
+  - {fileID: 11400000, guid: 88c177782cd76b24182607a9be3e0a1b, type: 2}
+  spawnTogether: 1
+  actors:
+  - actor: {fileID: 11400000, guid: bf5224991a1e1bb47a49c3ca70c132f6, type: 2}
+    count: 1
+    alternatives: []
+  - actor: {fileID: 11400000, guid: 5ec7dee64285e1e4680eb4c7a0cf68a0, type: 2}
+    count: 1
+    alternatives: []
+  outcomeRewards: []

@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Unity/VerifyActorAnimations.cs",
+      "entry": "VerifyActorAnimations.Run"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 323,
+      "executeMs": 6,
+      "assemblyName": "PipelineRunScript_VerifyActorAnimations_137d191afa624d9b8a3a33a28ed7ee4a",
+      "success": true,
+      "result": {
+        "success": true,
+        "problems": []
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

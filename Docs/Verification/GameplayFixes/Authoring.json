@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Beer world prefab has no Hold layer",
+    "passed": true
+  },
+  {
+    "name": "Scanner world prefab has no Hold layer",
+    "passed": true
+  },
+  {
+    "name": "F and E prompts have separate visibility owners",
+    "passed": true
+  }
+]

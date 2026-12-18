@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Unity/VerifyCleaningContent.cs",
+      "entry": "VerifyCleaningContent.Run"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 903,
+      "executeMs": 13,
+      "assemblyName": "PipelineRunScript_VerifyCleaningContent_d2f716fa0b964f3c97383cb23d76a2ca",
+      "success": true,
+      "result": {
+        "success": true,
+        "errors": [],
+        "scene": "Assets/Game/Scenes/Game/Store.unity",
+        "sceneDirty": false,
+        "floor": "Floor",
+        "decalPosition": "(-16.77, 1.26, -20.499)",
+        "decalSize": "(3, 3, 1)",
+        "customerChance": 0.1,
+        "cleaningSeconds": 3,
+        "broomStickPosition": "(0.773, -0.283, 0.873)",
+        "importedAssets": [
+          "Assets/Game/World/Content/Cleaning/Art/DirtTexture.png",
+          "Assets/Game/World/Content/Cleaning/Art/DirtDecal.mat",
+          "Assets/Game/World/Content/Cleaning/DirtDecal.prefab"
+        ],
+        "uiGraphics": 7
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

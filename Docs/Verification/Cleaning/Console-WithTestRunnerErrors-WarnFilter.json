@@ -1,0 +1,83 @@
+{
+  "success": true,
+  "command": "command console",
+  "data": {
+    "command": "console",
+    "parameters": {
+      "level": "warn",
+      "since": "4900",
+      "tail": "100"
+    },
+    "result": {
+      "entries": [
+        {
+          "seq": 6120,
+          "timestampUtc": "2026-10-02T12:17:01.5307221Z",
+          "level": "error",
+          "message": "InvalidOperationException: This cannot be used during play mode.",
+          "stackTrace": "UnityEditor.SceneManagement.EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo (System.String message) (at <2194b77af8ea43e69caba13ba778a69a>:0)\nUnityEditor.SceneManagement.EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo () (at <2194b77af8ea43e69caba13ba778a69a>:0)\nUnityEditor.TestTools.TestRunner.TestRun.Tasks.Scene.SaveModifiedSceneTask+<Execute>d__1.MoveNext () (at ./Library/PackageCache/com.unity.test-framework@7a3849e09bd0/UnityEditor.TestRunner/TestRun/Tasks/Scene/SaveModifiedSceneTask.cs:13)\nUnityEditor.TestTools.TestRunner.TestRun.TestJobRunner.ExecuteStep () (at ./Library/PackageCache/com.unity.test-framework@7a3849e09bd0/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:194)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions()\n"
+        },
+        {
+          "seq": 6121,
+          "timestampUtc": "2026-10-02T12:17:01.5317225Z",
+          "level": "error",
+          "message": "An unexpected error happened while running tests.",
+          "stackTrace": "UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n"
+        },
+        {
+          "seq": 6122,
+          "timestampUtc": "2026-10-02T12:17:01.5352499Z",
+          "level": "error",
+          "message": "Exception: Test tree is not available for PostbuildCleanupWithTestDataTask.",
+          "stackTrace": "UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1+<Execute>d__7[T].MoveNext () (at ./Library/PackageCache/com.unity.test-framework@7a3849e09bd0/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:38)\nUnityEditor.TestTools.TestRunner.TestRun.TestJobRunner.ExecuteStep () (at ./Library/PackageCache/com.unity.test-framework@7a3849e09bd0/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:194)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions()\n"
+        },
+        {
+          "seq": 6123,
+          "timestampUtc": "2026-10-02T12:17:01.5352499Z",
+          "level": "error",
+          "message": "An unexpected error happened while running tests.",
+          "stackTrace": "UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n"
+        },
+        {
+          "seq": 6124,
+          "timestampUtc": "2026-10-02T12:17:01.5352499Z",
+          "level": "error",
+          "message": "Exception: Test tree is not available for PostbuildCleanupTask.",
+          "stackTrace": "UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1+<Execute>d__7[T].MoveNext () (at ./Library/PackageCache/com.unity.test-framework@7a3849e09bd0/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:38)\nUnityEditor.TestTools.TestRunner.TestRun.TestJobRunner.ExecuteStep () (at ./Library/PackageCache/com.unity.test-framework@7a3849e09bd0/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:194)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions()\n"
+        },
+        {
+          "seq": 6125,
+          "timestampUtc": "2026-10-02T12:17:01.5364002Z",
+          "level": "error",
+          "message": "An unexpected error happened while running tests.",
+          "stackTrace": "UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n"
+        },
+        {
+          "seq": 6126,
+          "timestampUtc": "2026-10-02T12:17:01.5364002Z",
+          "level": "error",
+          "message": "InvalidOperationException: This cannot be used during play mode, please use SceneManager.CreateScene() instead.",
+          "stackTrace": "UnityEditor.SceneManagement.EditorSceneManager.NewScene (UnityEditor.SceneManagement.NewSceneSetup setup, UnityEditor.SceneManagement.NewSceneMode mode) (at <2194b77af8ea43e69caba13ba778a69a>:0)\nUnityEditor.TestTools.TestRunner.TestRun.Tasks.Scene.RestoreSceneSetupTask+<>c.<.ctor>b__2_0 (UnityEditor.SceneManagement.NewSceneSetup setup, UnityEditor.SceneManagement.NewSceneMode mode) (at ./Library/PackageCache/com.unity.test-framework@7a3849e09bd0/UnityEditor.TestRunner/TestRun/Tasks/Scene/RestoreSceneSetupTask.cs:10)\nUnityEditor.TestTools.TestRunner.TestRun.Tasks.Scene.RestoreSceneSetupTask+<Execute>d__3.MoveNext () (at ./Library/PackageCache/com.unity.test-framework@7a3849e09bd0/UnityEditor.TestRunner/TestRun/Tasks/Scene/RestoreSceneSetupTask.cs:27)\nUnityEditor.TestTools.TestRunner.TestRun.TestJobRunner.ExecuteStep () (at ./Library/PackageCache/com.unity.test-framework@7a3849e09bd0/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:194)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions()\n"
+        },
+        {
+          "seq": 6127,
+          "timestampUtc": "2026-10-02T12:17:01.5364002Z",
+          "level": "error",
+          "message": "An unexpected error happened while running tests.",
+          "stackTrace": "UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n"
+        }
+      ],
+      "cursor": 6142,
+      "returned": 8,
+      "dropped": false
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,79 @@
+{
+  "source": "Assets/Game/Scenes/Game/Store.unity",
+  "navmesh": "Assets/Game/Scenes/Game/StoreData/NavMesh-NavMesh Surface.asset",
+  "evaluatedArea": "48 x 36",
+  "origin": [
+    -22.6841679,
+    1.079999,
+    -55.6893921
+  ],
+  "checkout": [
+    -15.9130011,
+    1.079999,
+    -23.0
+  ],
+  "spawn": [
+    18.5446663,
+    1.68021941,
+    -52.3787842
+  ],
+  "grids": [
+    {
+      "width": 24,
+      "height": 18,
+      "step": 2.0,
+      "entrance": 44,
+      "checkout": 387,
+      "startXZ": [
+        18.3158321,
+        -52.6893921
+      ],
+      "finishXZ": [
+        -15.6841679,
+        -22.6893921
+      ],
+      "startOffset": 0.902157843,
+      "finishOffset": 0.385800332,
+      "walkable": 344,
+      "linked": 326
+    },
+    {
+      "width": 48,
+      "height": 36,
+      "step": 1.0,
+      "entrance": 185,
+      "checkout": 1542,
+      "startXZ": [
+        18.8158321,
+        -52.1893921
+      ],
+      "finishXZ": [
+        -16.1841679,
+        -23.1893921
+      ],
+      "startOffset": 0.9004382,
+      "finishOffset": 0.330757916,
+      "walkable": 1359,
+      "linked": 1328
+    },
+    {
+      "width": 96,
+      "height": 72,
+      "step": 0.5,
+      "entrance": 658,
+      "checkout": 6253,
+      "startXZ": [
+        18.5658321,
+        -52.4393921
+      ],
+      "finishXZ": [
+        -15.9341679,
+        -22.9393921
+      ],
+      "startOffset": 0.8289859,
+      "finishOffset": 0.06419776,
+      "walkable": 5230,
+      "linked": 5152
+    }
+  ]
+}

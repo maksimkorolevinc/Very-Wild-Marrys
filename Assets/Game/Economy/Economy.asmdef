@@ -1,0 +1,20 @@
+{
+  "name": "Economy",
+  "rootNamespace": "Economy",
+  "references": [
+    "Core",
+    "Encounters",
+    "Progression",
+    "VContainer",
+    "Actors"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

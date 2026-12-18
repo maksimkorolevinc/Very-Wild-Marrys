@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Temp/HoverOutlineInvestigation/OutlineInvestigation.cs",
+      "entry": "MeasureHoverOutline.Store"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 121,
+      "executeMs": 1260,
+      "assemblyName": "PipelineRunScript_OutlineInvestigation_0cf797f4fe694abd9aad42fce07d5a6e",
+      "success": true,
+      "result": {
+        "scene": "Assets/Game/Scenes/Game/Store.unity",
+        "target": "Beer Box",
+        "visiblePixels": 167983,
+        "largeDifference": 0,
+        "sceneDirty": true
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

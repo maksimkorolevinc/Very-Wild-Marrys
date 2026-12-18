@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "command": "command test_status",
+  "data": {
+    "command": "test_status",
+    "parameters": {},
+    "result": "{\r\n  \"status\": \"completed\",\r\n  \"duration\": 0.09,\r\n  \"summary\": {\r\n    \"total\": 10,\r\n    \"passed\": 10,\r\n    \"failed\": 0,\r\n    \"skipped\": 0,\r\n    \"inconclusive\": 0\r\n  },\r\n  \"results\": [\r\n    {\r\n      \"FullName\": \"OrderVisitRulesTests.AFailedObserverDoesNotBreakCommittedServiceOrOtherObservers\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 0.0154504,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"OrderVisitRulesTests.ARepeatedPickupDoesNotResolveTheNextVisit\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 0.0005816,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"OrderVisitRulesTests.AReturnCannotBeCompletedByThePickupCommand\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 0.0003644,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"OrderVisitRulesTests.ArrivalOrderWinsOverCreationOrder\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 0.003608,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"OrderVisitRulesTests.CancellationDuringAdmissionDoesNotAdmitTheCancelledVisit\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 0.0004543,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"OrderVisitRulesTests.EqualFrameArrivalsUseTheRandomTieBreak\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 0.0012614,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"OrderVisitRulesTests.OldVisitCleanupCannotClearTheNextDisplay\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 0.0004094,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"OrderVisitRulesTests.ReturnDelayUsesTheConfiguredBranchAndCannotRepeat\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 0.001021,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"OrderVisitRulesTests.ReturnRequiresTheRecipientAndAScannedPhone\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 0.0010592,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"OrderVisitRulesTests.VisitCancellationReleasesItsAssignmentAndPendingArrival\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 0.000299,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    }\r\n  ]\r\n}",
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

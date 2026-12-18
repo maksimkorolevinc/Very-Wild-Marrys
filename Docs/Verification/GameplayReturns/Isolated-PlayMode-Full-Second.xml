@@ -1,0 +1,947 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="44" result="Failed(Child)" total="44" passed="21" failed="23" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-10-02 01:29:20Z" end-time="2026-10-02 01:29:41Z" duration="21,1827422">
+  <test-suite type="TestSuite" id="1060" name="Very Wild Berries" fullname="Very Wild Berries" runstate="Runnable" testcasecount="44" result="Failed" site="Child" start-time="2026-10-02 01:29:20Z" end-time="2026-10-02 01:29:41Z" duration="21.182742" total="44" passed="21" failed="23" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1056" name="Game.PlayModeTests.dll" fullname="C:/Projects/Very Wild Berries/Backups/GameplayReturns-2026-10-02/ValidationProject/Library/ScriptAssemblies/Game.PlayModeTests.dll" runstate="Runnable" testcasecount="44" result="Failed" site="Child" start-time="2026-10-02 01:29:20Z" end-time="2026-10-02 01:29:41Z" duration="21.175681" total="44" passed="21" failed="23" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="42124" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestFixture" id="1001" name="ActorCapabilityPlayModeTests" fullname="ActorCapabilityPlayModeTests" classname="ActorCapabilityPlayModeTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-10-02 01:29:20Z" end-time="2026-10-02 01:29:20Z" duration="0.023751" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1003" name="ActorLifetime_DespawnsActorObject" fullname="ActorCapabilityPlayModeTests.ActorLifetime_DespawnsActorObject" methodname="ActorLifetime_DespawnsActorObject" classname="ActorCapabilityPlayModeTests" runstate="Runnable" seed="2142514815" result="Passed" start-time="2026-10-02 01:29:20Z" end-time="2026-10-02 01:29:20Z" duration="0.008305" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1002" name="PhoneScannable_ForwardsScanToExplicitReceiver" fullname="ActorCapabilityPlayModeTests.PhoneScannable_ForwardsScanToExplicitReceiver" methodname="PhoneScannable_ForwardsScanToExplicitReceiver" classname="ActorCapabilityPlayModeTests" runstate="Runnable" seed="683972019" result="Passed" start-time="2026-10-02 01:29:20Z" end-time="2026-10-02 01:29:20Z" duration="0.005782" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1004" name="AutomaticDoorPhysicsPlayModeTests" fullname="AutomaticDoorPhysicsPlayModeTests" classname="AutomaticDoorPhysicsPlayModeTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-10-02 01:29:20Z" end-time="2026-10-02 01:29:23Z" duration="3.528013" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1006" name="DisablingOnePresenceSensorDoesNotCloseAnotherSensorsDoor" fullname="AutomaticDoorPhysicsPlayModeTests.DisablingOnePresenceSensorDoesNotCloseAnotherSensorsDoor" methodname="DisablingOnePresenceSensorDoesNotCloseAnotherSensorsDoor" classname="AutomaticDoorPhysicsPlayModeTests" runstate="Runnable" seed="1465185733" result="Passed" start-time="2026-10-02 01:29:20Z" end-time="2026-10-02 01:29:21Z" duration="0.827895" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1005" name="MultipleCustomersAndCollidersKeepOneStableOpenRequest" fullname="AutomaticDoorPhysicsPlayModeTests.MultipleCustomersAndCollidersKeepOneStableOpenRequest" methodname="MultipleCustomersAndCollidersKeepOneStableOpenRequest" classname="AutomaticDoorPhysicsPlayModeTests" runstate="Runnable" seed="223553441" result="Passed" start-time="2026-10-02 01:29:21Z" end-time="2026-10-02 01:29:23Z" duration="2.699172" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1007" name="ComputerPresentationPlayModeTests" fullname="ComputerPresentationPlayModeTests" classname="ComputerPresentationPlayModeTests" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-10-02 01:29:23Z" end-time="2026-10-02 01:29:27Z" duration="3.983388" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1009" name="FocusedCameraFollowsTheCursorSmoothlyAndRecentersOnExit" fullname="ComputerPresentationPlayModeTests.FocusedCameraFollowsTheCursorSmoothlyAndRecentersOnExit" methodname="FocusedCameraFollowsTheCursorSmoothlyAndRecentersOnExit" classname="ComputerPresentationPlayModeTests" runstate="Runnable" seed="1702775984" result="Passed" start-time="2026-10-02 01:29:23Z" end-time="2026-10-02 01:29:27Z" duration="3.977730" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 9,5s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 20,2s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1008" name="ResizingTheScreenFitsTheLayoutAndCamera" fullname="ComputerPresentationPlayModeTests.ResizingTheScreenFitsTheLayoutAndCamera" methodname="ResizingTheScreenFitsTheLayoutAndCamera" classname="ComputerPresentationPlayModeTests" runstate="Runnable" seed="2020360531" result="Failed" label="Error" start-time="2026-10-02 01:29:27Z" end-time="2026-10-02 01:29:27Z" duration="0.004006" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1010" name="CustomerFlowPlayModeTests" fullname="CustomerFlowPlayModeTests" classname="CustomerFlowPlayModeTests" runstate="Runnable" testcasecount="4" result="Failed" site="Child" start-time="2026-10-02 01:29:27Z" end-time="2026-10-02 01:29:27Z" duration="0.034085" total="4" passed="0" failed="4" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1014" name="AuthoredPresenceVolumeRespondsToAnOrdinaryCustomerWithoutARigidbody" fullname="CustomerFlowPlayModeTests.AuthoredPresenceVolumeRespondsToAnOrdinaryCustomerWithoutARigidbody" methodname="AuthoredPresenceVolumeRespondsToAnOrdinaryCustomerWithoutARigidbody" classname="CustomerFlowPlayModeTests" runstate="Runnable" seed="604990942" result="Failed" label="Error" start-time="2026-10-02 01:29:27Z" end-time="2026-10-02 01:29:27Z" duration="0.006050" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1011" name="AutomaticDoorSensorsStayOutsideTheMovingLeaf" fullname="CustomerFlowPlayModeTests.AutomaticDoorSensorsStayOutsideTheMovingLeaf" methodname="AutomaticDoorSensorsStayOutsideTheMovingLeaf" classname="CustomerFlowPlayModeTests" runstate="Runnable" seed="1603358496" result="Failed" label="Error" start-time="2026-10-02 01:29:27Z" end-time="2026-10-02 01:29:27Z" duration="0.006369" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1012" name="SpawningACustomerDoesNotReserveAQueuePlace" fullname="CustomerFlowPlayModeTests.SpawningACustomerDoesNotReserveAQueuePlace" methodname="SpawningACustomerDoesNotReserveAQueuePlace" classname="CustomerFlowPlayModeTests" runstate="Runnable" seed="198042361" result="Failed" label="Error" start-time="2026-10-02 01:29:27Z" end-time="2026-10-02 01:29:27Z" duration="0.006331" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1013" name="TheNearerCustomerOccupiesTheQueueBeforeAnEarlierSpawn" fullname="CustomerFlowPlayModeTests.TheNearerCustomerOccupiesTheQueueBeforeAnEarlierSpawn" methodname="TheNearerCustomerOccupiesTheQueueBeforeAnEarlierSpawn" classname="CustomerFlowPlayModeTests" runstate="Runnable" seed="1613824421" result="Failed" label="Error" start-time="2026-10-02 01:29:27Z" end-time="2026-10-02 01:29:27Z" duration="0.006681" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1015" name="CustomerReturnPlayModeTests" fullname="CustomerReturnPlayModeTests" classname="CustomerReturnPlayModeTests" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-10-02 01:29:27Z" end-time="2026-10-02 01:29:27Z" duration="0.025457" total="3" passed="0" failed="3" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1016" name="ReturnAfterFittingRoom" fullname="CustomerReturnPlayModeTests.ReturnAfterFittingRoom" methodname="ReturnAfterFittingRoom" classname="CustomerReturnPlayModeTests" runstate="Runnable" seed="513321466" result="Failed" label="Error" start-time="2026-10-02 01:29:27Z" end-time="2026-10-02 01:29:27Z" duration="0.006355" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1017" name="ReturnAfterHome" fullname="CustomerReturnPlayModeTests.ReturnAfterHome" methodname="ReturnAfterHome" classname="CustomerReturnPlayModeTests" runstate="Runnable" seed="1239607279" result="Failed" label="Error" start-time="2026-10-02 01:29:27Z" end-time="2026-10-02 01:29:27Z" duration="0.006574" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1018" name="StoppingTheSessionClearsQueuedVisitorsAndDetachedReturnParcels" fullname="CustomerReturnPlayModeTests.StoppingTheSessionClearsQueuedVisitorsAndDetachedReturnParcels" methodname="StoppingTheSessionClearsQueuedVisitorsAndDetachedReturnParcels" classname="CustomerReturnPlayModeTests" runstate="Runnable" seed="1589062348" result="Failed" label="Error" start-time="2026-10-02 01:29:27Z" end-time="2026-10-02 01:29:27Z" duration="0.006134" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1019" name="DoorLifetimePlayModeTests" fullname="DoorLifetimePlayModeTests" classname="DoorLifetimePlayModeTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-10-02 01:29:27Z" end-time="2026-10-02 01:29:29Z" duration="1.361294" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1020" name="DisablingAutomaticDoorDoesNotRecreateTweenManager" fullname="DoorLifetimePlayModeTests.DisablingAutomaticDoorDoesNotRecreateTweenManager" methodname="DisablingAutomaticDoorDoesNotRecreateTweenManager" classname="DoorLifetimePlayModeTests" runstate="Runnable" seed="1214777718" result="Passed" start-time="2026-10-02 01:29:27Z" end-time="2026-10-02 01:29:28Z" duration="0.632083" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1021" name="DisablingAutomaticDoorDuringClosingAppliesClosedPose" fullname="DoorLifetimePlayModeTests.DisablingAutomaticDoorDuringClosingAppliesClosedPose" methodname="DisablingAutomaticDoorDuringClosingAppliesClosedPose" classname="DoorLifetimePlayModeTests" runstate="Runnable" seed="1115436231" result="Passed" start-time="2026-10-02 01:29:28Z" end-time="2026-10-02 01:29:29Z" duration="0.722544" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1022" name="GameplayInteractionPlayModeTests" fullname="GameplayInteractionPlayModeTests" classname="GameplayInteractionPlayModeTests" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-10-02 01:29:29Z" end-time="2026-10-02 01:29:29Z" duration="0.071114" total="10" passed="0" failed="10" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1026" name="CancelledBeerDropsAnEmptyPickableBottle" fullname="GameplayInteractionPlayModeTests.CancelledBeerDropsAnEmptyPickableBottle" methodname="CancelledBeerDropsAnEmptyPickableBottle" classname="GameplayInteractionPlayModeTests" runstate="Runnable" seed="2020173694" result="Failed" label="Error" start-time="2026-10-02 01:29:29Z" end-time="2026-10-02 01:29:29Z" duration="0.006479" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1023" name="DebugCheckboxesSurviveSessionReset" fullname="GameplayInteractionPlayModeTests.DebugCheckboxesSurviveSessionReset" methodname="DebugCheckboxesSurviveSessionReset" classname="GameplayInteractionPlayModeTests" runstate="Runnable" seed="893943360" result="Failed" label="Error" start-time="2026-10-02 01:29:29Z" end-time="2026-10-02 01:29:29Z" duration="0.006176" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1029" name="EscapeClosesComputerBeforePausingGameplay" fullname="GameplayInteractionPlayModeTests.EscapeClosesComputerBeforePausingGameplay" methodname="EscapeClosesComputerBeforePausingGameplay" classname="GameplayInteractionPlayModeTests" runstate="Runnable" seed="314355488" result="Failed" label="Error" start-time="2026-10-02 01:29:29Z" end-time="2026-10-02 01:29:29Z" duration="0.006321" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1025" name="FinishedBeerDropsAnEmptyPickableBottle" fullname="GameplayInteractionPlayModeTests.FinishedBeerDropsAnEmptyPickableBottle" methodname="FinishedBeerDropsAnEmptyPickableBottle" classname="GameplayInteractionPlayModeTests" runstate="Runnable" seed="1190643729" result="Failed" label="Error" start-time="2026-10-02 01:29:29Z" end-time="2026-10-02 01:29:29Z" duration="0.006629" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1028" name="FocusBlocksControlsAndKeepsIndependentEffectsRunning" fullname="GameplayInteractionPlayModeTests.FocusBlocksControlsAndKeepsIndependentEffectsRunning" methodname="FocusBlocksControlsAndKeepsIndependentEffectsRunning" classname="GameplayInteractionPlayModeTests" runstate="Runnable" seed="1927860999" result="Failed" label="Error" start-time="2026-10-02 01:29:29Z" end-time="2026-10-02 01:29:29Z" duration="0.006078" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1032" name="FocusCameraDoesNotMoveThePhysicallyHeldObject" fullname="GameplayInteractionPlayModeTests.FocusCameraDoesNotMoveThePhysicallyHeldObject" methodname="FocusCameraDoesNotMoveThePhysicallyHeldObject" classname="GameplayInteractionPlayModeTests" runstate="Runnable" seed="1705362776" result="Failed" label="Error" start-time="2026-10-02 01:29:29Z" end-time="2026-10-02 01:29:29Z" duration="0.006336" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1027" name="InteractionAndPickupHintsUseSeparateViews" fullname="GameplayInteractionPlayModeTests.InteractionAndPickupHintsUseSeparateViews" methodname="InteractionAndPickupHintsUseSeparateViews" classname="GameplayInteractionPlayModeTests" runstate="Runnable" seed="1066140561" result="Failed" label="Error" start-time="2026-10-02 01:29:29Z" end-time="2026-10-02 01:29:29Z" duration="0.006617" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1030" name="PauseAndDisabledComputerReleaseFocus" fullname="GameplayInteractionPlayModeTests.PauseAndDisabledComputerReleaseFocus" methodname="PauseAndDisabledComputerReleaseFocus" classname="GameplayInteractionPlayModeTests" runstate="Runnable" seed="1518363326" result="Failed" label="Error" start-time="2026-10-02 01:29:29Z" end-time="2026-10-02 01:29:29Z" duration="0.006112" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1031" name="RaycastShowsTheCorrectFAndEHint" fullname="GameplayInteractionPlayModeTests.RaycastShowsTheCorrectFAndEHint" methodname="RaycastShowsTheCorrectFAndEHint" classname="GameplayInteractionPlayModeTests" runstate="Runnable" seed="1066867475" result="Failed" label="Error" start-time="2026-10-02 01:29:29Z" end-time="2026-10-02 01:29:29Z" duration="0.006391" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1024" name="ScannerDropRestoresWorldRendering" fullname="GameplayInteractionPlayModeTests.ScannerDropRestoresWorldRendering" methodname="ScannerDropRestoresWorldRendering" classname="GameplayInteractionPlayModeTests" runstate="Runnable" seed="536902456" result="Failed" label="Error" start-time="2026-10-02 01:29:29Z" end-time="2026-10-02 01:29:29Z" duration="0.006579" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1033" name="ItemRuntimePlayModeTests" fullname="ItemRuntimePlayModeTests" classname="ItemRuntimePlayModeTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-10-02 01:29:29Z" end-time="2026-10-02 01:29:41Z" duration="11.951899" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1044" name="ActorPoseBindingsMatchTheirRealControllers" fullname="ItemRuntimePlayModeTests.ActorPoseBindingsMatchTheirRealControllers" methodname="ActorPoseBindingsMatchTheirRealControllers" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="741293628" result="Passed" start-time="2026-10-02 01:29:29Z" end-time="2026-10-02 01:29:29Z" duration="0.303733" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 9,9s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 26,7s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Orders] CREATE order #51. Total=1
+[VWM:Orders] REGISTER order #51.
+[VWM:DebugAction] Debug order #51 created at (-18.79, 1.08, -25.42) | registered=True.
+[VWM:DebugAction] Prepared registered customer order #51.
+[VWM:ActorSpawn] Unsafe spawn (18.54, 1.68, -52.38) shifted to (20.79, 0.48, -48.48) (distance 4,66m).
+[VWM:ActorSpawn] DEBUG SPAWN 'Default Customer' at (-18.79, 1.08, -26.82) (requested (-18.79, 1.08, -26.82)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Default Customer' spawned near player. prepareDependencies=True.
+[VWM:Orders] ASSIGN order #51 -> actor=e7508d5ad3e348758e871159b394e6d3.
+[VWM:ActorFSM] Default Customer (e7508d5ad3e348758e871159b394e6d3): <none> -> OrderCustomerQueueingState
+[VWM:ActorSpawn] Unsafe spawn (-18.79, 3.01, -26.82) shifted to (-20.09, 1.08, -26.07) (distance 2,45m).
+[VWM:ActorSpawn] Unsafe spawn (18.54, 1.68, -52.38) shifted to (20.79, 0.48, -48.48) (distance 4,66m).
+[VWM:ActorSpawn] DEBUG SPAWN 'Pig' at (-20.09, 1.08, -26.07) (requested (-20.09, 1.08, -26.07)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Pig' spawned near player. prepareDependencies=True.
+[VWM:ActorFSM] Pig (b78719f6b03a4996880a88293f2e335d): <none> -> PigActivityState
+[VWM:ActorSpawn] Unsafe spawn (-18.79, 3.00, -26.82) shifted to (-18.79, 1.08, -23.82) (distance 3,56m).
+[VWM:ActorSpawn] Unsafe spawn (18.54, 1.68, -52.38) shifted to (20.79, 0.48, -48.48) (distance 4,66m).
+[VWM:ActorSpawn] DEBUG SPAWN 'Thief' at (-18.79, 1.08, -23.82) (requested (-18.79, 1.08, -23.82)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Thief' spawned near player. prepareDependencies=True.
+[VWM:ActorRoute] Thief (8a6e874a8f184b1ea6fafa00f4bfa564) fleeing to (20.79, 0.48, -48.48).
+[VWM:ActorFSM] Thief (8a6e874a8f184b1ea6fafa00f4bfa564): <none> -> ThiefFleeingState
+[VWM:Orders] RELEASE order #51; it is Registered again.
+[VWM:DebugAction] Destroy all Actors requested: 3.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1043" name="AllActorPrefabsCanSpawnWithTheirCapabilities" fullname="ItemRuntimePlayModeTests.AllActorPrefabsCanSpawnWithTheirCapabilities" methodname="AllActorPrefabsCanSpawnWithTheirCapabilities" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="1663785188" result="Passed" start-time="2026-10-02 01:29:29Z" end-time="2026-10-02 01:29:30Z" duration="0.363162" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 9,4s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 28,2s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Orders] CREATE order #15. Total=1
+[VWM:Orders] REGISTER order #15.
+[VWM:DebugAction] Debug order #15 created at (-18.79, 1.08, -25.42) | registered=True.
+[VWM:DebugAction] Prepared registered customer order #15.
+[VWM:ActorSpawn] Unsafe spawn (18.54, 1.68, -52.38) shifted to (20.79, 0.48, -48.48) (distance 4,66m).
+[VWM:ActorSpawn] DEBUG SPAWN 'Default Customer' at (-18.79, 1.08, -26.82) (requested (-18.79, 1.08, -26.82)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Default Customer' spawned near player. prepareDependencies=True.
+[VWM:Orders] ASSIGN order #15 -> actor=f2ceff76cc8a474f872e3d5d5b33fa3f.
+[VWM:ActorFSM] Default Customer (f2ceff76cc8a474f872e3d5d5b33fa3f): <none> -> OrderCustomerQueueingState
+[VWM:ActorSpawn] Unsafe spawn (-18.79, 3.02, -26.82) shifted to (-20.09, 1.08, -26.07) (distance 2,45m).
+[VWM:ActorSpawn] Unsafe spawn (18.54, 1.68, -52.38) shifted to (20.79, 0.48, -48.48) (distance 4,66m).
+[VWM:ActorSpawn] DEBUG SPAWN 'Pig' at (-20.09, 1.08, -26.07) (requested (-20.09, 1.08, -26.07)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Pig' spawned near player. prepareDependencies=True.
+[VWM:ActorFSM] Pig (b979f046d0e14ff996352caae0cf6feb): <none> -> PigActivityState
+[VWM:ActorSpawn] Unsafe spawn (-18.79, 3.02, -26.82) shifted to (-18.79, 1.08, -23.82) (distance 3,57m).
+[VWM:ActorSpawn] Unsafe spawn (18.54, 1.68, -52.38) shifted to (20.79, 0.48, -48.48) (distance 4,66m).
+[VWM:ActorSpawn] DEBUG SPAWN 'Thief' at (-18.79, 1.08, -23.82) (requested (-18.79, 1.08, -23.82)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Thief' spawned near player. prepareDependencies=True.
+[VWM:ActorRoute] Thief (78864e8eaf324544a791c14468bc1677) fleeing to (20.79, 0.48, -48.48).
+[VWM:ActorFSM] Thief (78864e8eaf324544a791c14468bc1677): <none> -> ThiefFleeingState
+[VWM:Orders] RELEASE order #15; it is Registered again.
+[VWM:DebugAction] Destroy all Actors requested: 3.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1040" name="BeerSupplyDecrementsOnlyAfterAcceptedStart" fullname="ItemRuntimePlayModeTests.BeerSupplyDecrementsOnlyAfterAcceptedStart" methodname="BeerSupplyDecrementsOnlyAfterAcceptedStart" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="1928050766" result="Passed" start-time="2026-10-02 01:29:30Z" end-time="2026-10-02 01:29:30Z" duration="0.137578" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 9,3s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 22,4s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector paused.
+[VWM:GameEvent] GameEventDirector paused.
+[VWM:GameFlow] Session state: Playing -> Paused.
+[VWM:Encounter] EncounterDirector resumed.
+[VWM:GameEvent] GameEventDirector resumed.
+[VWM:GameFlow] Session state: Paused -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1037" name="CancellationDoesNotRefundResource" fullname="ItemRuntimePlayModeTests.CancellationDoesNotRefundResource" methodname="CancellationDoesNotRefundResource" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="1564896996" result="Passed" start-time="2026-10-02 01:29:30Z" end-time="2026-10-02 01:29:30Z" duration="0.140281" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 6,8s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 27,5s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1045" name="DoorInteractionBlocksTransitionButExplicitIntentCanReverseIt" fullname="ItemRuntimePlayModeTests.DoorInteractionBlocksTransitionButExplicitIntentCanReverseIt" methodname="DoorInteractionBlocksTransitionButExplicitIntentCanReverseIt" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="668339809" result="Passed" start-time="2026-10-02 01:29:30Z" end-time="2026-10-02 01:29:31Z" duration="0.732778" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 9,5s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 29,7s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1034" name="IndependentEffectsSurviveHandReplacement" fullname="ItemRuntimePlayModeTests.IndependentEffectsSurviveHandReplacement" methodname="IndependentEffectsSurviveHandReplacement" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="925239590" result="Passed" start-time="2026-10-02 01:29:31Z" end-time="2026-10-02 01:29:31Z" duration="0.136329" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 6,6s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 27,9s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1041" name="MeleeHitsMultiColliderReceiverOnce" fullname="ItemRuntimePlayModeTests.MeleeHitsMultiColliderReceiverOnce" methodname="MeleeHitsMultiColliderReceiverOnce" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="1154659118" result="Passed" start-time="2026-10-02 01:29:31Z" end-time="2026-10-02 01:29:31Z" duration="0.134962" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 9,1s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 26,6s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1042" name="OldAudioHandleCannotStopReusedEmitter" fullname="ItemRuntimePlayModeTests.OldAudioHandleCannotStopReusedEmitter" methodname="OldAudioHandleCannotStopReusedEmitter" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="696325301" result="Passed" start-time="2026-10-02 01:29:31Z" end-time="2026-10-02 01:29:31Z" duration="0.248165" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 9,7s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 21,1s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1035" name="PauseKeepsTimersAndDoesNotSpendAgain" fullname="ItemRuntimePlayModeTests.PauseKeepsTimersAndDoesNotSpendAgain" methodname="PauseKeepsTimersAndDoesNotSpendAgain" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="628115697" result="Passed" start-time="2026-10-02 01:29:31Z" end-time="2026-10-02 01:29:40Z" duration="9.245269" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 7,3s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 23,6s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector paused.
+[VWM:GameEvent] GameEventDirector paused.
+[VWM:GameFlow] Session state: Playing -> Paused.
+[VWM:Encounter] EncounterDirector resumed.
+[VWM:GameEvent] GameEventDirector resumed.
+[VWM:GameFlow] Session state: Paused -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1039" name="PhoneBlocksHandsWhileIndependentEffectContinues" fullname="ItemRuntimePlayModeTests.PhoneBlocksHandsWhileIndependentEffectContinues" methodname="PhoneBlocksHandsWhileIndependentEffectContinues" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="2040793412" result="Passed" start-time="2026-10-02 01:29:40Z" end-time="2026-10-02 01:29:41Z" duration="0.240713" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 8,3s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 24,6s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1036" name="RejectedItemDoesNotDropHandsOrSpend" fullname="ItemRuntimePlayModeTests.RejectedItemDoesNotDropHandsOrSpend" methodname="RejectedItemDoesNotDropHandsOrSpend" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="616534301" result="Passed" start-time="2026-10-02 01:29:41Z" end-time="2026-10-02 01:29:41Z" duration="0.132534" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 9,6s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 25,9s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1038" name="ScannerDropAndPickupUseTheSameWorldInstance" fullname="ItemRuntimePlayModeTests.ScannerDropAndPickupUseTheSameWorldInstance" methodname="ScannerDropAndPickupUseTheSameWorldInstance" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="1585259953" result="Passed" start-time="2026-10-02 01:29:41Z" end-time="2026-10-02 01:29:41Z" duration="0.129104" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 7,1s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 26,5s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1046" name="LookSnapshotPlayModeTests" fullname="LookSnapshotPlayModeTests" classname="LookSnapshotPlayModeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-10-02 01:29:41Z" end-time="2026-10-02 01:29:41Z" duration="0.025855" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1047" name="DestroyedLookTargetCannotBeInteractedWithOrScanned" fullname="LookSnapshotPlayModeTests.DestroyedLookTargetCannotBeInteractedWithOrScanned" methodname="DestroyedLookTargetCannotBeInteractedWithOrScanned" classname="LookSnapshotPlayModeTests" runstate="Runnable" seed="1655478697" result="Passed" start-time="2026-10-02 01:29:41Z" end-time="2026-10-02 01:29:41Z" duration="0.019427" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1048" name="MovementInteractionPlayModeTests" fullname="MovementInteractionPlayModeTests" classname="MovementInteractionPlayModeTests" runstate="Runnable" testcasecount="5" result="Failed" site="Child" start-time="2026-10-02 01:29:41Z" end-time="2026-10-02 01:29:41Z" duration="0.038524" total="5" passed="0" failed="5" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1049" name="CrouchLowersTheEyeAndKeepsItStable" fullname="MovementInteractionPlayModeTests.CrouchLowersTheEyeAndKeepsItStable" methodname="CrouchLowersTheEyeAndKeepsItStable" classname="MovementInteractionPlayModeTests" runstate="Runnable" seed="2058721427" result="Failed" label="Error" start-time="2026-10-02 01:29:41Z" end-time="2026-10-02 01:29:41Z" duration="0.005971" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1050" name="EquipmentDropsFromTheEyeAlongTheLookDirection" fullname="MovementInteractionPlayModeTests.EquipmentDropsFromTheEyeAlongTheLookDirection" methodname="EquipmentDropsFromTheEyeAlongTheLookDirection" classname="MovementInteractionPlayModeTests" runstate="Runnable" seed="933229945" result="Failed" label="Error" start-time="2026-10-02 01:29:41Z" end-time="2026-10-02 01:29:41Z" duration="0.006388" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1052" name="FTargetStillHighlightsWhileHoldingAPhysicalObject" fullname="MovementInteractionPlayModeTests.FTargetStillHighlightsWhileHoldingAPhysicalObject" methodname="FTargetStillHighlightsWhileHoldingAPhysicalObject" classname="MovementInteractionPlayModeTests" runstate="Runnable" seed="501598223" result="Failed" label="Error" start-time="2026-10-02 01:29:41Z" end-time="2026-10-02 01:29:41Z" duration="0.006591" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1053" name="FullScannerPickupHasAnFOutline" fullname="MovementInteractionPlayModeTests.FullScannerPickupHasAnFOutline" methodname="FullScannerPickupHasAnFOutline" classname="MovementInteractionPlayModeTests" runstate="Runnable" seed="1128829722" result="Failed" label="Error" start-time="2026-10-02 01:29:41Z" end-time="2026-10-02 01:29:41Z" duration="0.006192" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1051" name="PhysicalThrowUsesTheCameraCentreAndRestoresCollisionPairs" fullname="MovementInteractionPlayModeTests.PhysicalThrowUsesTheCameraCentreAndRestoresCollisionPairs" methodname="PhysicalThrowUsesTheCameraCentreAndRestoresCollisionPairs" classname="MovementInteractionPlayModeTests" runstate="Runnable" seed="1710434736" result="Failed" label="Error" start-time="2026-10-02 01:29:41Z" end-time="2026-10-02 01:29:41Z" duration="0.006406" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[SetUp : UnityEngine.MissingReferenceException : The object of type 'UnityEngine.InputSystem.InputSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: data]]></message>
+            <stack-trace><![CDATA[--SetUp
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x0000a] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Internal_CloneSingle (UnityEngine.Object data) [0x00015] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00010] in <d5ea965f39d74501b56f4006ef80da34>:0 
+  at StorePlayModeFixture+<Prepare>d__7.MoveNext () [0x00034] in C:\Projects\Very Wild Berries\Backups\GameplayReturns-2026-10-02\ValidationProject\Assets\Game\Tests\PlayMode\StorePlayModeFixture.cs:31 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:43 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:156 ]]></stack-trace>
+          </failure>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1054" name="VisibilityLifetimePlayModeTests" fullname="VisibilityLifetimePlayModeTests" classname="VisibilityLifetimePlayModeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-10-02 01:29:41Z" end-time="2026-10-02 01:29:41Z" duration="0.130210" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1055" name="DestroyingInactiveVisibilityOwnerLeavesNoOrphanTween" fullname="VisibilityLifetimePlayModeTests.DestroyingInactiveVisibilityOwnerLeavesNoOrphanTween" methodname="DestroyingInactiveVisibilityOwnerLeavesNoOrphanTween" classname="VisibilityLifetimePlayModeTests" runstate="Runnable" seed="1283039641" result="Passed" start-time="2026-10-02 01:29:41Z" end-time="2026-10-02 01:29:41Z" duration="0.123459" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/шакал/AppData/LocalLow/DefaultCompany/Very Wild Berries\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

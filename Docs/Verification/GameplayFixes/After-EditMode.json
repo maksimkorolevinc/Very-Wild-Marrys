@@ -1,0 +1,153 @@
+{
+  "status": "completed",
+  "duration": 0.1,
+  "summary": {
+    "total": 20,
+    "passed": 20,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "ArchitectureRegressionTests.CustomerPrefab_HasExplicitPhoneAndLifetimeWiring",
+      "Status": "Passed",
+      "Duration": 0.0200227,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ArchitectureRegressionTests.CustomerPrefab_UsesNavigationStrategy_NotCrowdAvoidanceMonoBehaviour",
+      "Status": "Passed",
+      "Duration": 0.0004661,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ArchitectureRegressionTests.MigratedPickupPrefabs_ExposeHoldableCapability",
+      "Status": "Passed",
+      "Duration": 0.0086301,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ArchitectureRegressionTests.OrderBoxPrefab_ExposesScanCapability",
+      "Status": "Passed",
+      "Duration": 0.000482,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayBugRegressionTests.DoorOutBackRetainsOvershoot",
+      "Status": "Passed",
+      "Duration": 0.0102086,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayBugRegressionTests.WorldPickupHasNoHeldRenderLayer(\"Scanner\")",
+      "Status": "Passed",
+      "Duration": 0.0021211,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayBugRegressionTests.WorldPickupHasNoHeldRenderLayer(\"Beer\")",
+      "Status": "Passed",
+      "Duration": 0.0001564,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Conduct_OncePenaltyBelongsToEachRunAndObservation",
+      "Status": "Passed",
+      "Duration": 0.0045362,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Health_DeathAndDamageAreTerminal",
+      "Status": "Passed",
+      "Duration": 0.0007185,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Health_RejectsZeroNegativeAndNaNDamage",
+      "Status": "Passed",
+      "Duration": 0.0002313,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.JumpModifiers_StackAndRemoveByOwner",
+      "Status": "Passed",
+      "Duration": 0.0019331,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Recovery_RemovingOneOwnerKeepsTheOther",
+      "Status": "Passed",
+      "Duration": 0.0006457,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Resource_RefillAndResetRespectCapacity",
+      "Status": "Passed",
+      "Duration": 0.0023771,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Resource_RejectedSpendDoesNotChangeStock",
+      "Status": "Passed",
+      "Duration": 0.0002991,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Spots_LeaseIsExclusiveAndReleasedByRun",
+      "Status": "Passed",
+      "Duration": 0.0034305,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.CameraIndicator_NormalizesOversizedIndicatorGraphic",
+      "Status": "Passed",
+      "Duration": 0.0034966,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.ReputationView_UsesRectHeightForVerticalBar",
+      "Status": "Passed",
+      "Duration": 0.0020924,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.ShowMainUI_RevealsGameplayCanvasGroup",
+      "Status": "Passed",
+      "Duration": 0.0019166,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.StressBarView_UpdatesFillAndColor",
+      "Status": "Passed",
+      "Duration": 0.0010996,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.StressBarView_UsesRectWidth",
+      "Status": "Passed",
+      "Duration": 0.0005099,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

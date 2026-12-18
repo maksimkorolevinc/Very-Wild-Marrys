@@ -1,0 +1,17 @@
+{
+  "output": null,
+  "diagnostics": [],
+  "success": true,
+  "result": {
+    "scene": "Assets/Game/Scenes/Game/Store.unity",
+    "dirty": false,
+    "playing": false,
+    "background": false,
+    "focusCameraEnabled": false,
+    "focusCameraPriority": 0,
+    "profile": "Assets/Game/Orders/Content/Computer/OrderComputerPostEffects.asset",
+    "anchorParent": "CharCam",
+    "playerView": "CharCam",
+    "computerCount": 1
+  }
+}

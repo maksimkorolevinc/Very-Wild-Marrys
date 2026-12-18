@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f977682c67076a4f9a1fb779d211d2f, type: 3}
+  m_Name: VolcanoEvent
+  m_EditorClassIdentifier: GameEvents::GameEvents.GameEventDefinition
+  stableId: event.volcano
+  displayName:
+    russian: "\u0418\u0437\u0432\u0435\u0440\u0436\u0435\u043D\u0438\u0435 \u0432\u0443\u043B\u043A\u0430\u043D\u0430"
+    english: Volcanic Eruption
+  exclusiveGroup: {fileID: 11400000, guid: 4845242a723786b4da8e67272d2f71cf, type: 2}
+  weight: 0.65
+  cooldownSeconds: 180
+  activeDurationSeconds: 60
+  tags:
+  - {fileID: 11400000, guid: 4845242a723786b4da8e67272d2f71cf, type: 2}
+  conditions: []
+  effects:
+  - {fileID: 11400000, guid: 70fb8360df456584180225d15f7dba08, type: 2}

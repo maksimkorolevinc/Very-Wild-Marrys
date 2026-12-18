@@ -1,0 +1,11 @@
+--- 
+
++++ 
+
+@@ -36622,4 +36622,5 @@
+
+   customerDismissal: {fileID: 11400000, guid: 446d0e41f0e55b34bb9d9b0698700fb0, type: 2}
+   gameEventCatalog: {fileID: 11400000, guid: ec8b6769385705940a2e0f761acbefdb, type: 2}
++  volcanoEventScene: {fileID: 0}
+   runtimeDebugOverlay: {fileID: 27263019}
+   moneyViews:

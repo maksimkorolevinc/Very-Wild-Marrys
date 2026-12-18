@@ -1,0 +1,209 @@
+{
+  "status": "completed",
+  "duration": 19.4,
+  "summary": {
+    "total": 28,
+    "passed": 27,
+    "failed": 1,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "ActorCapabilityPlayModeTests.ActorLifetime_DespawnsActorObject",
+      "Status": "Passed",
+      "Duration": 0.0173897,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ActorCapabilityPlayModeTests.PhoneScannable_ForwardsScanToExplicitReceiver",
+      "Status": "Passed",
+      "Duration": 0.0173911,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoorLifetimePlayModeTests.DisablingAutomaticDoorDoesNotRecreateTweenManager",
+      "Status": "Passed",
+      "Duration": 0.6163661,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoorLifetimePlayModeTests.DisablingAutomaticDoorDuringClosingAppliesClosedPose",
+      "Status": "Passed",
+      "Duration": 0.7266694,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.CancelledBeerDropsAnEmptyPickableBottle",
+      "Status": "Passed",
+      "Duration": 1.8852745,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.DebugCheckboxesSurviveSessionReset",
+      "Status": "Passed",
+      "Duration": 0.1918979,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.EscapeClosesComputerBeforePausingGameplay",
+      "Status": "Passed",
+      "Duration": 0.1807728,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.FinishedBeerDropsAnEmptyPickableBottle",
+      "Status": "Passed",
+      "Duration": 0.1624429,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.FocusBlocksControlsAndKeepsIndependentEffectsRunning",
+      "Status": "Passed",
+      "Duration": 0.2783629,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.FocusCameraDoesNotMoveThePhysicallyHeldObject",
+      "Status": "Failed",
+      "Duration": 1.2743621,
+      "Message": "  A Cinemachine transition must not teleport the held world object to the computer.\r\n  Expected: less than 0.100000001f\r\n  But was:  0.111356974f\r\n",
+      "StackTrace": "at GameplayInteractionPlayModeTests+<FocusCameraDoesNotMoveThePhysicallyHeldObject>d__17.MoveNext () [0x0010f] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Tests\\PlayMode\\GameplayInteractionPlayModeTests.cs:266\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@7a3849e09bd0\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:52\r\n"
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.InteractionAndPickupHintsUseSeparateViews",
+      "Status": "Passed",
+      "Duration": 0.1611743,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.PauseAndDisabledComputerReleaseFocus",
+      "Status": "Passed",
+      "Duration": 0.1722848,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.RaycastShowsTheCorrectFAndEHint",
+      "Status": "Passed",
+      "Duration": 0.8711047,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.ScannerDropRestoresWorldRendering",
+      "Status": "Passed",
+      "Duration": 0.1817418,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.ActorPoseBindingsMatchTheirRealControllers",
+      "Status": "Passed",
+      "Duration": 0.329293,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.AllActorPrefabsCanSpawnWithTheirCapabilities",
+      "Status": "Passed",
+      "Duration": 0.406323,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.BeerSupplyDecrementsOnlyAfterAcceptedStart",
+      "Status": "Passed",
+      "Duration": 0.1679819,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.CancellationDoesNotRefundResource",
+      "Status": "Passed",
+      "Duration": 0.1650608,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.DoorInteractionBlocksTransitionButExplicitIntentCanReverseIt",
+      "Status": "Passed",
+      "Duration": 0.7680753,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.IndependentEffectsSurviveHandReplacement",
+      "Status": "Passed",
+      "Duration": 0.17078,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.MeleeHitsMultiColliderReceiverOnce",
+      "Status": "Passed",
+      "Duration": 0.1736386,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.OldAudioHandleCannotStopReusedEmitter",
+      "Status": "Passed",
+      "Duration": 0.303512,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.PauseKeepsTimersAndDoesNotSpendAgain",
+      "Status": "Passed",
+      "Duration": 9.2774541,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.PhoneBlocksHandsWhileIndependentEffectContinues",
+      "Status": "Passed",
+      "Duration": 0.2875801,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.RejectedItemDoesNotDropHandsOrSpend",
+      "Status": "Passed",
+      "Duration": 0.1914463,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.ScannerDropAndPickupUseTheSameWorldInstance",
+      "Status": "Passed",
+      "Duration": 0.1883483,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LookSnapshotPlayModeTests.DestroyedLookTargetCannotBeInteractedWithOrScanned",
+      "Status": "Passed",
+      "Duration": 0.0226636,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "VisibilityLifetimePlayModeTests.DestroyingInactiveVisibilityOwnerLeavesNoOrphanTween",
+      "Status": "Passed",
+      "Duration": 0.1444629,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

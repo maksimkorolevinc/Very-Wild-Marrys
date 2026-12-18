@@ -1,0 +1,26 @@
+{
+  "success": true,
+  "command": "command console",
+  "data": {
+    "command": "console",
+    "parameters": {
+      "level": "warn",
+      "since": "7666",
+      "tail": "100"
+    },
+    "result": {
+      "entries": [],
+      "cursor": 8993,
+      "returned": 0,
+      "dropped": false
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

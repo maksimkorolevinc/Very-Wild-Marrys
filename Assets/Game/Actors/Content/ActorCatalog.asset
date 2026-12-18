@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f471a8589bdde94aa94f9eb4a8836ce, type: 3}
+  m_Name: ActorCatalog
+  m_EditorClassIdentifier: Encounters::Encounters.ActorCatalog
+  actors:
+  - {fileID: 11400000, guid: ab08c1bc325807549a8c85bd4e51e4f5, type: 2}
+  - {fileID: 11400000, guid: 45ed68e1889aeab4b9f500b9847ba321, type: 2}
+  - {fileID: 11400000, guid: ac081fa7799c794479c2f5e269a5d872, type: 2}
+  - {fileID: 11400000, guid: 823b662f7f2cce24a9627bd3f6bda978, type: 2}
+  - {fileID: 11400000, guid: bf5224991a1e1bb47a49c3ca70c132f6, type: 2}

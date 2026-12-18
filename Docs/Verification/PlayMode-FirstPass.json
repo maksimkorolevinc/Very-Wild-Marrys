@@ -1,0 +1,97 @@
+{
+  "status": "completed",
+  "duration": 4.29,
+  "summary": {
+    "total": 12,
+    "passed": 10,
+    "failed": 2,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "ActorCapabilityPlayModeTests.ActorLifetime_DespawnsActorObject",
+      "Status": "Passed",
+      "Duration": 0.018584,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ActorCapabilityPlayModeTests.PhoneScannable_ForwardsScanToExplicitReceiver",
+      "Status": "Passed",
+      "Duration": 0.0147871,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.AllActorPrefabsCanSpawnWithTheirCapabilities",
+      "Status": "Passed",
+      "Duration": 2.2159458,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.BeerSupplyDecrementsOnlyAfterAcceptedStart",
+      "Status": "Passed",
+      "Duration": 0.2484998,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.CancellationDoesNotRefundResource",
+      "Status": "Passed",
+      "Duration": 0.2220683,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.IndependentEffectsSurviveHandReplacement",
+      "Status": "Passed",
+      "Duration": 0.244873,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.MeleeHitsMultiColliderReceiverOnce",
+      "Status": "Passed",
+      "Duration": 0.2190915,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.OldAudioHandleCannotStopReusedEmitter",
+      "Status": "Passed",
+      "Duration": 0.3086517,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.PauseKeepsTimersAndDoesNotSpendAgain",
+      "Status": "Failed",
+      "Duration": 0.2015983,
+      "Message": "  Expected: 3\r\n  But was:  0\r\n",
+      "StackTrace": "at ItemRuntimePlayModeTests+<PauseKeepsTimersAndDoesNotSpendAgain>d__14.MoveNext () [0x0007f] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Tests\\PlayMode\\ItemRuntimePlayModeTests.cs:52\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@7a3849e09bd0\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:52\r\n"
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.PhoneBlocksHandsWhileIndependentEffectContinues",
+      "Status": "Failed",
+      "Duration": 0.1770582,
+      "Message": "System.NullReferenceException : Object reference not set to an instance of an object",
+      "StackTrace": "  at ItemRuntimePlayModeTests+<PhoneBlocksHandsWhileIndependentEffectContinues>d__18.MoveNext () [0x00049] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Tests\\PlayMode\\ItemRuntimePlayModeTests.cs:84 \r\n  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@7a3849e09bd0\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:52 "
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.RejectedItemDoesNotDropHandsOrSpend",
+      "Status": "Passed",
+      "Duration": 0.1860293,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.ScannerDropAndPickupUseTheSameWorldInstance",
+      "Status": "Passed",
+      "Duration": 0.1954533,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

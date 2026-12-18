@@ -1,0 +1,41 @@
+{
+  "name": "Game.PlayModeTests",
+  "references": [
+    "Game.Localization",
+    "Core",
+    "Actors",
+    "Orders",
+    "Dialogue",
+    "Delivery",
+    "GameFlow",
+    "GameEvents",
+    "Encounters",
+    "GameplayTags",
+    "Economy",
+    "Progression",
+    "Interaction",
+    "Surveillance",
+    "GamePresentation",
+    "VContainer",
+    "Unity.InputSystem",
+    "Unity.Cinemachine",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
+    "Unity.Splines",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.VisualEffectGraph.Runtime",
+    "DOTween.Modules",
+    "Game.Runtime"
+  ],
+  "includePlatforms": [],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll",
+    "DOTween.dll"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false
+}

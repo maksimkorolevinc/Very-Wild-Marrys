@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "duration": 3.26,
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "GameplayInteractionPlayModeTests.FocusCameraDoesNotMoveThePhysicallyHeldObject",
+      "Status": "Failed",
+      "Duration": 3.2346927,
+      "Message": "  A Cinemachine transition must not teleport the held world object to the computer. Player movement: 0,1100 m; movement relative to player: 0,0000 m.\r\n  Expected: less than 0.100000001f\r\n  But was:  0.109982967f\r\n",
+      "StackTrace": "at GameplayInteractionPlayModeTests+<FocusCameraDoesNotMoveThePhysicallyHeldObject>d__17.MoveNext () [0x0014a] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Tests\\PlayMode\\GameplayInteractionPlayModeTests.cs:269\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@7a3849e09bd0\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:52\r\n"
+    }
+  ]
+}

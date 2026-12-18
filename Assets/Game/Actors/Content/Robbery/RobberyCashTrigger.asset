@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: feb92e8838abaf044a5675f959d196cf, type: 3}
+  m_Name: RobberyCashTrigger
+  m_EditorClassIdentifier: Dialogue::DialogueSystem.DialogueTriggerDefinition
+  stableId: trigger.robberycash
+  cue: {fileID: 11400000, guid: 60732a331484f4645a7c3c802e0fbb39, type: 2}
+  dialogue: {fileID: 11400000, guid: e8e7158575dab334a9e08c7eaec93e09, type: 2}
+  chance: 1
+  oncePerRun: 0
+  cooldownSeconds: 0
+  conditions: []

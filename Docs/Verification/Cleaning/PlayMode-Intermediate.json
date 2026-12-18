@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "command": "command test_status",
+  "data": {
+    "command": "test_status",
+    "parameters": {},
+    "result": "{\r\n  \"status\": \"completed\",\r\n  \"duration\": 35.08,\r\n  \"summary\": {\r\n    \"total\": 8,\r\n    \"passed\": 7,\r\n    \"failed\": 1,\r\n    \"skipped\": 0,\r\n    \"inconclusive\": 0\r\n  },\r\n  \"results\": [\r\n    {\r\n      \"FullName\": \"CleaningPlayModeTests.ACleanCustomerDoesNotLeaveDirt\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 9.8881291,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"CleaningPlayModeTests.ASelectedWalkingCustomerLeavesOnlyOnePatch\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 7.737955,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"CleaningPlayModeTests.BroomStillHitsOutsideDirtAndDoesNotHitWhileCleaning\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 2.6222288,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"CleaningPlayModeTests.CompletionShowsOneAnimatedCheckmarkAndTheNextSessionResetsTheScenePatch\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 7.044056,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"CleaningPlayModeTests.HoldingTheMouseCleansTheRealDecalAndReleasePreservesProgress\",\r\n      \"Status\": \"Failed\",\r\n      \"Duration\": 3.1283034,\r\n      \"Message\": \"  Expected: greater than 9.99999975E-05f\\r\\n  But was:  9.44561816E-06f\\r\\n\",\r\n      \"StackTrace\": \"at CleaningPlayModeTests+<HoldingTheMouseCleansTheRealDecalAndReleasePreservesProgress>d__0.MoveNext () [0x0026b] in C:\\\\Projects\\\\Very Wild Berries\\\\Assets\\\\Game\\\\Tests\\\\PlayMode\\\\CleaningPlayModeTests.cs:48\\r\\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\\\Library\\\\PackageCache\\\\com.unity.test-framework@7a3849e09bd0\\\\UnityEngine.TestRunner\\\\NUnitExtensions\\\\Attributes\\\\TestEnumerator.cs:52\\r\\n\"\r\n    },\r\n    {\r\n      \"FullName\": \"CleaningPlayModeTests.PauseHandBlockingAndDroppingTheBroomStopCleaningWithoutResettingDirt\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 3.9031702,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"CleaningPlayModeTests.SpawnedDirtUsesOnlyTheStoreFloorAndReleasesItsObjectsOnCleanAndStop\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 0.2133793,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"CleaningPlayModeTests.SuccessFeedbackUsesCommittedOrdersAndReturnsAndRejectsWrongOrRepeatedRequests\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 0.5020784,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    }\r\n  ]\r\n}",
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

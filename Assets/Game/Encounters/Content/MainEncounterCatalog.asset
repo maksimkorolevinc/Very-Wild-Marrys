@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19736fbdc69c75140aff81d1f72c789a, type: 3}
+  m_Name: MainEncounterCatalog
+  m_EditorClassIdentifier: Encounters::Encounters.EncounterCatalog
+  encounters:
+  - {fileID: 11400000, guid: d50f85dd264599c43a6c7500781b8b0e, type: 2}
+  - {fileID: 11400000, guid: f0508e67c38b714448d8247eb0fbe55a, type: 2}
+  - {fileID: 11400000, guid: 41bc15d2113f4c547916ac299fb99713, type: 2}
+  - {fileID: 11400000, guid: b07b8eedb2dc92b46a111318d271be3c, type: 2}

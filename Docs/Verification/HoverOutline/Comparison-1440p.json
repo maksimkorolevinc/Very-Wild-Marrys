@@ -1,0 +1,74 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Temp/HoverOutlineInvestigation/OutlineInvestigation.cs",
+      "entry": "MeasureHoverOutline.Compare1440"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 211,
+      "executeMs": 2818,
+      "assemblyName": "PipelineRunScript_OutlineInvestigation_c55a455deecb42f28f590d8ad1336137",
+      "success": true,
+      "result": {
+        "label": "Compare",
+        "size": "2560x1440",
+        "large": false,
+        "batchSize": 28,
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "samples": {
+          "Off": [
+            2.7143607142857142,
+            2.6622678571428575,
+            2.4771107142857143,
+            2.525689285714286,
+            1.7793678571428573,
+            2.4753607142857144,
+            2.3737285714285714,
+            2.617260714285714
+          ],
+          "Optimized": [
+            2.300521428571429,
+            2.7995642857142857,
+            3.1994000000000002,
+            2.497164285714286,
+            2.332414285714286,
+            2.7184,
+            2.605146428571429,
+            2.213339285714286
+          ],
+          "Original": [
+            3.772682142857143,
+            3.9233000000000002,
+            4.048050000000001,
+            4.043935714285714,
+            4.873614285714287,
+            3.6644178571428574,
+            3.944728571428572,
+            4.000653571428572
+          ]
+        },
+        "medianMs": {
+          "Off": 2.5014000000000003,
+          "Optimized": 2.5511553571428576,
+          "Original": 3.9726910714285717
+        },
+        "addedMs": {
+          "Off": 0,
+          "Optimized": 0.18435714285714289,
+          "Original": 1.4508196428571432
+        }
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

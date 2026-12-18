@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "command": "command console",
+  "data": {
+    "command": "console",
+    "parameters": {
+      "level": "error",
+      "tail": "1"
+    },
+    "result": {
+      "entries": [
+        {
+          "seq": 3322,
+          "timestampUtc": "2026-10-02T11:49:14.458198Z",
+          "level": "error",
+          "message": "Assets\\Game\\Tests\\PlayMode\\CleaningPlayModeTests.cs(220,60): error CS1061: 'ServeOrderResult' does not contain a definition for 'Correct' and no accessible extension method 'Correct' accepting a first argument of type 'ServeOrderResult' could be found (are you missing a using directive or an assembly reference?)",
+          "stackTrace": ""
+        }
+      ],
+      "cursor": 3322,
+      "returned": 1,
+      "dropped": false
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7dbabce9bb1bf445be0e9d677e1278c, type: 3}
+  m_Name: CustomerVisit
+  m_EditorClassIdentifier: Encounters::Encounters.EncounterDefinition
+  stableId: encounter.customer_visit
+  displayName:
+    russian: "\u0412\u0438\u0437\u0438\u0442 \u043F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044F"
+    english: Customer Visit
+  weight: 1
+  cooldownSeconds: 3
+  maxConcurrent: 1
+  tags:
+  - {fileID: 11400000, guid: f8ac487997acc4a4583a25b83d8043dd, type: 2}
+  - {fileID: 11400000, guid: 5ff44a7c11472264c8cbb450a0e4d12c, type: 2}
+  conditions:
+  - {fileID: 11400000, guid: 49ce9ab58c93529458c97734473f7cd7, type: 2}
+  spawnTogether: 0
+  actors:
+  - actor: {fileID: 11400000, guid: ab08c1bc325807549a8c85bd4e51e4f5, type: 2}
+    count: 1
+    alternatives:
+    - {fileID: 11400000, guid: 823b662f7f2cce24a9627bd3f6bda978, type: 2}
+  outcomeRewards:
+  - outcome: {fileID: 11400000, guid: 846e972681161c14d8cf829ea7150338, type: 2}
+    reputation: 5
+    minimumPayment: 10
+    maximumPayment: 30
+  - outcome: {fileID: 11400000, guid: 4f4115bde13f87e47b020ee013b5dfd2, type: 2}
+    reputation: -15
+    minimumPayment: 0
+    maximumPayment: 0

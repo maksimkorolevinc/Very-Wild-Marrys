@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a817a64f694fe7f46a404338fd7c9fdc, type: 3}
+  m_Name: RobberyCashDialogue
+  m_EditorClassIdentifier: Dialogue::DialogueSystem.DialogueDefinition
+  stableId: dialogue.robberycash
+  lines:
+  - speaker:
+      russian: "\u0413\u043B\u0430\u0432\u0430\u0440\u044C"
+      english: Gang Leader
+    text:
+      russian: "\u042D\u0442\u043E \u043E\u0433\u0440\u0430\u0431\u043B\u0435\u043D\u0438\u0435. \u0414\u0435\u043D\u044C\u0433\u0438 \u0438\u0437 \u043A\u0430\u0441\u0441\u044B \u043D\u0430 \u0441\u0442\u043E\u0439\u043A\u0443."
+      english: This is a robbery. Put the cash from the register on the counter.
+    charactersPerSecond: 46

@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "checks": [
+    {
+      "path": "Assets/Game/Scenes/Game/Store.unity",
+      "sourceHash": "b5642b8b7a1d5bd75fb3845f09350a65c1c85ea9bc3d64d043fbc109b633426b",
+      "validatedHash": "b5642b8b7a1d5bd75fb3845f09350a65c1c85ea9bc3d64d043fbc109b633426b",
+      "sameContent": true,
+      "sameGuid": true
+    },
+    {
+      "path": "Assets/Game/Orders/Content/Computer/OrderComputerScreen.prefab",
+      "sourceHash": "0218c19d1d4061d4697a0b84dbee747536a176dba171eea91293e0a790570b19",
+      "validatedHash": "0218c19d1d4061d4697a0b84dbee747536a176dba171eea91293e0a790570b19",
+      "sameContent": true,
+      "sameGuid": true
+    },
+    {
+      "path": "Assets/Game/Actors/Content/Customer/Customer.prefab",
+      "sourceHash": "d4441175986c1ab387ab729504e39ca41303f53c7d93bfe436637ef326d4e2e6",
+      "validatedHash": "d4441175986c1ab387ab729504e39ca41303f53c7d93bfe436637ef326d4e2e6",
+      "sameContent": true,
+      "sameGuid": true
+    },
+    {
+      "path": "Assets/Game/Actors/Content/Customer/CustomerReturns.asset",
+      "sourceHash": "0d51232dbc7c3c7658eef42a4999d6ecaba720742cc97863f36264738656f9bd",
+      "validatedHash": "0d51232dbc7c3c7658eef42a4999d6ecaba720742cc97863f36264738656f9bd",
+      "sameContent": true,
+      "sameGuid": true
+    },
+    {
+      "path": "Assets/Game/Orders/Content/Computer/TerminalVHS.mat",
+      "sourceHash": "ff556dd4f12ffa289ff6f8612c9e4625491bec8d179297f60eac04de65dab6fb",
+      "validatedHash": "ff556dd4f12ffa289ff6f8612c9e4625491bec8d179297f60eac04de65dab6fb",
+      "sameContent": true,
+      "sameGuid": true
+    },
+    {
+      "path": "ProjectSettings/ProjectSettings.asset",
+      "sourceHash": "1354f562e342f3c60a368042cd9c5bfde95bc4e9cd5c3a46560aad7053c7ba2c",
+      "validatedHash": "1354f562e342f3c60a368042cd9c5bfde95bc4e9cd5c3a46560aad7053c7ba2c",
+      "sameContent": true,
+      "sameGuid": true
+    }
+  ],
+  "preservedDynamicFontCache": true
+}

@@ -1,0 +1,97 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Temp/HoverOutlineInvestigation/OutlineInvestigation.cs",
+      "entry": "MeasureHoverOutline.Attribute"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 235,
+      "executeMs": 3378,
+      "assemblyName": "PipelineRunScript_OutlineInvestigation_9483715bdffa4a2db24de258ab1af9a2",
+      "success": true,
+      "result": {
+        "label": "Attribute",
+        "size": "1920x1080",
+        "batchSize": 20,
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "samples": {
+          "Off": [
+            2.613295,
+            2.4101000000000004,
+            2.395525,
+            2.1442900000000003,
+            2.4523800000000002,
+            2.2461200000000003
+          ],
+          "Original": [
+            3.147415,
+            3.888125,
+            3.6145700000000005,
+            3.7668350000000004,
+            3.3423500000000006,
+            3.584825
+          ],
+          "SkipFill": [
+            3.0133,
+            2.916005,
+            3.1439150000000002,
+            3.0056800000000004,
+            2.693985,
+            2.73881
+          ],
+          "SkipKernel": [
+            2.52759,
+            3.26023,
+            3.2143500000000005,
+            3.31434,
+            1.8142500000000001,
+            3.4307500000000006
+          ],
+          "MaskAndCopies": [
+            2.760255,
+            2.096845,
+            1.36843,
+            2.49987,
+            2.300395,
+            2.503375
+          ],
+          "MaskOnly": [
+            2.00364,
+            2.2232200000000004,
+            2.15212,
+            2.469745,
+            2.410635,
+            2.499015
+          ]
+        },
+        "medianMs": {
+          "Off": 2.4028125000000005,
+          "Original": 3.5996975000000004,
+          "SkipFill": 2.9608425,
+          "SkipKernel": 3.2372900000000002,
+          "MaskAndCopies": 2.4001325,
+          "MaskOnly": 2.3169275000000003
+        },
+        "addedMs": {
+          "Off": 0,
+          "Original": 1.196885,
+          "SkipFill": 0.5580299999999996,
+          "SkipKernel": 0.8344774999999998,
+          "MaskAndCopies": -0.002680000000000682,
+          "MaskOnly": -0.08588500000000021
+        }
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

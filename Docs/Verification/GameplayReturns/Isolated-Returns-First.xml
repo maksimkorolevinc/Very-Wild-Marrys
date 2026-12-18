@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Failed(Child)" total="3" passed="0" failed="3" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-10-02 00:57:40Z" end-time="2026-10-02 00:57:54Z" duration="14,6318578">
+  <test-suite type="TestSuite" id="1059" name="Very Wild Berries" fullname="Very Wild Berries" runstate="Runnable" testcasecount="43" result="Failed" site="Child" start-time="2026-10-02 00:57:40Z" end-time="2026-10-02 00:57:54Z" duration="14.631858" total="3" passed="0" failed="3" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1055" name="Game.PlayModeTests.dll" fullname="C:/Projects/Very Wild Berries/Backups/GameplayReturns-2026-10-02/ValidationProject/Library/ScriptAssemblies/Game.PlayModeTests.dll" runstate="Runnable" testcasecount="43" result="Failed" site="Child" start-time="2026-10-02 00:57:40Z" end-time="2026-10-02 00:57:54Z" duration="14.624387" total="3" passed="0" failed="3" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="7992" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestFixture" id="1014" name="CustomerReturnPlayModeTests" fullname="CustomerReturnPlayModeTests" classname="CustomerReturnPlayModeTests" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-10-02 00:57:40Z" end-time="2026-10-02 00:57:54Z" duration="14.622417" total="3" passed="0" failed="3" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1015" name="ReturnAfterFittingRoom" fullname="CustomerReturnPlayModeTests.ReturnAfterFittingRoom" methodname="ReturnAfterFittingRoom" classname="CustomerReturnPlayModeTests" runstate="Runnable" seed="1862958708" result="Failed" start-time="2026-10-02 00:57:40Z" end-time="2026-10-02 00:57:50Z" duration="10.012346" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[  World-space button is not reachable through the UI raycaster: Back Button
+  Expected: True
+  But was:  False
+]]></message>
+            <stack-trace><![CDATA[at CustomerReturnPlayModeTests.Click (UnityEngine.UI.Button button) [0x00073] in C:\Projects\Very Wild Berries\Assets\Game\Tests\PlayMode\CustomerReturnPlayModeTests.cs:155
+at CustomerReturnPlayModeTests+<CompleteReturn>d__2.MoveNext () [0x009ae] in C:\Projects\Very Wild Berries\Assets\Game\Tests\PlayMode\CustomerReturnPlayModeTests.cs:104
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 8,3s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 21,7s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Orders] CREATE order #820. Total=1
+[VWM:Orders] REGISTER order #820.
+[VWM:ActorSpawn] Unsafe spawn (18.54, 1.68, -52.38) shifted to (20.79, 0.48, -48.48) (distance 4,66m).
+[VWM:ActorSpawn] DEBUG SPAWN 'Default Customer' at (-15.91, 1.08, -21.40) (requested (-15.91, 1.85, -21.40)) | exit=(20.79, 0.48, -48.48).
+[VWM:Orders] ASSIGN order #820 -> actor=a87b400fd85b491ba82ddf5c0007c2d8.
+[VWM:ActorFSM] Default Customer (a87b400fd85b491ba82ddf5c0007c2d8): <none> -> OrderCustomerQueueingState
+[VWM:ActorFSM] Default Customer (a87b400fd85b491ba82ddf5c0007c2d8): OrderCustomerQueueingState -> OrderCustomerShowingPhoneState
+[VWM:ActorFSM] Default Customer (a87b400fd85b491ba82ddf5c0007c2d8): OrderCustomerShowingPhoneState -> OrderCustomerWaitingState
+[VWM:Orders] COMPLETE order #820.
+[VWM:ActorFSM] Default Customer (a87b400fd85b491ba82ddf5c0007c2d8): OrderCustomerWaitingState -> OrderCustomerActivityState
+[VWM:ActorFSM] Default Customer (a87b400fd85b491ba82ddf5c0007c2d8): OrderCustomerActivityState -> OrderCustomerReturnDelayState
+[VWM:Encounter] EncounterDirector paused.
+[VWM:GameEvent] GameEventDirector paused.
+[VWM:GameFlow] Session state: Playing -> Paused.
+[VWM:Encounter] EncounterDirector resumed.
+[VWM:GameEvent] GameEventDirector resumed.
+[VWM:GameFlow] Session state: Paused -> Playing.
+[VWM:ActorFSM] Default Customer (a87b400fd85b491ba82ddf5c0007c2d8): OrderCustomerReturnDelayState -> OrderCustomerQueueingState
+[VWM:ActorFSM] Default Customer (a87b400fd85b491ba82ddf5c0007c2d8): OrderCustomerQueueingState -> OrderCustomerShowingPhoneState
+[VWM:ActorFSM] Default Customer (a87b400fd85b491ba82ddf5c0007c2d8): OrderCustomerShowingPhoneState -> OrderCustomerWaitingState
+[VWM:ActorFSM] Default Customer (a87b400fd85b491ba82ddf5c0007c2d8): OrderCustomerWaitingState -> OrderCustomerLeavingState
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1016" name="ReturnAfterHome" fullname="CustomerReturnPlayModeTests.ReturnAfterHome" methodname="ReturnAfterHome" classname="CustomerReturnPlayModeTests" runstate="Runnable" seed="1695349372" result="Failed" start-time="2026-10-02 00:57:50Z" end-time="2026-10-02 00:57:54Z" duration="4.457734" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[  State=Paused; brain=OrderCustomerReturnDelayState; actorResolved=False
+  Expected: less than 0.00999999978f
+  But was:  1.03894007f
+]]></message>
+            <stack-trace><![CDATA[at CustomerReturnPlayModeTests+<CompleteReturn>d__2.MoveNext () [0x00511] in C:\Projects\Very Wild Berries\Assets\Game\Tests\PlayMode\CustomerReturnPlayModeTests.cs:74
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 8,9s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 26,2s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Orders] CREATE order #820. Total=1
+[VWM:Orders] REGISTER order #820.
+[VWM:ActorSpawn] Unsafe spawn (18.54, 1.68, -52.38) shifted to (20.79, 0.48, -48.48) (distance 4,66m).
+[VWM:ActorSpawn] DEBUG SPAWN 'Default Customer' at (-15.91, 1.08, -21.40) (requested (-15.91, 1.85, -21.40)) | exit=(20.79, 0.48, -48.48).
+[VWM:Orders] ASSIGN order #820 -> actor=22397c1912054deba2fb44c14a25e509.
+[VWM:ActorFSM] Default Customer (22397c1912054deba2fb44c14a25e509): <none> -> OrderCustomerQueueingState
+[VWM:ActorFSM] Default Customer (22397c1912054deba2fb44c14a25e509): OrderCustomerQueueingState -> OrderCustomerShowingPhoneState
+[VWM:ActorFSM] Default Customer (22397c1912054deba2fb44c14a25e509): OrderCustomerShowingPhoneState -> OrderCustomerWaitingState
+[VWM:Orders] COMPLETE order #820.
+[VWM:ActorFSM] Default Customer (22397c1912054deba2fb44c14a25e509): OrderCustomerWaitingState -> OrderCustomerLeavingState
+[VWM:ActorFSM] Default Customer (22397c1912054deba2fb44c14a25e509): OrderCustomerLeavingState -> OrderCustomerReturnDelayState
+[VWM:Encounter] EncounterDirector paused.
+[VWM:GameEvent] GameEventDirector paused.
+[VWM:GameFlow] Session state: Playing -> Paused.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Paused -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1017" name="StoppingTheSessionClearsQueuedVisitorsAndDetachedReturnParcels" fullname="CustomerReturnPlayModeTests.StoppingTheSessionClearsQueuedVisitorsAndDetachedReturnParcels" methodname="StoppingTheSessionClearsQueuedVisitorsAndDetachedReturnParcels" classname="CustomerReturnPlayModeTests" runstate="Runnable" seed="1345268160" result="Failed" start-time="2026-10-02 00:57:54Z" end-time="2026-10-02 00:57:54Z" duration="0.139977" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[  Expected: True
+  But was:  False
+]]></message>
+            <stack-trace><![CDATA[at CustomerReturnPlayModeTests+<StoppingTheSessionClearsQueuedVisitorsAndDetachedReturnParcels>d__3.MoveNext () [0x000fb] in C:\Projects\Very Wild Berries\Assets\Game\Tests\PlayMode\CustomerReturnPlayModeTests.cs:121
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 7,9s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 22,5s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Orders] CREATE order #830. Total=1
+[VWM:Orders] REGISTER order #830.
+[VWM:ActorSpawn] Unsafe spawn (-15.91, 1.85, -18.20) shifted to (-17.21, 1.08, -18.95) (distance 1,69m).
+[VWM:ActorSpawn] Unsafe spawn (18.54, 1.68, -52.38) shifted to (20.79, 0.48, -48.48) (distance 4,66m).
+[VWM:ActorSpawn] DEBUG SPAWN 'Default Customer' at (-17.21, 1.08, -18.95) (requested (-15.91, 1.85, -18.20)) | exit=(20.79, 0.48, -48.48).
+[VWM:Orders] ASSIGN order #830 -> actor=d7dde39c53c14289b2952f28235e63e3.
+[VWM:ActorFSM] Default Customer (d7dde39c53c14289b2952f28235e63e3): <none> -> OrderCustomerQueueingState
+[VWM:Orders] RELEASE order #830; it is Registered again.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/шакал/AppData/LocalLow/DefaultCompany/Very Wild Berries\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

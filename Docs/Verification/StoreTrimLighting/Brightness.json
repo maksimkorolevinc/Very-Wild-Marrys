@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Пол в зале",
+    "frame": "04-Sales-Floor.png",
+    "rectangle": [
+      478,
+      655,
+      885,
+      831
+    ],
+    "draft": {
+      "median": 111,
+      "whitePixels": 0,
+      "pixels": 71632
+    },
+    "after": {
+      "median": 135,
+      "whitePixels": 0,
+      "pixels": 71632
+    }
+  },
+  {
+    "name": "Проход на складе",
+    "frame": "05-Warehouse.png",
+    "rectangle": [
+      955,
+      571,
+      1313,
+      804
+    ],
+    "draft": {
+      "median": 73,
+      "whitePixels": 0,
+      "pixels": 83414
+    },
+    "after": {
+      "median": 98,
+      "whitePixels": 0,
+      "pixels": 83414
+    }
+  },
+  {
+    "name": "Пол в служебной комнате",
+    "frame": "07-Service.png",
+    "rectangle": [
+      376,
+      565,
+      623,
+      782
+    ],
+    "draft": {
+      "median": 89,
+      "whitePixels": 0,
+      "pixels": 53599
+    },
+    "after": {
+      "median": 127,
+      "whitePixels": 0,
+      "pixels": 53599
+    }
+  },
+  {
+    "name": "Клиентский порог",
+    "frame": "02-Customer-Threshold.png",
+    "rectangle": [
+      544,
+      768,
+      841,
+      853
+    ],
+    "draft": {
+      "median": 108,
+      "whitePixels": 0,
+      "pixels": 25245
+    },
+    "after": {
+      "median": 112,
+      "whitePixels": 0,
+      "pixels": 25245
+    }
+  },
+  {
+    "name": "Столешница рядом со сканером",
+    "frame": "03-Player-Counter.png",
+    "rectangle": [
+      950,
+      533,
+      1200,
+      599
+    ],
+    "draft": {
+      "median": 116,
+      "whitePixels": 0,
+      "pixels": 16500
+    },
+    "after": {
+      "median": 140,
+      "whitePixels": 0,
+      "pixels": 16500
+    }
+  }
+]

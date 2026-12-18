@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Unity/TuneVolcanoPresentation.cs",
+      "entry": "TuneVolcanoPresentation.Run"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 595,
+      "executeMs": 669,
+      "assemblyName": "PipelineRunScript_TuneVolcanoPresentation_b723243168d74786be84877f5d594261",
+      "success": true,
+      "result": {
+        "success": true,
+        "shader": "Very Wild Berries/Toon Lava",
+        "anchor": "(-220.00, 0.00, -20.00)",
+        "scale": "20 / 24 / 20",
+        "impulseChannel": 32768
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

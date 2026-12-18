@@ -1,0 +1,11 @@
+{
+  "path": "Assets/Game/Scenes/Game/Store.unity",
+  "stamp": "2026-12-02T17:02:42.2528955Z",
+  "baking": true,
+  "wallChanges": 18,
+  "fixtures": 19,
+  "diffusers": 21,
+  "ducts": 38,
+  "ceilingProbes": 14,
+  "profile": "Assets/Game/Scenes/Game/StoreData/Store_Post_Processing.asset"
+}

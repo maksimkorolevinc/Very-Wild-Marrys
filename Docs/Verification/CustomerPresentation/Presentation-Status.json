@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "command": "command test_status",
+  "data": {
+    "command": "test_status",
+    "parameters": {},
+    "result": "{\r\n  \"status\": \"completed\",\r\n  \"duration\": 18.57,\r\n  \"summary\": {\r\n    \"total\": 5,\r\n    \"passed\": 5,\r\n    \"failed\": 0,\r\n    \"skipped\": 0,\r\n    \"inconclusive\": 0\r\n  },\r\n  \"results\": [\r\n    {\r\n      \"FullName\": \"CustomerPresentationPlayModeTests.AQueuedCustomerWaitingForThePathIsIdle\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 3.1207332,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"CustomerPresentationPlayModeTests.AWaitingCustomerWalksWhenTheQueueAdvances\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 3.9911428,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"CustomerPresentationPlayModeTests.CompletingACustomerDialogueDoesNotFadeTheGame\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 1.9155054,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"CustomerPresentationPlayModeTests.CompletingTheIntroStartsTheGameOnce\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 4.92014,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    },\r\n    {\r\n      \"FullName\": \"CustomerPresentationPlayModeTests.DisablingTheIntroDoesNotStartTheGameThroughItsCancelCallback\",\r\n      \"Status\": \"Passed\",\r\n      \"Duration\": 4.5919288,\r\n      \"Message\": null,\r\n      \"StackTrace\": null\r\n    }\r\n  ]\r\n}",
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

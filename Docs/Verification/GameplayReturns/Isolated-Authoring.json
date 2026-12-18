@@ -1,0 +1,37 @@
+{
+  "build": {
+    "scene": "Assets/Game/Scenes/Game/Store.unity",
+    "returns": "Assets/Game/Actors/Content/Customer/CustomerReturns.asset",
+    "screen": "(834.36, 815.08)"
+  },
+  "physics": {
+    "sensors": 3,
+    "playerView": "CharCam",
+    "scene": "Assets/Game/Scenes/Game/Store.unity"
+  },
+  "check": {
+    "success": true,
+    "problems": [],
+    "rootSize": "(834.36, 815.08)",
+    "backgroundSize": "(-7.82, -0.60)",
+    "backgroundPosition": "(0.00, 0.00)",
+    "sections": [
+      "Terminal Header",
+      "Header Divider",
+      "Order Status Panel",
+      "Order Card",
+      "Terminal Instructions",
+      "Terminal Footer"
+    ],
+    "presenceSensors": 3,
+    "authoredOutlineTargets": 14
+  },
+  "assets": {
+    "success": true,
+    "prefabs": 42,
+    "configurations": 94,
+    "scenes": 2,
+    "problems": []
+  },
+  "runInBackground": false
+}

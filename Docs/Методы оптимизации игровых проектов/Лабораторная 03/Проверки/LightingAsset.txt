@@ -1,0 +1,2 @@
+Assets/Game/Scenes/Game/StoreData/LightingData.asset
+Color maps: 9

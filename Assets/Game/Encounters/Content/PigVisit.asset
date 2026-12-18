@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7dbabce9bb1bf445be0e9d677e1278c, type: 3}
+  m_Name: PigVisit
+  m_EditorClassIdentifier: Encounters::Encounters.EncounterDefinition
+  stableId: encounter.pig_visit
+  displayName:
+    russian: "\u0412\u0438\u0437\u0438\u0442 \u0441\u0432\u0438\u043D\u044C\u0438"
+    english: Pig Visit
+  weight: 0.15
+  cooldownSeconds: 35
+  maxConcurrent: 1
+  tags:
+  - {fileID: 11400000, guid: 38fd9eff4fd50974eb2cf4522f73f0f9, type: 2}
+  conditions:
+  - {fileID: 11400000, guid: 1e2cfb04e9524e946bff7f87c79f5729, type: 2}
+  spawnTogether: 0
+  actors:
+  - actor: {fileID: 11400000, guid: 45ed68e1889aeab4b9f500b9847ba321, type: 2}
+    count: 1
+    alternatives: []
+  outcomeRewards:
+  - outcome: {fileID: 11400000, guid: 846e972681161c14d8cf829ea7150338, type: 2}
+    reputation: 5
+    minimumPayment: 10
+    maximumPayment: 30
+  - outcome: {fileID: 11400000, guid: 4f4115bde13f87e47b020ee013b5dfd2, type: 2}
+    reputation: -15
+    minimumPayment: 0
+    maximumPayment: 0

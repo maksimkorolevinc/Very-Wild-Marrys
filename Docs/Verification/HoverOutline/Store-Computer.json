@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Temp/HoverOutlineInvestigation/OutlineInvestigation.cs",
+      "entry": "MeasureHoverOutline.Store"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 122,
+      "executeMs": 842,
+      "assemblyName": "PipelineRunScript_OutlineInvestigation_b942c2e3a77645d3adb2503cf61badfc",
+      "success": true,
+      "result": {
+        "scene": "Assets/Game/Scenes/Game/Store.unity",
+        "target": "Computer",
+        "visiblePixels": 105772,
+        "largeDifference": 298,
+        "sceneDirty": true
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

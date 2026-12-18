@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "command": "command eval",
+  "data": {
+    "command": "eval",
+    "parameters": {
+      "code": "UnityEditor.PlayerSettings.runInBackground=false; System.Environment.SetEnvironmentVariable(\"VWM_VERIFICATION_DIRECTORY\",null); var s=UnityEngine.SceneManagement.SceneManager.GetActiveScene(); return new {scene=s.path,dirty=s.isDirty,playing=UnityEditor.EditorApplication.isPlaying,runInBackground=UnityEditor.PlayerSettings.runInBackground};"
+    },
+    "result": {
+      "output": null,
+      "diagnostics": [],
+      "success": true,
+      "result": {
+        "scene": "Assets/Game/Scenes/Game/Store.unity",
+        "dirty": false,
+        "playing": false,
+        "runInBackground": false
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

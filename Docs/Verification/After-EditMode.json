@@ -1,0 +1,132 @@
+{
+  "status": "completed",
+  "duration": 0.34,
+  "summary": {
+    "total": 17,
+    "passed": 17,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "ArchitectureRegressionTests.CustomerPrefab_HasExplicitPhoneAndLifetimeWiring",
+      "Status": "Passed",
+      "Duration": 0.0103383,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ArchitectureRegressionTests.CustomerPrefab_UsesNavigationStrategy_NotCrowdAvoidanceMonoBehaviour",
+      "Status": "Passed",
+      "Duration": 0.0007725,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ArchitectureRegressionTests.MigratedPickupPrefabs_ExposeHoldableCapability",
+      "Status": "Passed",
+      "Duration": 0.0669147,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ArchitectureRegressionTests.OrderBoxPrefab_ExposesScanCapability",
+      "Status": "Passed",
+      "Duration": 0.0010285,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Conduct_OncePenaltyBelongsToEachRunAndObservation",
+      "Status": "Passed",
+      "Duration": 0.0094085,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Health_DeathAndDamageAreTerminal",
+      "Status": "Passed",
+      "Duration": 0.0009572,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Health_RejectsZeroNegativeAndNaNDamage",
+      "Status": "Passed",
+      "Duration": 0.0003059,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.JumpModifiers_StackAndRemoveByOwner",
+      "Status": "Passed",
+      "Duration": 0.0012385,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Recovery_RemovingOneOwnerKeepsTheOther",
+      "Status": "Passed",
+      "Duration": 0.0003701,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Resource_RefillAndResetRespectCapacity",
+      "Status": "Passed",
+      "Duration": 0.0004802,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Resource_RejectedSpendDoesNotChangeStock",
+      "Status": "Passed",
+      "Duration": 0.0003426,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Spots_LeaseIsExclusiveAndReleasedByRun",
+      "Status": "Passed",
+      "Duration": 0.005593,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.CameraIndicator_NormalizesOversizedIndicatorGraphic",
+      "Status": "Passed",
+      "Duration": 0.0034335,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.ReputationView_UsesRectHeightForVerticalBar",
+      "Status": "Passed",
+      "Duration": 0.0016009,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.ShowMainUI_RevealsGameplayCanvasGroup",
+      "Status": "Passed",
+      "Duration": 0.0061725,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.StressBarView_UpdatesFillAndColor",
+      "Status": "Passed",
+      "Duration": 0.0016374,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.StressBarView_UsesRectWidth",
+      "Status": "Passed",
+      "Duration": 0.0009641,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

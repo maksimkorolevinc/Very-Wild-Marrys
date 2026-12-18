@@ -1,0 +1,35 @@
+{
+  "name": "Game.Editor",
+  "references": [
+    "Core",
+    "Actors",
+    "Orders",
+    "Dialogue",
+    "Delivery",
+    "GameFlow",
+    "GameEvents",
+    "Encounters",
+    "GameplayTags",
+    "Economy",
+    "Progression",
+    "Interaction",
+    "Surveillance",
+    "GamePresentation",
+    "VContainer",
+    "Unity.InputSystem",
+    "Unity.Cinemachine",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
+    "Unity.Splines",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.VisualEffectGraph.Runtime",
+    "DOTween.Modules",
+    "Game.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [],
+  "autoReferenced": true
+}

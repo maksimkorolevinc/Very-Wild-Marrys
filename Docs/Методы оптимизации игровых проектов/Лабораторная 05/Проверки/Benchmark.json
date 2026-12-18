@@ -1,0 +1,271 @@
+{
+  "repeats": 7,
+  "waves": 4,
+  "rows": [
+    {
+      "count": 128,
+      "direct": [
+        {
+          "pool": false,
+          "ms": 1.7252500000000002,
+          "gcBytes": 0,
+          "peakBytes": 325632,
+          "idleBytes": 0,
+          "idleObjects": 0
+        },
+        {
+          "pool": false,
+          "ms": 1.726425,
+          "gcBytes": 0,
+          "peakBytes": 325632,
+          "idleBytes": 0,
+          "idleObjects": 0
+        },
+        {
+          "pool": false,
+          "ms": 1.7819,
+          "gcBytes": 0,
+          "peakBytes": 325632,
+          "idleBytes": 0,
+          "idleObjects": 0
+        },
+        {
+          "pool": false,
+          "ms": 1.692,
+          "gcBytes": 0,
+          "peakBytes": 325632,
+          "idleBytes": 0,
+          "idleObjects": 0
+        },
+        {
+          "pool": false,
+          "ms": 1.788875,
+          "gcBytes": 0,
+          "peakBytes": 325632,
+          "idleBytes": 0,
+          "idleObjects": 0
+        },
+        {
+          "pool": false,
+          "ms": 1.8137750000000001,
+          "gcBytes": 0,
+          "peakBytes": 325632,
+          "idleBytes": 0,
+          "idleObjects": 0
+        },
+        {
+          "pool": false,
+          "ms": 1.8098750000000001,
+          "gcBytes": 0,
+          "peakBytes": 325632,
+          "idleBytes": 0,
+          "idleObjects": 0
+        }
+      ],
+      "pooled": [
+        {
+          "pool": true,
+          "ms": 0.37367500000000003,
+          "gcBytes": 0,
+          "peakBytes": 325632,
+          "idleBytes": 325632,
+          "idleObjects": 128
+        },
+        {
+          "pool": true,
+          "ms": 0.358825,
+          "gcBytes": 0,
+          "peakBytes": 325632,
+          "idleBytes": 325632,
+          "idleObjects": 128
+        },
+        {
+          "pool": true,
+          "ms": 0.365475,
+          "gcBytes": 0,
+          "peakBytes": 325632,
+          "idleBytes": 325632,
+          "idleObjects": 128
+        },
+        {
+          "pool": true,
+          "ms": 0.3471499999999999,
+          "gcBytes": 0,
+          "peakBytes": 325632,
+          "idleBytes": 325632,
+          "idleObjects": 128
+        },
+        {
+          "pool": true,
+          "ms": 0.3618,
+          "gcBytes": 0,
+          "peakBytes": 325632,
+          "idleBytes": 325632,
+          "idleObjects": 128
+        },
+        {
+          "pool": true,
+          "ms": 0.383125,
+          "gcBytes": 0,
+          "peakBytes": 325632,
+          "idleBytes": 325632,
+          "idleObjects": 128
+        },
+        {
+          "pool": true,
+          "ms": 0.3416,
+          "gcBytes": 0,
+          "peakBytes": 325632,
+          "idleBytes": 325632,
+          "idleObjects": 128
+        }
+      ]
+    },
+    {
+      "count": 512,
+      "direct": [
+        {
+          "pool": false,
+          "ms": 6.7734999999999985,
+          "gcBytes": 0,
+          "peakBytes": 1302528,
+          "idleBytes": 0,
+          "idleObjects": 0
+        },
+        {
+          "pool": false,
+          "ms": 6.74995,
+          "gcBytes": 0,
+          "peakBytes": 1302528,
+          "idleBytes": 0,
+          "idleObjects": 0
+        },
+        {
+          "pool": false,
+          "ms": 6.854375,
+          "gcBytes": 0,
+          "peakBytes": 1302528,
+          "idleBytes": 0,
+          "idleObjects": 0
+        },
+        {
+          "pool": false,
+          "ms": 6.6469,
+          "gcBytes": 0,
+          "peakBytes": 1302528,
+          "idleBytes": 0,
+          "idleObjects": 0
+        },
+        {
+          "pool": false,
+          "ms": 6.7116,
+          "gcBytes": 0,
+          "peakBytes": 1302528,
+          "idleBytes": 0,
+          "idleObjects": 0
+        },
+        {
+          "pool": false,
+          "ms": 6.5283249999999988,
+          "gcBytes": 0,
+          "peakBytes": 1302528,
+          "idleBytes": 0,
+          "idleObjects": 0
+        },
+        {
+          "pool": false,
+          "ms": 6.6553499999999994,
+          "gcBytes": 0,
+          "peakBytes": 1302528,
+          "idleBytes": 0,
+          "idleObjects": 0
+        }
+      ],
+      "pooled": [
+        {
+          "pool": true,
+          "ms": 1.766575,
+          "gcBytes": 0,
+          "peakBytes": 1302528,
+          "idleBytes": 1302528,
+          "idleObjects": 512
+        },
+        {
+          "pool": true,
+          "ms": 1.860025,
+          "gcBytes": 0,
+          "peakBytes": 1302528,
+          "idleBytes": 1302528,
+          "idleObjects": 512
+        },
+        {
+          "pool": true,
+          "ms": 1.7977750000000001,
+          "gcBytes": 0,
+          "peakBytes": 1302528,
+          "idleBytes": 1302528,
+          "idleObjects": 512
+        },
+        {
+          "pool": true,
+          "ms": 1.8172000000000001,
+          "gcBytes": 0,
+          "peakBytes": 1302528,
+          "idleBytes": 1302528,
+          "idleObjects": 512
+        },
+        {
+          "pool": true,
+          "ms": 1.7838500000000002,
+          "gcBytes": 0,
+          "peakBytes": 1302528,
+          "idleBytes": 1302528,
+          "idleObjects": 512
+        },
+        {
+          "pool": true,
+          "ms": 1.7969,
+          "gcBytes": 0,
+          "peakBytes": 1302528,
+          "idleBytes": 1302528,
+          "idleObjects": 512
+        },
+        {
+          "pool": true,
+          "ms": 1.803475,
+          "gcBytes": 0,
+          "peakBytes": 1302528,
+          "idleBytes": 1302528,
+          "idleObjects": 512
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "id": "RGBA32",
+      "format": "RGBA32",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 8389536,
+      "readable": false,
+      "mipmapCount": 1,
+      "loaded": 1
+    },
+    {
+      "id": "BC3",
+      "format": "DXT5",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 2098080,
+      "readable": false,
+      "mipmapCount": 1,
+      "loaded": 1
+    }
+  ],
+  "after": 0,
+  "handleChecks": true,
+  "unity": "6000.6.0f1",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12600KF",
+  "gpu": "NVIDIA GeForce RTX 4060"
+}

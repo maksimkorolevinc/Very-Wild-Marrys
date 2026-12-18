@@ -1,0 +1,43 @@
+#pragma kernel FindLineExtents
+
+Texture2D<float> _HoverMask;
+RWStructuredBuffer<uint2> _HoverLineExtents;
+float4 _HoverMaskSize;
+
+#define THREADS_PER_LINE 64
+groupshared uint2 lineExtents[THREADS_PER_LINE];
+
+[numthreads(THREADS_PER_LINE, 1, 1)]
+void FindLineExtents(uint3 group : SV_GroupID, uint thread : SV_GroupIndex)
+{
+    uint2 size = (uint2)_HoverMaskSize.xy;
+    bool row = group.y == 0;
+    uint lineIndex = group.x;
+    uint lineCount = row ? size.y : size.x;
+    uint lineLength = row ? size.x : size.y;
+    if (lineIndex >= lineCount)
+        return;
+
+    uint2 bounds = uint2(lineLength, 0);
+    for (uint i = thread; i < lineLength; i += THREADS_PER_LINE)
+    {
+        uint2 pixel = row ? uint2(i, lineIndex) : uint2(lineIndex, i);
+        if (_HoverMask.Load(int3(pixel, 0)) > 0.5)
+            bounds = uint2(min(bounds.x, i), i + 1);
+    }
+
+    lineExtents[thread] = bounds;
+    GroupMemoryBarrierWithGroupSync();
+    for (uint stride = THREADS_PER_LINE / 2; stride > 0; stride /= 2)
+    {
+        if (thread < stride)
+        {
+            uint2 other = lineExtents[thread + stride];
+            lineExtents[thread] = uint2(min(lineExtents[thread].x, other.x), max(lineExtents[thread].y, other.y));
+        }
+        GroupMemoryBarrierWithGroupSync();
+    }
+
+    if (thread == 0)
+        _HoverLineExtents[row ? lineIndex : size.y + lineIndex] = lineExtents[0];
+}

@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "command": "command eval",
+  "data": {
+    "command": "eval",
+    "parameters": {
+      "code": "var doors=UnityEngine.Object.FindObjectsByType<CustomerDoor>(UnityEngine.FindObjectsInactive.Include).Select(d=> {\nvar ts=new UnityEditor.SerializedObject(d);var door=ts.FindProperty(\"door\").objectReferenceValue as Door ?? d.GetComponentInParent<Door>();\nif(door==null)return (object)new{name=d.name,error=\"no Door\"};\nvar ds=new UnityEditor.SerializedObject(door);var view=ds.FindProperty(\"view\").objectReferenceValue as DoorView;\nif(view==null)return (object)new{name=d.name,error=\"no view\",door=door.name};\nvar vs=new UnityEditor.SerializedObject(view);var motion=vs.FindProperty(\"motion\").objectReferenceValue as DoorMotion;\nvar ms=new UnityEditor.SerializedObject(motion);var hinge=ms.FindProperty(\"hinge\").objectReferenceValue as UnityEngine.Transform ?? motion.transform;\nreturn (object)new{name=d.name,door=door.name,autoClose=ds.FindProperty(\"autoCloseSeconds\").floatValue,hinge=hinge.name,triggerMovesWithHinge=d.transform.IsChildOf(hinge),hingeParent=hinge.parent?.name,triggerParent=d.transform.parent?.name};}).ToArray();\nreturn doors;"
+    },
+    "result": {
+      "output": null,
+      "diagnostics": [],
+      "success": true,
+      "result": [
+        {
+          "name": "Cube",
+          "door": "Door_1",
+          "autoClose": 0,
+          "hinge": "Door_1",
+          "triggerMovesWithHinge": true,
+          "hingeParent": "Doors",
+          "triggerParent": "Door_1"
+        },
+        {
+          "name": "Cube (15)",
+          "door": "Door_1 (3)",
+          "autoClose": 0,
+          "hinge": "Door_1 (3)",
+          "triggerMovesWithHinge": true,
+          "hingeParent": "Doors",
+          "triggerParent": "Door_1 (3)"
+        },
+        {
+          "name": "Cube (15)",
+          "door": "Door_1 (4)",
+          "autoClose": 0,
+          "hinge": "Door_1 (4)",
+          "triggerMovesWithHinge": true,
+          "hingeParent": "Doors",
+          "triggerParent": "Door_1 (4)"
+        }
+      ]
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

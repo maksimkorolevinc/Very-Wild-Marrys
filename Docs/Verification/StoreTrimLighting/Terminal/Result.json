@@ -1,0 +1,211 @@
+{
+  "phase": "After",
+  "size": [
+    2560,
+    1440
+  ],
+  "hdr": true,
+  "bloomThreshold": 1.0,
+  "bloomIntensity": 0.24,
+  "samples": [
+    {
+      "angle": "Focus",
+      "viewport": [
+        {
+          "x": 0.231666684,
+          "y": 0.0571234562,
+          "z": 1.45867932
+        },
+        {
+          "x": 0.232471615,
+          "y": 0.9251829,
+          "z": 1.46306765
+        },
+        {
+          "x": 0.724123955,
+          "y": 0.9195053,
+          "z": 1.4824903
+        },
+        {
+          "x": 0.7247894,
+          "y": 0.0628355145,
+          "z": 1.47810209
+        }
+      ]
+    },
+    {
+      "angle": "Counter",
+      "viewport": [
+        {
+          "x": 0.397074521,
+          "y": 0.370179653,
+          "z": 2.22015142
+        },
+        {
+          "x": 0.3886888,
+          "y": 0.753782153,
+          "z": 2.05289555
+        },
+        {
+          "x": 0.601297259,
+          "y": 0.749651432,
+          "z": 2.25583553
+        },
+        {
+          "x": 0.594305158,
+          "y": 0.398462117,
+          "z": 2.42309141
+        }
+      ]
+    },
+    {
+      "angle": "CounterWithoutBloom",
+      "viewport": [
+        {
+          "x": 0.397074521,
+          "y": 0.370179653,
+          "z": 2.22015142
+        },
+        {
+          "x": 0.3886888,
+          "y": 0.753782153,
+          "z": 2.05289555
+        },
+        {
+          "x": 0.601297259,
+          "y": 0.749651432,
+          "z": 2.25583553
+        },
+        {
+          "x": 0.594305158,
+          "y": 0.398462117,
+          "z": 2.42309141
+        }
+      ]
+    }
+  ],
+  "originalEffect": {
+    "resolution": [
+      2560,
+      1440
+    ],
+    "sampleOffsetScreenWidths": 0.035,
+    "angles": {
+      "Focus": {
+        "leftDeltaRGB": [
+          0,
+          0,
+          0
+        ],
+        "rightDeltaRGB": [
+          0,
+          0,
+          0
+        ],
+        "medianInteriorDelta": 0.0,
+        "passes": false
+      },
+      "Counter": {
+        "leftDeltaRGB": [
+          0,
+          0,
+          0
+        ],
+        "rightDeltaRGB": [
+          0,
+          0,
+          0
+        ],
+        "medianInteriorDelta": 0.0,
+        "passes": false
+      },
+      "CounterWithoutBloom": {
+        "leftDeltaRGB": [
+          0,
+          0,
+          0
+        ],
+        "rightDeltaRGB": [
+          0,
+          0,
+          0
+        ],
+        "medianInteriorDelta": 1.0,
+        "passes": false
+      }
+    }
+  },
+  "currentEffect": {
+    "resolution": [
+      2560,
+      1440
+    ],
+    "sampleOffsetScreenWidths": 0.035,
+    "angles": {
+      "Focus": {
+        "leftDeltaRGB": [
+          27,
+          20,
+          63
+        ],
+        "rightDeltaRGB": [
+          27,
+          20,
+          65
+        ],
+        "medianInteriorDelta": 0.0,
+        "passes": true
+      },
+      "Counter": {
+        "leftDeltaRGB": [
+          27,
+          20,
+          66
+        ],
+        "rightDeltaRGB": [
+          29,
+          22,
+          68
+        ],
+        "medianInteriorDelta": 0.0,
+        "passes": true
+      },
+      "CounterWithoutBloom": {
+        "leftDeltaRGB": [
+          33,
+          21,
+          71
+        ],
+        "rightDeltaRGB": [
+          34,
+          22,
+          73
+        ],
+        "medianInteriorDelta": 1.0,
+        "passes": true
+      }
+    }
+  },
+  "tests": {
+    "EditMode": {
+      "total": 41,
+      "passed": 41,
+      "failed": 0,
+      "skipped": 0,
+      "inconclusive": 0
+    },
+    "ComputerPresentationPlayMode": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "inconclusive": 0
+    }
+  },
+  "consoleAfterShaderReimport": {
+    "entries": [],
+    "cursor": 1166,
+    "returned": 0,
+    "dropped": false
+  }
+}

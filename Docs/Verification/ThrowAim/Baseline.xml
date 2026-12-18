@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="7" result="Failed(Child)" total="7" passed="0" failed="7" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-01 14:11:14Z" end-time="2026-12-01 14:11:20Z" duration="5,5896596">
+  <test-suite type="TestSuite" id="1097" name="VWM Throw Aim Verification" fullname="VWM Throw Aim Verification" runstate="Runnable" testcasecount="74" result="Failed" site="Child" start-time="2026-12-01 14:11:14Z" end-time="2026-12-01 14:11:20Z" duration="5.589660" total="7" passed="0" failed="7" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1093" name="Game.PlayModeTests.dll" fullname="C:/Projects/Very Wild Berries/Temp/ThrowAimVerification/TestProject/Library/ScriptAssemblies/Game.PlayModeTests.dll" runstate="Runnable" testcasecount="74" result="Failed" site="Child" start-time="2026-12-01 14:11:14Z" end-time="2026-12-01 14:11:20Z" duration="5.578476" total="7" passed="0" failed="7" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="7608" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestFixture" id="1060" name="ItemRuntimePlayModeTests" fullname="ItemRuntimePlayModeTests" classname="ItemRuntimePlayModeTests" runstate="Runnable" testcasecount="12" result="Failed" site="Child" start-time="2026-12-01 14:11:14Z" end-time="2026-12-01 14:11:17Z" duration="3.147834" total="2" passed="0" failed="2" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1071" name="ActorPoseBindingsMatchTheirRealControllers" fullname="ItemRuntimePlayModeTests.ActorPoseBindingsMatchTheirRealControllers" methodname="ActorPoseBindingsMatchTheirRealControllers" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="1640823267" result="Failed" label="Error" start-time="2026-12-01 14:11:14Z" end-time="2026-12-01 14:11:17Z" duration="2.875251" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[System.ArgumentException : Object at index 0 is null]]></message>
+            <stack-trace><![CDATA[  at (wrapper managed-to-native) UnityEditor.SerializedObject.InternalCreate_Injected(UnityEngine.Object[],intptr)
+  at UnityEditor.SerializedObject.InternalCreate (UnityEngine.Object[] monoObjs, UnityEngine.Object context) [0x00007] in <2194b77af8ea43e69caba13ba778a69a>:0 
+  at UnityEditor.SerializedObject..ctor (UnityEngine.Object obj) [0x00006] in <2194b77af8ea43e69caba13ba778a69a>:0 
+  at ItemRuntimePlayModeTests+<ActorPoseBindingsMatchTheirRealControllers>d__23.MoveNext () [0x00084] in C:\Projects\Very Wild Berries\Temp\ThrowAimVerification\TestProject\Assets\Game\Tests\PlayMode\ItemRuntimePlayModeTests.cs:143 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+          </failure>
+          <output><![CDATA[[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 8,6s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] Next truck scheduled in 39,4s.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 28,0s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:ActorSpawn] Spawn (-18.79, 3.03, -26.82) resolved to (-18.79, 1.08, -26.82).
+[VWM:Orders] CREATE order #66. Total=1
+[VWM:Orders] REGISTER order #66.
+[VWM:DebugAction] Debug order #66 created at (-18.79, 1.08, -25.42) | registered=True.
+[VWM:DebugAction] Prepared registered customer order #66.
+[VWM:ActorSpawn] Spawn (18.54, 1.68, -52.38) resolved to (20.79, 0.48, -48.48).
+[VWM:ActorSpawn] DEBUG SPAWN 'Default Customer' at (-18.79, 1.08, -26.82) (requested (-18.79, 1.08, -26.82)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Default Customer' spawned near player. prepareDependencies=True.
+[VWM:Orders] ASSIGN order #66 -> actor=61df0b0d5ba645bb91c570568b203609.
+[VWM:ActorFSM] Default Customer (61df0b0d5ba645bb91c570568b203609): <none> -> OrderCustomerQueueingState
+[VWM:ActorSpawn] Spawn (-18.79, 3.01, -26.82) resolved to (-20.09, 1.08, -26.07).
+[VWM:ActorSpawn] Spawn (18.54, 1.68, -52.38) resolved to (20.79, 0.48, -48.48).
+[VWM:ActorSpawn] DEBUG SPAWN 'Pig' at (-20.09, 1.08, -26.07) (requested (-20.09, 1.08, -26.07)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Pig' spawned near player. prepareDependencies=True.
+[VWM:ActorFSM] Pig (418c50db6b6b4b8180d069ffcb606797): <none> -> PigActivityState
+[VWM:ActorSpawn] Spawn (-18.79, 3.00, -26.82) resolved to (-18.79, 1.08, -23.82).
+[VWM:Orders] CREATE order #54. Total=2
+[VWM:Orders] REGISTER order #54.
+[VWM:DebugAction] Debug order #54 created at (-18.79, 1.08, -22.42) | registered=True.
+[VWM:DebugAction] Prepared registered customer order #54.
+[VWM:ActorSpawn] Spawn (18.54, 1.68, -52.38) resolved to (20.79, 0.48, -48.48).
+[VWM:ActorSpawn] DEBUG SPAWN 'Rigged Customer' at (-18.79, 1.08, -23.82) (requested (-18.79, 1.08, -23.82)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Rigged Customer' spawned near player. prepareDependencies=True.
+[VWM:Orders] ASSIGN order #54 -> actor=c63eee2064fe4d009abfc79964acac4e.
+[VWM:ActorFSM] Rigged Customer (c63eee2064fe4d009abfc79964acac4e): <none> -> OrderCustomerQueueingState
+[VWM:ActorSpawn] Spawn (-18.79, 2.99, -26.82) resolved to (-20.29, 1.08, -24.22).
+[VWM:ActorSpawn] Spawn (18.54, 1.68, -52.38) resolved to (20.79, 0.48, -48.48).
+[VWM:ActorSpawn] DEBUG SPAWN 'Главарь' at (-20.29, 1.08, -24.22) (requested (-20.29, 1.08, -24.22)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Главарь' spawned near player. prepareDependencies=True.
+[VWM:Orders] RELEASE order #66; it is Registered again.
+[VWM:Orders] RELEASE order #54; it is Registered again.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1070" name="AllActorPrefabsCanSpawnWithTheirCapabilities" fullname="ItemRuntimePlayModeTests.AllActorPrefabsCanSpawnWithTheirCapabilities" methodname="AllActorPrefabsCanSpawnWithTheirCapabilities" classname="ItemRuntimePlayModeTests" runstate="Runnable" seed="540159151" result="Failed" start-time="2026-12-01 14:11:17Z" end-time="2026-12-01 14:11:17Z" duration="0.256957" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[  Expected: not null
+  But was:  null
+]]></message>
+            <stack-trace><![CDATA[at ItemRuntimePlayModeTests+<AllActorPrefabsCanSpawnWithTheirCapabilities>d__22.MoveNext () [0x00091] in C:\Projects\Very Wild Berries\Temp\ThrowAimVerification\TestProject\Assets\Game\Tests\PlayMode\ItemRuntimePlayModeTests.cs:130
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 5,5s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] Next truck scheduled in 40,7s.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 25,8s. Planned: Извержение вулкана.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:ActorSpawn] Spawn (-18.79, 3.02, -26.82) resolved to (-18.79, 1.08, -26.82).
+[VWM:Orders] CREATE order #15. Total=1
+[VWM:Orders] REGISTER order #15.
+[VWM:DebugAction] Debug order #15 created at (-18.79, 1.08, -25.42) | registered=True.
+[VWM:DebugAction] Prepared registered customer order #15.
+[VWM:ActorSpawn] Spawn (18.54, 1.68, -52.38) resolved to (20.79, 0.48, -48.48).
+[VWM:ActorSpawn] DEBUG SPAWN 'Default Customer' at (-18.79, 1.08, -26.82) (requested (-18.79, 1.08, -26.82)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Default Customer' spawned near player. prepareDependencies=True.
+[VWM:Orders] ASSIGN order #15 -> actor=14a0dce03cc7423ea355a741e1c12345.
+[VWM:ActorFSM] Default Customer (14a0dce03cc7423ea355a741e1c12345): <none> -> OrderCustomerQueueingState
+[VWM:ActorSpawn] Spawn (-18.79, 3.02, -26.82) resolved to (-20.09, 1.08, -26.07).
+[VWM:ActorSpawn] Spawn (18.54, 1.68, -52.38) resolved to (20.79, 0.48, -48.48).
+[VWM:ActorSpawn] DEBUG SPAWN 'Pig' at (-20.09, 1.08, -26.07) (requested (-20.09, 1.08, -26.07)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Pig' spawned near player. prepareDependencies=True.
+[VWM:ActorFSM] Pig (78a93210468241cba58266a510a80f8e): <none> -> PigActivityState
+[VWM:ActorSpawn] Spawn (-18.79, 3.02, -26.82) resolved to (-18.79, 1.08, -23.82).
+[VWM:Orders] CREATE order #72. Total=2
+[VWM:Orders] REGISTER order #72.
+[VWM:DebugAction] Debug order #72 created at (-18.79, 1.08, -22.42) | registered=True.
+[VWM:DebugAction] Prepared registered customer order #72.
+[VWM:ActorSpawn] Spawn (18.54, 1.68, -52.38) resolved to (20.79, 0.48, -48.48).
+[VWM:ActorSpawn] DEBUG SPAWN 'Rigged Customer' at (-18.79, 1.08, -23.82) (requested (-18.79, 1.08, -23.82)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Rigged Customer' spawned near player. prepareDependencies=True.
+[VWM:Orders] ASSIGN order #72 -> actor=79296311dfb0456fac24a1547ed5c87e.
+[VWM:ActorFSM] Rigged Customer (79296311dfb0456fac24a1547ed5c87e): <none> -> OrderCustomerQueueingState
+[VWM:ActorSpawn] Spawn (-18.79, 3.02, -26.82) resolved to (-20.29, 1.08, -24.22).
+[VWM:ActorSpawn] Spawn (18.54, 1.68, -52.38) resolved to (20.79, 0.48, -48.48).
+[VWM:ActorSpawn] DEBUG SPAWN 'Главарь' at (-20.29, 1.08, -24.22) (requested (-20.29, 1.08, -24.22)) | exit=(20.79, 0.48, -48.48).
+[VWM:DebugAction] Actor 'Главарь' spawned near player. prepareDependencies=True.
+[VWM:Orders] RELEASE order #15; it is Registered again.
+[VWM:Orders] RELEASE order #72; it is Registered again.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1077" name="MovementInteractionPlayModeTests" fullname="MovementInteractionPlayModeTests" classname="MovementInteractionPlayModeTests" runstate="Runnable" testcasecount="9" result="Failed" site="Child" start-time="2026-12-01 14:11:17Z" end-time="2026-12-01 14:11:20Z" duration="2.426871" total="5" passed="0" failed="5" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1081" name="AimedThrowFitsTheHeldColliderBeforeAnObstacle" fullname="MovementInteractionPlayModeTests.AimedThrowFitsTheHeldColliderBeforeAnObstacle" methodname="AimedThrowFitsTheHeldColliderBeforeAnObstacle" classname="MovementInteractionPlayModeTests" runstate="Runnable" seed="2122223834" result="Failed" start-time="2026-12-01 14:11:17Z" end-time="2026-12-01 14:11:18Z" duration="0.521522" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[  Expected: in range (0,05,1,72533)
+  But was:  1.77532959f
+]]></message>
+            <stack-trace><![CDATA[at MovementInteractionPlayModeTests+<AimedThrowFitsTheHeldColliderBeforeAnObstacle>d__3.MoveNext () [0x0025e] in C:\Projects\Very Wild Berries\Temp\ThrowAimVerification\TestProject\Assets\Game\Tests\PlayMode\MovementInteractionPlayModeTests.cs:166
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 9,1s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 24,1s. Planned: Извержение вулкана.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1079" name="EquipmentAimedReleaseKeepsTheVisibleModelsDepth" fullname="MovementInteractionPlayModeTests.EquipmentAimedReleaseKeepsTheVisibleModelsDepth" methodname="EquipmentAimedReleaseKeepsTheVisibleModelsDepth" classname="MovementInteractionPlayModeTests" runstate="Runnable" seed="80878007" result="Failed" start-time="2026-12-01 14:11:18Z" end-time="2026-12-01 14:11:18Z" duration="0.227389" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[  The release starts at the crosshair's horizontal center.
+  Expected: 0.5d +/- 0.0010000000474974513d
+  But was:  0.76203900575637817d
+]]></message>
+            <stack-trace><![CDATA[at MovementInteractionPlayModeTests.AssertCenteredRelease (UnityEngine.Camera camera, UnityEngine.Vector3 heldPosition, UnityEngine.Vector3 releasePosition) [0x0001f] in C:\Projects\Very Wild Berries\Temp\ThrowAimVerification\TestProject\Assets\Game\Tests\PlayMode\MovementInteractionPlayModeTests.cs:389
+at MovementInteractionPlayModeTests+<EquipmentAimedReleaseKeepsTheVisibleModelsDepth>d__1.MoveNext () [0x00248] in C:\Projects\Very Wild Berries\Temp\ThrowAimVerification\TestProject\Assets\Game\Tests\PlayMode\MovementInteractionPlayModeTests.cs:85
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 9,2s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 29,8s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1083" name="FTargetStillHighlightsWhileHoldingAPhysicalObject" fullname="MovementInteractionPlayModeTests.FTargetStillHighlightsWhileHoldingAPhysicalObject" methodname="FTargetStillHighlightsWhileHoldingAPhysicalObject" classname="MovementInteractionPlayModeTests" runstate="Runnable" seed="646791326" result="Failed" label="Error" start-time="2026-12-01 14:11:18Z" end-time="2026-12-01 14:11:19Z" duration="0.511700" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[System.NullReferenceException : Object reference not set to an instance of an object]]></message>
+            <stack-trace><![CDATA[  at MovementInteractionPlayModeTests+<FTargetStillHighlightsWhileHoldingAPhysicalObject>d__5.MoveNext () [0x001c8] in C:\Projects\Very Wild Berries\Temp\ThrowAimVerification\TestProject\Assets\Game\Tests\PlayMode\MovementInteractionPlayModeTests.cs:291 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+          </failure>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 8,1s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 25,1s. Planned: Извержение вулкана.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1086" name="FullScannerPickupHasAnFOutline" fullname="MovementInteractionPlayModeTests.FullScannerPickupHasAnFOutline" methodname="FullScannerPickupHasAnFOutline" classname="MovementInteractionPlayModeTests" runstate="Runnable" seed="1723944110" result="Failed" label="Error" start-time="2026-12-01 14:11:19Z" end-time="2026-12-01 14:11:19Z" duration="0.525484" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[System.NullReferenceException : Object reference not set to an instance of an object]]></message>
+            <stack-trace><![CDATA[  at MovementInteractionPlayModeTests+<FullScannerPickupHasAnFOutline>d__14.MoveNext () [0x00122] in C:\Projects\Very Wild Berries\Temp\ThrowAimVerification\TestProject\Assets\Game\Tests\PlayMode\MovementInteractionPlayModeTests.cs:452 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+          </failure>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 7,8s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 23,6s. Planned: Извержение вулкана.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+]]></output>
+        </test-case>
+        <test-case id="1080" name="PhysicalThrowUsesTheAimedDepthAndRestoresCollisionPairs" fullname="MovementInteractionPlayModeTests.PhysicalThrowUsesTheAimedDepthAndRestoresCollisionPairs" methodname="PhysicalThrowUsesTheAimedDepthAndRestoresCollisionPairs" classname="MovementInteractionPlayModeTests" runstate="Runnable" seed="1753829447" result="Failed" start-time="2026-12-01 14:11:19Z" end-time="2026-12-01 14:11:20Z" duration="0.636969" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[  The release starts at the crosshair's vertical center.
+  Expected: 0.5d +/- 0.0010000000474974513d
+  But was:  0.49797758460044861d
+]]></message>
+            <stack-trace><![CDATA[at MovementInteractionPlayModeTests.AssertCenteredRelease (UnityEngine.Camera camera, UnityEngine.Vector3 heldPosition, UnityEngine.Vector3 releasePosition) [0x00047] in C:\Projects\Very Wild Berries\Temp\ThrowAimVerification\TestProject\Assets\Game\Tests\PlayMode\MovementInteractionPlayModeTests.cs:390
+at MovementInteractionPlayModeTests+<PhysicalThrowUsesTheAimedDepthAndRestoresCollisionPairs>d__2.MoveNext () [0x001d1] in C:\Projects\Very Wild Berries\Temp\ThrowAimVerification\TestProject\Assets\Game\Tests\PlayMode\MovementInteractionPlayModeTests.cs:127
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@7a3849e09bd0\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[[VWM:Encounter] Automatic scheduling = False.
+[VWM:GameEvent] Automatic scheduling = False.
+[VWM:Delivery] Automatic delivery scheduling = False.
+[VWM:DebugUI] Runtime Debug Dashboard ready. F3 toggle, F8 console snapshot. All gameplay mutations are now explicit tab actions.
+[VWM:GameFlow] Session state: MainMenu -> Starting.
+[VWM:Reputation] Reputation reset to 100,0.
+[VWM:Economy] RESET money=0.
+[VWM:Encounter] Next encounter attempt in 9,2s.
+[VWM:Encounter] EncounterDirector started.
+[VWM:Delivery] DeliveryScheduler started.
+[VWM:GameEvent] Next attempt in 22,5s. Planned: Slow Time.
+[VWM:GameEvent] GameEventDirector started.
+[VWM:GameFlow] Session state: Starting -> Playing.
+[VWM:Encounter] EncounterDirector stopped.
+[VWM:Delivery] DeliveryScheduler stopped.
+[VWM:GameEvent] GameEventDirector stopped.
+[VWM:GameFlow] Session state: Playing -> MainMenu.
+<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/шакал/AppData/LocalLow/DefaultCompany/VWM Throw Aim Verification\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

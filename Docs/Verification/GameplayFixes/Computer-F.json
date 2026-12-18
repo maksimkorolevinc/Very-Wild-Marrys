@@ -1,0 +1,20 @@
+{
+  "diagnostics": [],
+  "compileMs": 41,
+  "executeMs": 9,
+  "assemblyName": "PipelineRunScript_VerifyOrderComputer_08a18072bb714ff9b62eae881a7fa385",
+  "success": true,
+  "result": {
+    "focused": true,
+    "order": "0427",
+    "camera": "CharCam",
+    "blending": false,
+    "controls": false,
+    "cursor": "None",
+    "cursorVisible": true,
+    "depthOfField": "Bokeh",
+    "eventSystemActive": true,
+    "buttonRaycast": false,
+    "hitNames": []
+  }
+}

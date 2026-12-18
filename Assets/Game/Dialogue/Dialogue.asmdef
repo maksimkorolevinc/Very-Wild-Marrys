@@ -1,0 +1,19 @@
+{
+  "name": "Dialogue",
+  "rootNamespace": "Dialogue",
+  "references": [
+    "Game.Localization",
+    "Core",
+    "VContainer",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

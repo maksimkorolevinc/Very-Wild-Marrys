@@ -1,0 +1,41 @@
+{
+  "status": "completed",
+  "duration": 25.79,
+  "summary": {
+    "total": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "CustomerDismissalPlayModeTests.PausingAndStoppingDialogueActionsReleaseControlsAndInvalidateTheOldVisit",
+      "Status": "Passed",
+      "Duration": 3.0407309,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "CustomerDismissalPlayModeTests.PickupDismissalButtonPenalizesOnceAndNextCustomerKeepsTheirDialogue",
+      "Status": "Passed",
+      "Duration": 12.9560547,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "CustomerDismissalPlayModeTests.ReturnDismissalClearsItsParcelWithoutCompletingAReturnOrDuplicatingThePickupOutcome",
+      "Status": "Passed",
+      "Duration": 8.4787182,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "CustomerDismissalPlayModeTests.WrongPhysicalDeliveryDisplaysOneRedCross",
+      "Status": "Passed",
+      "Duration": 1.2690831,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

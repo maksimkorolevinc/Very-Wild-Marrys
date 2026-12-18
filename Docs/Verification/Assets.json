@@ -1,0 +1,9 @@
+{
+  "success": false,
+  "prefabs": 73,
+  "configurations": 149,
+  "scenes": 3,
+  "problems": [
+    "Broken reference: Assets/Game/Scenes/Sandbox/StoreStyleStudy/StoreStyleStudy.unity:Global Volume:Volume.sharedProfile"
+  ]
+}

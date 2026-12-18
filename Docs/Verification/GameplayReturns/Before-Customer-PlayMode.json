@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "command": "command test_status",
+  "data": {
+    "command": "test_status",
+    "parameters": {},
+    "result": "{\r\n  \"status\": \"completed\",\r\n  \"duration\": 2.09,\r\n  \"summary\": {\r\n    \"total\": 2,\r\n    \"passed\": 0,\r\n    \"failed\": 2,\r\n    \"skipped\": 0,\r\n    \"inconclusive\": 0\r\n  },\r\n  \"results\": [\r\n    {\r\n      \"FullName\": \"CustomerFlowPlayModeTests.AutomaticDoorSensorsStayOutsideTheMovingLeaf\",\r\n      \"Status\": \"Failed\",\r\n      \"Duration\": 1.8386888,\r\n      \"Message\": \"  Cube (15): opening the leaf must not move its presence volume.\\r\\n  Expected: False\\r\\n  But was:  True\\r\\n\",\r\n      \"StackTrace\": \"at CustomerFlowPlayModeTests+<AutomaticDoorSensorsStayOutsideTheMovingLeaf>d__0.MoveNext () [0x0006c] in C:\\\\Projects\\\\Very Wild Berries\\\\Assets\\\\Game\\\\Tests\\\\PlayMode\\\\CustomerFlowPlayModeTests.cs:22\\r\\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\\\Library\\\\PackageCache\\\\com.unity.test-framework@7a3849e09bd0\\\\UnityEngine.TestRunner\\\\NUnitExtensions\\\\Attributes\\\\TestEnumerator.cs:52\\r\\n\"\r\n    },\r\n    {\r\n      \"FullName\": \"CustomerFlowPlayModeTests.SpawningACustomerDoesNotReserveAQueuePlace\",\r\n      \"Status\": \"Failed\",\r\n      \"Duration\": 0.2259094,\r\n      \"Message\": \"  A place is occupied on arrival, not on spawn.\\r\\n  Expected: 0\\r\\n  But was:  1\\r\\n\",\r\n      \"StackTrace\": \"at CustomerFlowPlayModeTests+<SpawningACustomerDoesNotReserveAQueuePlace>d__1.MoveNext () [0x000ab] in C:\\\\Projects\\\\Very Wild Berries\\\\Assets\\\\Game\\\\Tests\\\\PlayMode\\\\CustomerFlowPlayModeTests.cs:39\\r\\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\\\Library\\\\PackageCache\\\\com.unity.test-framework@7a3849e09bd0\\\\UnityEngine.TestRunner\\\\NUnitExtensions\\\\Attributes\\\\TestEnumerator.cs:52\\r\\n\"\r\n    }\r\n  ]\r\n}",
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

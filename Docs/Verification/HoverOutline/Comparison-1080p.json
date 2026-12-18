@@ -1,0 +1,74 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Temp/HoverOutlineInvestigation/OutlineInvestigation.cs",
+      "entry": "MeasureHoverOutline.Compare"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 139,
+      "executeMs": 2518,
+      "assemblyName": "PipelineRunScript_OutlineInvestigation_0d0276fb25c24916b9620997603d1273",
+      "success": true,
+      "result": {
+        "label": "Compare",
+        "size": "1920x1080",
+        "large": false,
+        "batchSize": 28,
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "samples": {
+          "Off": [
+            2.2275607142857146,
+            2.026782142857143,
+            2.366375,
+            2.5636250000000005,
+            2.2326428571428574,
+            1.9856250000000002,
+            2.4815250000000004,
+            2.570903571428572
+          ],
+          "Optimized": [
+            2.0601,
+            2.3186714285714287,
+            2.273596428571429,
+            2.31695,
+            2.5062821428571427,
+            2.582157142857143,
+            2.210828571428572,
+            2.498567857142857
+          ],
+          "Original": [
+            3.415667857142857,
+            3.567982142857143,
+            2.986910714285714,
+            3.117114285714286,
+            2.5317964285714285,
+            2.0837464285714287,
+            3.326239285714286,
+            3.374171428571429
+          ]
+        },
+        "medianMs": {
+          "Off": 2.299508928571429,
+          "Optimized": 2.3178107142857143,
+          "Original": 3.221676785714286
+        },
+        "addedMs": {
+          "Off": 0,
+          "Optimized": -0.082557142857143,
+          "Original": 0.7119017857142855
+        }
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

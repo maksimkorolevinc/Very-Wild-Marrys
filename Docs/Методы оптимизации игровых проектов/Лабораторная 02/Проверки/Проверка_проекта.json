@@ -1,0 +1,21 @@
+{
+  "version": "6000.6.0f1",
+  "asset": {
+    "guid": "f5b213bb6f3e7d347b2213522f25ba75",
+    "path": "StoreAudio/CustomerAngry",
+    "movedTo": "Assets/Game/Audio/Content/Resources/StoreAudio/CustomerAngry.mp3",
+    "prefabRef": false,
+    "sceneRef": false,
+    "loadInBackground": true,
+    "prefab": "Assets/Game/Actors/Content/Customer/Customer.prefab"
+  },
+  "compile": {
+    "status": "completed",
+    "failed": false,
+    "errors": []
+  },
+  "sceneFilePreserved": true,
+  "sceneDirtyBefore": true,
+  "sceneDirtyAfter": true,
+  "newConsoleErrors": []
+}

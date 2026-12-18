@@ -1,0 +1,80 @@
+[
+  {
+    "Before": "Assets/Game/Actors/Runtime/Brain/OrderCustomerBrain.cs",
+    "After": "Assets/Game/Actors/Runtime/Brain/OrderCustomerBrain.cs",
+    "BeforeLines": 235,
+    "AfterLines": 238
+  },
+  {
+    "Before": "Assets/Game/Composition/Runtime/ActionSuccessFeedbackEntryPoint.cs",
+    "After": "Assets/Game/Composition/Runtime/ActionFeedbackEntryPoint.cs",
+    "BeforeLines": 22,
+    "AfterLines": 22
+  },
+  {
+    "Before": "Assets/Game/Composition/Runtime/GameLifetimeScope.cs",
+    "After": "Assets/Game/Composition/Runtime/GameLifetimeScope.cs",
+    "BeforeLines": 609,
+    "AfterLines": 617
+  },
+  {
+    "Before": "Assets/Game/Dialogue/Runtime/DialogueDirector.cs",
+    "After": "Assets/Game/Dialogue/Runtime/DialogueDirector.cs",
+    "BeforeLines": 77,
+    "AfterLines": 78
+  },
+  {
+    "Before": "Assets/Game/Dialogue/Runtime/DialogueParticipant.cs",
+    "After": "Assets/Game/Dialogue/Runtime/DialogueParticipant.cs",
+    "BeforeLines": 47,
+    "AfterLines": 65
+  },
+  {
+    "Before": "Assets/Game/Dialogue/Runtime/DialoguePresenter.cs",
+    "After": "Assets/Game/Dialogue/Runtime/DialoguePresenter.cs",
+    "BeforeLines": 178,
+    "AfterLines": 186
+  },
+  {
+    "Before": "Assets/Game/Dialogue/Runtime/DialogueTriggerDefinition.cs",
+    "After": "Assets/Game/Dialogue/Runtime/DialogueTriggerDefinition.cs",
+    "BeforeLines": 150,
+    "AfterLines": 150
+  },
+  {
+    "Before": "Assets/Game/Orders/Runtime/CustomerVisit.cs",
+    "After": "Assets/Game/Orders/Runtime/CustomerVisit.cs",
+    "BeforeLines": 59,
+    "AfterLines": 67
+  },
+  {
+    "Before": "Assets/Game/Orders/Runtime/DeskService.cs",
+    "After": "Assets/Game/Orders/Runtime/DeskService.cs",
+    "BeforeLines": 94,
+    "AfterLines": 101
+  },
+  {
+    "Before": "Assets/Game/Orders/Runtime/OrderContracts.cs",
+    "After": "Assets/Game/Orders/Runtime/OrderContracts.cs",
+    "BeforeLines": 74,
+    "AfterLines": 85
+  },
+  {
+    "Before": "Assets/Game/Player/Runtime/Unity/DialogueInputBridge.cs",
+    "After": "Assets/Game/Player/Runtime/Unity/DialogueInputBridge.cs",
+    "BeforeLines": 72,
+    "AfterLines": 72
+  },
+  {
+    "Before": "Assets/Game/UI/Runtime/Feedback/ActionSuccessView.cs",
+    "After": "Assets/Game/UI/Runtime/Feedback/ActionFeedbackView.cs",
+    "BeforeLines": 33,
+    "AfterLines": 46
+  },
+  {
+    "Before": "Assets/Game/UI/Runtime/Feedback/CheckmarkGraphic.cs",
+    "After": "Assets/Game/UI/Runtime/Feedback/ActionResultGraphic.cs",
+    "BeforeLines": 29,
+    "AfterLines": 42
+  }
+]

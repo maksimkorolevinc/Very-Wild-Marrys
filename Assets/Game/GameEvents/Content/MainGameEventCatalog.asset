@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c6d54961bee2e5448f1a6a3b2b72797, type: 3}
+  m_Name: MainGameEventCatalog
+  m_EditorClassIdentifier: GameEvents::GameEvents.GameEventCatalog
+  minAttemptDelay: 20
+  maxAttemptDelay: 30
+  events:
+  - {fileID: 11400000, guid: 2d4f41f12e2c1ca42ae41e837b38b0ba, type: 2}
+  - {fileID: 11400000, guid: 45aaead90855e444498a7fc5963e86b5, type: 2}

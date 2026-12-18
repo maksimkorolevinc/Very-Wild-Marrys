@@ -1,0 +1,1283 @@
+{
+  "success": true,
+  "sourceFilesCompared": 319,
+  "differences": [],
+  "manifest": [
+    {
+      "file": "Assets/Game/Actors/Actors.asmdef",
+      "sha256": "1b759e6d2c890418530f07bbbbdc4b9ef064e29bd2ea2aeab86413b0c13a3d9d"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Activities/ActorActivity.cs",
+      "sha256": "b3b76edef0ac69a54436f680d4e31c12ddf318fead9acd6651b087718b3e3b59"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Activities/ActorActivityDefinition.cs",
+      "sha256": "43e26778f4a8d9fdd1ee9bf79de90d9b174b3b2c0d84bb598d5c6d8a8aa32a21"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Activities/ActorActivityRunner.cs",
+      "sha256": "eadbddeec383c360a371b7c9075dbf536e7bbf39269c96e74f74680b75250382"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Activities/EatBoxActivity.cs",
+      "sha256": "1404b45e60a8235669b422bed6a06eaced41de84719234841082233d42eb8f46"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Activities/RoamActivity.cs",
+      "sha256": "4c48dbe4ab2047f5fb0d7aebc20b8c966fe31ebc6efbecf41318fd6deab99c5e"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Activities/VisitSpotActivity.cs",
+      "sha256": "74723ead367b70629156110018a4c49d01bcd5c1c5c32d4a88e953d66368c48a"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorAnimationDefinition.cs",
+      "sha256": "a33899d12ddf4b6ad6a4e8a8b3b66102d741cc74cb81999d93c175061e727b09"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorAnimationView.cs",
+      "sha256": "1ca01962f4547d12b3d68a884572102414d39baacbdac290d6de761ee8065633"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorAppearanceRandomizer.cs",
+      "sha256": "1c6b12b548ac6ef40bc7e0082fcd8840793a2157ee6c9769fc100076afd0780f"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorCatalog.cs",
+      "sha256": "c5acbaa23732cdedee6b940fa810ea164ea9a48d4579520bf4ee05c514f8fbbb"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorDefinition.cs",
+      "sha256": "07eea72d108a57fa5ffa25a027156e01e3942efbf0e70825f5470360027163e8"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorDeparture.cs",
+      "sha256": "5cc7fe2f1d35bed4834469a27e98f5c0973bcb86fe2cdf00afd375f8eae70bbf"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorLifetime.cs",
+      "sha256": "e14fa803ed2c6e40382d335571013ac9ce4365449b8b64f641ae8b9ae48b1601"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorOutcomeDefinition.cs",
+      "sha256": "5634b74b4e19aed075f8b2046eb875701419de47f9522ac823a5cda95bd28fde"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorOutcomeSet.cs",
+      "sha256": "e9f26bc2293ee92a40404d0ab6be612ed93c968e3f1f5b8e979d08cecc9991ac"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorPhoneScannable.cs",
+      "sha256": "ca772a24b792ca166a8e9d48d7723ac2166ccbae01233afb93cc90a91fbc550f"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorPorts.cs",
+      "sha256": "6b3a0531704d7d0fc89764b7f80c5e21fb3778c77bb6b69bbe78e240af4cefd5"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorPresenceView.cs",
+      "sha256": "bf99b6926223ead213b5af9a8ab8bf1dcdea5233b6cef65f03ab9aae5f2423a5"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorRoot.cs",
+      "sha256": "e3b6306999ec45322b72c096fd965df373a1f3d0c135cfcc1d64c575bb4cd96f"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorSceneLayout.cs",
+      "sha256": "26f125a8accef351d0c1fa688bb3484ea7b16eae1b6c35df9450d63abb92d774"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorSpotCategory.cs",
+      "sha256": "51b675ba59de1bc3534b1a40372a15e2c79066ba374a6d7ab8c6db63eaf1dbeb"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorSpotReservationService.cs",
+      "sha256": "ff460699f03986707c97acbd5d4cebfddecba7c1f3fa341b9d202518207c2ba8"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorVisibilitySensor.cs",
+      "sha256": "f1db71949016104c1f0d246b926b6b4a60b327c1e71805280f291559cce8acbd"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/ActorWaitingProgressView.cs",
+      "sha256": "e7699550949abf76eaa31d9ee7cac6d1f77dd13352c35b7e6fc89110d7c70cb7"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Brain/ActorBrain.cs",
+      "sha256": "11d9cbe072368520d5bc4c5b0252026a73a45ba069354feefb60b08a52a2688b"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Brain/OrderCustomerBrain.cs",
+      "sha256": "23c5f9634dc0d7720586ddf1f5fc4b47e209adea096b77f70e69268075ab62ec"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Brain/PigBrain.cs",
+      "sha256": "0b5658b6a0d0daade0117b9a32714ac7cf8b4949679895928db151906d032b80"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Brain/ThiefBrain.cs",
+      "sha256": "5661edd4551bcd3091cd96a9809443ced4d8bb7385b44543d33f33ceb4c7ba24"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/CrowdAvoidanceStrategy.cs",
+      "sha256": "30b974f0003fe420a2e66d1334731e021de5449786089ec21fcd68ed275dd62f"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Customers/CustomerReturnJourney.cs",
+      "sha256": "a1091c8e92e58f1076db627a003d3335edd30a481b547fba9c00d37acb35f1a7"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Customers/CustomerReturnSettings.cs",
+      "sha256": "0abc32b7724bfcee6a67bdab703560f1f20e94246cce4c7faae17198f226373c"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/CustomerView.cs",
+      "sha256": "03cc44ac32523c696e7ce08e37d5481c93074cc905a9b47357cddc055290ae89"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/DeskQueueLayout.cs",
+      "sha256": "3d47fb48ac3657af9958df432b3686c5fcb549053b5ed1bd28f99ec02fca937d"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/INavigationQuery.cs",
+      "sha256": "d864654b6bba418ccfdf48e679a70489cc44d149d3051638b620798b28cf604e"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/NavigationMotor.cs",
+      "sha256": "ab18c1468a4b79433f89ad7b6086450fa7d45d845bada683aedea40de1ea0584"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/States/ActorState.cs",
+      "sha256": "fa2a1c1606e2c9cd60b1cfbc4c29370c5aaeda9f2dcb4a5c04fbf02d6c2ff590"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/States/OrderCustomerStates.cs",
+      "sha256": "ebd1eaf5163dd15503156061a361c104ecc544381c170dd0a6bd47e6a0cfe0ff"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/States/PigStates.cs",
+      "sha256": "abaca3e1620a93267a2429ccccada7c79e8cfd6d2f39011c1031ebf50a26bf8e"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/States/ThiefStates.cs",
+      "sha256": "dc2827c223ab0b0cf29d5b5933ef4018593a02270c8456fb0c0bac881ba8961f"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Unity/ActorAudioFeedback.cs",
+      "sha256": "8b9b315df4ad54cb6030d30300df5733066a7857612b80eb821713eb1f3af0aa"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Unity/CustomerReturnParcelView.cs",
+      "sha256": "2eb84f438096fda3bfd5753a6f322b87553add4cc2fa5076d599bf36ab9de20e"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Unity/Game.Runtime.asmref",
+      "sha256": "9a742142b9f3da4bb55d5be7762082c040058a0828f992eb7c2a3d89b9242376"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Unity/SpawnedActorGroup.cs",
+      "sha256": "eb722140ed86f626ff817599e0fd73d0656f6719f5129aec064309fc7a6f443b"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Unity/UnityEncounterSpawner.cs",
+      "sha256": "b9489a622afee894666c0eaa10e3023b162210900d67190fb9dbce69a172e281"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Unity/UnityNavigationQuery.cs",
+      "sha256": "ecde9f113173bd639f1839257bd48f353161d503b0ef15416293d9e2ddaf6d1c"
+    },
+    {
+      "file": "Assets/Game/Actors/Runtime/Unity/WorldBoxTargetProvider.cs",
+      "sha256": "5f8c327e47499569e2f151e4292d800df7267f30c26fda4a10519dd36cde8c0a"
+    },
+    {
+      "file": "Assets/Game/Audio/Runtime/Ambience.cs",
+      "sha256": "7b30a503a9f1f8899b17d71285e69d963b6788a9cc8121c48c804681e9c5e833"
+    },
+    {
+      "file": "Assets/Game/Audio/Runtime/AudioService.cs",
+      "sha256": "2803e0f484f4e587034191cd2f76b44c2b9b27e4d71eaf1873bb6fda2bdf38ab"
+    },
+    {
+      "file": "Assets/Game/Audio/Runtime/SoundBuilder.cs",
+      "sha256": "bc86d068c92f2ffef77a327efcc708c35324348d869aa94c3b8cd4df603ceaf5"
+    },
+    {
+      "file": "Assets/Game/Audio/Runtime/SoundData.cs",
+      "sha256": "a73fa71babaf64b72f01305414cd601228d640cb073515d12afbb9b8d5e108a4"
+    },
+    {
+      "file": "Assets/Game/Audio/Runtime/SoundEmitter.cs",
+      "sha256": "c989fa2f88d5d4a8f949dbcb79f2674defe6a3200b69092480c68f05eef05763"
+    },
+    {
+      "file": "Assets/Game/Audio/Runtime/SoundHandle.cs",
+      "sha256": "e97c6cba4ff0be204262557a0ffd5f2f1bfa14eed21c403b01b5d61415a95ff5"
+    },
+    {
+      "file": "Assets/Game/Camera/Runtime/CameraController.cs",
+      "sha256": "eacb5444ef26a61677b1f218946f8c52c52e0e7d6938e80c719f58681bb28320"
+    },
+    {
+      "file": "Assets/Game/Camera/Runtime/CameraIndicator.cs",
+      "sha256": "4ecfdea713ae5f4ae10948273b329bf97f3335b762a3d493c8d09378421f7f5d"
+    },
+    {
+      "file": "Assets/Game/Camera/Runtime/CameraZone.cs",
+      "sha256": "64380eb2ac8b754d58777c4a2e66175361dfa84ae669ff865f6cb44758ddfba9"
+    },
+    {
+      "file": "Assets/Game/Camera/Runtime/FPCameraFeel.cs",
+      "sha256": "1496dc33514e36a1284fd5c59a46bf3df0077c1249b8bfab72f3c13b348f0674"
+    },
+    {
+      "file": "Assets/Game/Camera/Runtime/PlayerFocusSession.cs",
+      "sha256": "33ea847840974275b831ba0d8145ba0623fc6d54f96bb14ded35c2bda53e0991"
+    },
+    {
+      "file": "Assets/Game/Camera/Runtime/WorldFocusView.cs",
+      "sha256": "d928cb3608c50fa88b90003fe5778eb8b7f25dac216c77b239a1c93c380fe396"
+    },
+    {
+      "file": "Assets/Game/Camera/Runtime/WorldInterfaceCameraView.cs",
+      "sha256": "1588185f51d2518ad8e17e208086bf662c9cad9b76b6ddc1f36a652a99e6e305"
+    },
+    {
+      "file": "Assets/Game/Composition/Runtime/DeliverySessionFeature.cs",
+      "sha256": "26eb9b71b923d03a79cbf263917c14d4eba1592def6b49541791de790f08b3ad"
+    },
+    {
+      "file": "Assets/Game/Composition/Runtime/DeskArrivalTick.cs",
+      "sha256": "829d2b86ffe3f91e4a47c8a433d820f34f6f716767100305d126cb6b3221f8ad"
+    },
+    {
+      "file": "Assets/Game/Composition/Runtime/EconomyProgressionPresentationEntryPoint.cs",
+      "sha256": "2b060b13901db4fe501fe15e02b357bb1cbe124f3deb23664cafdfdae9f1a315"
+    },
+    {
+      "file": "Assets/Game/Composition/Runtime/EncounterEntryPoint.cs",
+      "sha256": "85d3189ac96d2c9a311411a2327d8c2c01767b16e7672044c903248477e70c6b"
+    },
+    {
+      "file": "Assets/Game/Composition/Runtime/GameEventSessionFeature.cs",
+      "sha256": "f63b796d156cdb121ab5770369697020596debf9e1da2158f00d035b53900eb1"
+    },
+    {
+      "file": "Assets/Game/Composition/Runtime/GameLifetimeScope.cs",
+      "sha256": "449675d00b02684f6f118b5f1b6297d9337821ee05c6c308e34ded226d15958d"
+    },
+    {
+      "file": "Assets/Game/Composition/Runtime/PlayerInputSessionFeature.cs",
+      "sha256": "a67fbd80a53a315f006724cba2f4ddd404a3a46abb8c99c09544994157646d16"
+    },
+    {
+      "file": "Assets/Game/Composition/Runtime/ReputationGameOverRule.cs",
+      "sha256": "846dd1827cbea79a0e37225b4ca5569f6e6cd5472bd1cd2b20c6f1c2931e5d6b"
+    },
+    {
+      "file": "Assets/Game/Composition/Runtime/RuntimeRuleEvaluators.cs",
+      "sha256": "d2c3e59cdb343c22ff40096f3ec3c8ada31bcac7e89c1754314ec389af9365ff"
+    },
+    {
+      "file": "Assets/Game/Composition/Runtime/SurveillanceReputationPenaltyAdapter.cs",
+      "sha256": "820ee97b83c68753542c4cfbe6939a9165c7714cbd10996f6cff170227c9dff1"
+    },
+    {
+      "file": "Assets/Game/Composition/Runtime/SurveillanceSessionFeature.cs",
+      "sha256": "d6605f19459f4e29fde816c1b8c0ef84d88d31224b24af13d70bcd68e27269ee"
+    },
+    {
+      "file": "Assets/Game/Core/Core.asmdef",
+      "sha256": "c7f0951cb2e38b923301d6c24f2f2aa4ad6bd71adefe1972ecdff2208e3be896"
+    },
+    {
+      "file": "Assets/Game/Core/Runtime/CommittedObservers.cs",
+      "sha256": "1443b780ad10630b1abafdba4cdbe515e06f93350c47153164b929a340c6a4f7"
+    },
+    {
+      "file": "Assets/Game/Core/Runtime/CoreAbstractions.cs",
+      "sha256": "eaaf921eee12a032706115e613aa4afc9c68f233203824c9a8df510ba08ac811"
+    },
+    {
+      "file": "Assets/Game/Core/Runtime/DomainEventBus.cs",
+      "sha256": "a4a977ce65f67cc16cace7598438db932bd436e75a3966247d83653e4b5824bc"
+    },
+    {
+      "file": "Assets/Game/Core/Runtime/StateMachine/FuncPredicate.cs",
+      "sha256": "d006eadea91c91a3dd6960435e6d3561f0e06d538cbea86b5d1eef8984cad968"
+    },
+    {
+      "file": "Assets/Game/Core/Runtime/StateMachine/IPredicate.cs",
+      "sha256": "6a12f475d13a7105789bf2e81f78548b9c88fa3dff3695fbe89d400adf97f4fe"
+    },
+    {
+      "file": "Assets/Game/Core/Runtime/StateMachine/IState.cs",
+      "sha256": "d26ba31478fb0e7ec4246161f88d837fb9e575ac01fe288b595bc46202982f21"
+    },
+    {
+      "file": "Assets/Game/Core/Runtime/StateMachine/ITransition.cs",
+      "sha256": "4885571d62bffe8f8ba2288bed4780886d9812fb112f60d625ef4d2218bcb9f9"
+    },
+    {
+      "file": "Assets/Game/Core/Runtime/StateMachine/StateMachine.cs",
+      "sha256": "0ae6848d239aed679138bd25ca3012894ce125319e858e6d6f35b8435868e0d4"
+    },
+    {
+      "file": "Assets/Game/Core/Runtime/StateMachine/Transition.cs",
+      "sha256": "f0acd63c1832cf9bd938550deadee91a53c58c87b066d7c40b472c22dc252cbe"
+    },
+    {
+      "file": "Assets/Game/Core/Runtime/Unity/FrameRateLimit.cs",
+      "sha256": "539732268cd8e72a74e9291a307bee498d042e86c0bbe0fc8238fe8cc0538094"
+    },
+    {
+      "file": "Assets/Game/Core/Runtime/Unity/Game.Runtime.asmref",
+      "sha256": "9a742142b9f3da4bb55d5be7762082c040058a0828f992eb7c2a3d89b9242376"
+    },
+    {
+      "file": "Assets/Game/Core/Runtime/Unity/UnityGameClock.cs",
+      "sha256": "8e29dacabc3c7fb45bf4e3d3e1f78e7639d4407299486db7085f93f4b8450ab4"
+    },
+    {
+      "file": "Assets/Game/Core/Runtime/Unity/UnityGameLogger.cs",
+      "sha256": "655029781ef9cff614961abd2cf3fb9a7489ef7f6b58e08d28413d5bb6532965"
+    },
+    {
+      "file": "Assets/Game/Core/Runtime/Unity/UnityRandomSource.cs",
+      "sha256": "395be457848f683e471df04df3b16f1d1f6d3c535fac92793d3a5b4f4ef33adb"
+    },
+    {
+      "file": "Assets/Game/Core/Runtime/Unity/UnityTimeScaleService.cs",
+      "sha256": "f7f7d40c485d804e22fc56d8f5dab3aee5ab9991122a88324845299de29e5bbe"
+    },
+    {
+      "file": "Assets/Game/Debugging/Runtime/DebuggableReputationService.cs",
+      "sha256": "7cea6524fbdb1fa86265fe1f5e6b9de46343e42923f5a0fa8dad5100802d107f"
+    },
+    {
+      "file": "Assets/Game/Debugging/Runtime/RuntimeDebugActions.cs",
+      "sha256": "e6f60d226a52929b83a7a456fb844d190aed09d47d4cf36c285650df2f371e52"
+    },
+    {
+      "file": "Assets/Game/Debugging/Runtime/RuntimeDebugOverlay.cs",
+      "sha256": "523a6a7492c487799eef5daf8c7bc3c385003d830c1f9cbbc9cbb3b58dfb4044"
+    },
+    {
+      "file": "Assets/Game/Debugging/Runtime/RuntimeDebugPreferences.cs",
+      "sha256": "a777cf043e7ee1f96ed59e359b1684b44cfbea5290667cd78e09edb2619ed299"
+    },
+    {
+      "file": "Assets/Game/Debugging/Runtime/RuntimeDebugSettings.cs",
+      "sha256": "0d8ff55952d6d600fbb1d6d6f690b83be10a7e83736db9584f876e48b406d6b3"
+    },
+    {
+      "file": "Assets/Game/Delivery/Delivery.asmdef",
+      "sha256": "59fd820099adc167eab414ca17f791359b7ad446bee5bbe7becbe2b03cd390ae"
+    },
+    {
+      "file": "Assets/Game/Delivery/Runtime/DeliveryContracts.cs",
+      "sha256": "2b7061e3f53cb89e5228a97c168b00da779b821b25ba36aa44d1682b2e911e64"
+    },
+    {
+      "file": "Assets/Game/Delivery/Runtime/DeliveryScheduler.cs",
+      "sha256": "9b7474757be837ef3fcb31e542b3160cc33a96c02c3cde01441b801a6e53c399"
+    },
+    {
+      "file": "Assets/Game/Delivery/Runtime/DeliverySettings.cs",
+      "sha256": "4d113b9e4623a1a5e7c5c8cf80e0a978b7140cab1d84bc0bbca43abe6f584330"
+    },
+    {
+      "file": "Assets/Game/Delivery/Runtime/TruckController.cs",
+      "sha256": "aaa092a6803aeddedc1ce8239e4e59325b6c005c31051782dac757581a3d41c9"
+    },
+    {
+      "file": "Assets/Game/Dialogue/Dialogue.asmdef",
+      "sha256": "1cd97ea8b34dd0192c17b6e0982f20cf420b9519fe2ed2b9b37b5fb47a0b6e95"
+    },
+    {
+      "file": "Assets/Game/Dialogue/Runtime/DialogueDefinition.cs",
+      "sha256": "dcbf16ee10e8ddd726d8846706d0a42fbdccfea0b5ceddff0b8486cb42d837cc"
+    },
+    {
+      "file": "Assets/Game/Dialogue/Runtime/DialogueDirector.cs",
+      "sha256": "81a2dc1f0c5c583daa4e0fe953882771df65ccc0f6eddf59b1c5d33ef541bc88"
+    },
+    {
+      "file": "Assets/Game/Dialogue/Runtime/DialogueParticipant.cs",
+      "sha256": "81898f2d000367cc79a55d8a803882396fa0e00b1185eb6c3f26eed45fdabd79"
+    },
+    {
+      "file": "Assets/Game/Dialogue/Runtime/DialoguePresenter.cs",
+      "sha256": "65577d24a30242939dffb6428baa8f894fa81121da2b2c499bb34fa1a602de53"
+    },
+    {
+      "file": "Assets/Game/Dialogue/Runtime/DialogueReputationRangeCondition.cs",
+      "sha256": "21df5454aea50bcaa42d0f0e25784184c33722fac5265cdd5b5415c6c11a42a4"
+    },
+    {
+      "file": "Assets/Game/Dialogue/Runtime/DialogueTriggerDefinition.cs",
+      "sha256": "87ccb5486aa96f0e5118d39f00cc3713cd5c77d4c29a82764e183ca6338885f0"
+    },
+    {
+      "file": "Assets/Game/Dialogue/Runtime/GameplayCue.cs",
+      "sha256": "c9ac706561d65913269fcbfc5112b7843679c5996f314a126094515fa642192c"
+    },
+    {
+      "file": "Assets/Game/Economy/Economy.asmdef",
+      "sha256": "6204757e0733ed39e73351c7bb5e2d4406add781424504cc604ca6f56c1b8bfa"
+    },
+    {
+      "file": "Assets/Game/Economy/Runtime/ActorOutcomeRewardService.cs",
+      "sha256": "91b9657909f79cf31abeba703ebfcee5a739b1804dae14db4438b96ac6c4007b"
+    },
+    {
+      "file": "Assets/Game/Economy/Runtime/MoneyService.cs",
+      "sha256": "478af59b3c6b1f83d9664d9e558010ea0b03d5b682bfaa92c81b4a6818b847d6"
+    },
+    {
+      "file": "Assets/Game/Editor/Game.Editor.asmdef",
+      "sha256": "ffb2a3223fb34c1bbdfa4b274dfa0205ae3077d96332c21e77c98f972f1664b7"
+    },
+    {
+      "file": "Assets/Game/Editor/Rendering/VWMActivePipelineProbe.cs",
+      "sha256": "2a3f636d2eea0f1dbcdc1f585a6b475c22cfb8c5d0b99e43d140079e774af41e"
+    },
+    {
+      "file": "Assets/Game/Editor/Rendering/VWMCavityOutlineSetup.cs",
+      "sha256": "f0475ca9c27c4fb28cca6da4d2422038a2da7ed3475db3b48a9305684d71bb8a"
+    },
+    {
+      "file": "Assets/Game/Editor/Rendering/VWMHoverOutlineSetup.cs",
+      "sha256": "d95af14d20b11bb76ade5973252476ff772f3f838ade8a7755ad954060e097e8"
+    },
+    {
+      "file": "Assets/Game/Editor/Rendering/VWMRendererRefresh.cs",
+      "sha256": "37dc4a00d09ae5df90fa1e4af076a71e3ffaa3a118bc4bf05684a037ab784137"
+    },
+    {
+      "file": "Assets/Game/Editor/Rendering/VWMUseExistingScreenOutline.cs",
+      "sha256": "8d05321857d003dab5af1105ba2b70548cb38980543fd269ab2dd4a6df9707d7"
+    },
+    {
+      "file": "Assets/Game/Encounters/Encounters.asmdef",
+      "sha256": "908408cafd64e7b5c47054ab3919e71e4ec56ec29b08dcbae4960ecff820bdc8"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/ActorResolutionService.cs",
+      "sha256": "422b9494bec10e6e6bc573c3430eb876be6ff8a94e0114fae6cba11d55a45ae3"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/EncounterActorMembershipRegistry.cs",
+      "sha256": "e4f5a1070a36e0352f086e5a2bb8b6629d56d700804b84674355ac987cfbb233"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/EncounterCatalog.cs",
+      "sha256": "3ace5f44dd0a78e1eefdac940d44ae7a82d290a77f5c0a8be1d21a6dc0bab5b8"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/EncounterConditions.cs",
+      "sha256": "7d88b9a4ac65df4f6235c2343278d00b9bba6fc432fd94ffb341008ac783421c"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/EncounterDefinition.cs",
+      "sha256": "e49970ad24e091503b62aff3adcb3fe7345e14a5916238a9230d7da5f25f9345"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/EncounterDirector.cs",
+      "sha256": "bb2e147aff175a949dff0c908a144bfbcd18251d951d18f02db175d49d73b3ac"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/EncounterPorts.cs",
+      "sha256": "5402d1203303fd2f0c2c4a20904f052601060e189a81323ac02c5a2da9a71c38"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/EncounterRuntimeRegistry.cs",
+      "sha256": "d3db4da589a5f921dbfa273ff5e86fc63320c43f28fda61af3178fd6055f18d7"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/GameTimeReachedCondition.cs",
+      "sha256": "3f829f8957d01f189de59fc7a56eda3d879a231ff2d2ad0a118a0d7a38f0092b"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/HasTagCondition.cs",
+      "sha256": "af35b4f9190b5c1af7fefb2aaf197a599dfa1d27a480393ba14cbe7b5409071e"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/MinimumBoxesCondition.cs",
+      "sha256": "98172579b6950e3aa20e54501b2734afcf02ea415c8826271ac8bf013f7ac0f5"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/NoActiveTagCondition.cs",
+      "sha256": "fd75146cddc3bc163c4401cce25b523f8d51a202ee55ac8923c1175ef79b0d95"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/OutcomeReward.cs",
+      "sha256": "8b9584c8ca997bac4126bfece3be0d236cb9027d47e876db5415af0401c94251"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/RegisteredOrderExistsCondition.cs",
+      "sha256": "9680caaf7a04a9720b4699f590014e924859b8ba18e99eaaeba3da31febe2e1f"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/ReputationBelowCondition.cs",
+      "sha256": "3812535d40ff2000e1f7b143f89515261f633b92a78c9d997e69849724e9b4e8"
+    },
+    {
+      "file": "Assets/Game/Encounters/Runtime/WeightedEncounterSelector.cs",
+      "sha256": "65134a0af7d261b8a13fdf868684a4401553331a829fb9c4cfaca1ce617c57ad"
+    },
+    {
+      "file": "Assets/Game/Game.Runtime.asmdef",
+      "sha256": "46372aa278ab530966da9d9055d5313308b84d898199b2846e262c6072e52302"
+    },
+    {
+      "file": "Assets/Game/GameEvents/GameEvents.asmdef",
+      "sha256": "6603cbc9de4c1f8a78185cab3917c7d82ba35e275fa3a5a5c859a61e0765dc7e"
+    },
+    {
+      "file": "Assets/Game/GameEvents/Runtime/GameEventCatalog.cs",
+      "sha256": "d398d6932e14ec96053158f64595af8020734128a21b8caa72bd8551f43d504d"
+    },
+    {
+      "file": "Assets/Game/GameEvents/Runtime/GameEventContracts.cs",
+      "sha256": "4077c1a3ba6f53899b2201794c60b7675a7fe09aeb88e6f68be31f05b2ac6e9e"
+    },
+    {
+      "file": "Assets/Game/GameEvents/Runtime/GameEventDefinition.cs",
+      "sha256": "4847c50a3dea5c611cf188641ee14cbb8905fdba16fdba76f167f0c1cab5b5e4"
+    },
+    {
+      "file": "Assets/Game/GameEvents/Runtime/GameEventDirector.cs",
+      "sha256": "99b73caf06cce2c1ad9d42cef31c79c61dcc648fc227bfd98eb263a0e90b214f"
+    },
+    {
+      "file": "Assets/Game/GameEvents/Runtime/GameEventHasTagCondition.cs",
+      "sha256": "8c469a22e01f5792f2ed21e9cc08b7297a32a9a3ee82d15bb190683a263bc438"
+    },
+    {
+      "file": "Assets/Game/GameEvents/Runtime/GameEventNoActiveTagCondition.cs",
+      "sha256": "eca5d579ee6946975ffe66e5cf5c983a9af7fe4e87d0abc287c89ccc6c30402f"
+    },
+    {
+      "file": "Assets/Game/GameEvents/Runtime/GameEventRuntimeRegistry.cs",
+      "sha256": "1b282991bc8f9021a23b549626103988e5cc1875b8a73c80bfca380fd9df0c43"
+    },
+    {
+      "file": "Assets/Game/GameEvents/Runtime/GameEventTimeReachedCondition.cs",
+      "sha256": "d1b18b0d6805cae38b21504a5677ceb3f5e4748b7f94ca5aabe8bae6063cddc7"
+    },
+    {
+      "file": "Assets/Game/GameEvents/Runtime/SlowTimeEffect.cs",
+      "sha256": "568e9b5c206cd4d748c143904aa4fb87e9eba6d90de4e3a8d460d75e184555af"
+    },
+    {
+      "file": "Assets/Game/GameFlow/GameFlow.asmdef",
+      "sha256": "7e47f31dd62ed0c92e3d043ea4fcc6ecae0d38475531a77eba53d8a4c43f6bce"
+    },
+    {
+      "file": "Assets/Game/GameFlow/Runtime/GameSessionController.cs",
+      "sha256": "d16c9b947e71a857d6593c1d73a3c24aa27936af60144986b07bb1cfca5df755"
+    },
+    {
+      "file": "Assets/Game/GameFlow/Runtime/GameSessionFacade.cs",
+      "sha256": "c517593604773319eb494d98d039029bcd333fa31467f91b1187e4fda5dd8cae"
+    },
+    {
+      "file": "Assets/Game/GameFlow/Runtime/GameTimerService.cs",
+      "sha256": "3f4ce56887725aa47e92ca5c6298e622ed4b8a6ba1e5f569a4b06183cb649ed0"
+    },
+    {
+      "file": "Assets/Game/GameFlow/Runtime/SessionResetFeature.cs",
+      "sha256": "85b8afb68db585733a630b04207d1e7862598586bc317b70a06144b8f1bff765"
+    },
+    {
+      "file": "Assets/Game/GameFlow/Runtime/Unity/Game.Runtime.asmref",
+      "sha256": "9a742142b9f3da4bb55d5be7762082c040058a0828f992eb7c2a3d89b9242376"
+    },
+    {
+      "file": "Assets/Game/GameFlow/Runtime/Unity/GameSessionAudioFeedback.cs",
+      "sha256": "fb4439bb9c9ccf73b5290dc12cb8d2492ba31e048f626e7349aa2c88edc780a6"
+    },
+    {
+      "file": "Assets/Game/GameFlow/Runtime/Unity/GameSessionPresenter.cs",
+      "sha256": "d0a569eb78db53f2d503725dcb650494e031389050fec9d3e4ef548be0713b3c"
+    },
+    {
+      "file": "Assets/Game/GameplayTags/GameplayTags.asmdef",
+      "sha256": "ac3527d9d55cea4179f4d87dc1c1354306f9b2f3cf9018b6b049dc55e8b851c7"
+    },
+    {
+      "file": "Assets/Game/GameplayTags/Runtime/GameplayTag.cs",
+      "sha256": "75b01064ee9a7f34b7a113dcd7864d423311df02137ddcd543365ada89463ed0"
+    },
+    {
+      "file": "Assets/Game/Interaction/Interaction.asmdef",
+      "sha256": "1c6da86f0246b28f832c11dc563ca0a5e4adae9be7221bd8c48b9fb5844d4762"
+    },
+    {
+      "file": "Assets/Game/Interaction/Runtime/IHitReceiver.cs",
+      "sha256": "b1760e2f45f001c775e7303c8b77461ee2f65856eef2c1b5a292c6913798eeb3"
+    },
+    {
+      "file": "Assets/Game/Interaction/Runtime/IHoldable.cs",
+      "sha256": "fd5eb6404e361515b0595e9f1a0a7b614f2a46bafd04fbafdebb540e5fc58241"
+    },
+    {
+      "file": "Assets/Game/Interaction/Runtime/IHoldLifecycle.cs",
+      "sha256": "e4f1313be2535c9e41bf4928743a4ecc39503a9eb3bc18f25300729ffcedd655"
+    },
+    {
+      "file": "Assets/Game/Interaction/Runtime/IInteractionTarget.cs",
+      "sha256": "c063e561be613e69b12067665ef65111ebd4e69aa985ffe8be01369475caef0e"
+    },
+    {
+      "file": "Assets/Game/Interaction/Runtime/IScanTarget.cs",
+      "sha256": "d97cbc9822ca6cdcf7914cdd5c1ea712e77c81eaf4f0c1677aa33dc4de6cd8ee"
+    },
+    {
+      "file": "Assets/Game/Interaction/Runtime/IUsableItem.cs",
+      "sha256": "190f72b662874f4ea5e82160a09dd18cea3b28984bf538bc6a716fbe85d193f8"
+    },
+    {
+      "file": "Assets/Game/Interaction/Runtime/Unity/Game.Runtime.asmref",
+      "sha256": "9a742142b9f3da4bb55d5be7762082c040058a0828f992eb7c2a3d89b9242376"
+    },
+    {
+      "file": "Assets/Game/Interaction/Runtime/Unity/HeldItemMotor.cs",
+      "sha256": "8c85f836761d93ede86883790b39faa9a11cb3850c96adc992b37b13ecf8cbdc"
+    },
+    {
+      "file": "Assets/Game/Interaction/Runtime/Unity/RigidbodyHoldable.cs",
+      "sha256": "95e6ee10178dc2da69482f023580fc203754c02ac16e84bec54d854140ca5af5"
+    },
+    {
+      "file": "Assets/Game/Interaction/Runtime/Unity/WorldFocusInteraction.cs",
+      "sha256": "3546df7d6ce36dc9f73c57ca6d11e1496205ab02ee81c65b821ab0e496d921c1"
+    },
+    {
+      "file": "Assets/Game/Interaction/Runtime/Unity/WorldThrowMotion.cs",
+      "sha256": "65723edca8c0e93390310937469d24ef8963726a62e0762169f6b23445315c1d"
+    },
+    {
+      "file": "Assets/Game/Interaction/Runtime/WorldPosition.cs",
+      "sha256": "c221439b83fd52f20fccff73e2d3218a51462a3f680638a1e9533b4f86327a24"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/BoxDestructionConsequences.cs",
+      "sha256": "332bac24916b71f03d30217aad02e934b6271cc06cc91fe3b66282e2b5711213"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/BoxHealth.cs",
+      "sha256": "f86b96acf923606a6145620000d3258056da370ef7a1280d2bd66846c4f966a3"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Equipment/BroomItemView.cs",
+      "sha256": "6acec0d8561ebaac1c4923a5d9b0b9696958840cd807b95952c6532c70df03fe"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Equipment/EquippedItem.cs",
+      "sha256": "faf4bd6ddbc443d4e0023eb00e48ee723c4ef07caa5e64ff4500c4c39c5f79c1"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Equipment/HitscanUseStrategy.cs",
+      "sha256": "3c1fed7f5b012506b4fffca9ad26d9c9b762912f48470a7f3f887024a5425e43"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Equipment/ItemModelView.cs",
+      "sha256": "12c5068f755fb6dca5bb222fc28d76157c950f1417a3f1dc330ac5529a4aba3c"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Equipment/ItemUseStrategy.cs",
+      "sha256": "2df8a983cc0dd550c2287db1e2ef0abe9ae9b0b5f97b162537c531a61549d7df"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Equipment/JumpBoostStrategy.cs",
+      "sha256": "2eacda0e3ebc9155620d027f0ab1286c9397f2c03f3695b8d47adc45e1158e00"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Equipment/MeleeUseStrategy.cs",
+      "sha256": "da32a948b8fb596a7d4b508115cfd3f2d40e5bb2076ea95e484d8d3399dd1d70"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Equipment/ScannerItemView.cs",
+      "sha256": "263596fac25362f0f1ad2b585631eac70355da55afc286f76f4965eb0e5379bd"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Equipment/ScanUseStrategy.cs",
+      "sha256": "1c21f3cf45fc8637f35a5cd81d3a4ae15f9de1ef009dbb732bb946f8b436d424"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Equipment/ShotgunItemView.cs",
+      "sha256": "95db3a8c5c24c54c6238d1ee44c0631de8d133bf7f515a8722dfd2ffd691eb48"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Equipment/StressRecoveryStrategy.cs",
+      "sha256": "93e495ac5616b9ca0c22d10cdcec41f4569333342b8d5bd377323d61f9ca8df6"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Equipment/TimedItemStrategy.cs",
+      "sha256": "5b7fe5c12dcc0dd6419ee1dab5c9db5496fd525ac4b36997004eee59bf71e559"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/EquipmentPickup.cs",
+      "sha256": "55453abc0e39459359771667058e7eb85d5e6beea4077b1b36c52db22efb3a4e"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/GrabJellyBounce.cs",
+      "sha256": "cbde2f776f76b25db425e617ca83371dd07a290640a995b073049ce78750f6f7"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/HealthModel.cs",
+      "sha256": "f65a035f14ef53623f570bd857a76d9fb9fc6ccb618ec2162d1655de37d635db"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/HealthView.cs",
+      "sha256": "e58d447ded9aaa5f72ef1a1a3a501ebd152901ad1d8ea9b006e5444c5eec3b4a"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/IEquipmentPickup.cs",
+      "sha256": "63c4f340904719eeec64d33ca54616fee84f1b5de37ac08fbda813ca3b5e496b"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Inventory/ItemDefinition.cs",
+      "sha256": "fb4465da042d0b55f1b59c2467fa09d5a3d4991972265949d824113d23bc3ddd"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Inventory/ResourceCountView.cs",
+      "sha256": "8542dbeaedc25a89dfd44861437c2e93a1536872fd95a3255601ab281f972c95"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Inventory/ResourceDefinition.cs",
+      "sha256": "35d99c4d4561a946bd8e5e52cc97ec258d067967e9e400c0f78f92f64f0640c8"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Inventory/ResourceInventory.cs",
+      "sha256": "9ad1793661d6e801cc55ec9a460f2fab9b741db56df8f33088c14ec8b7f31379"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/ItemSupply.cs",
+      "sha256": "47eb60ca1495d7b3791d15f42704a2cc7669615acfbca81e5c17e18e39844ac8"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/ResourcePickup.cs",
+      "sha256": "0383df16945f7391b1939f069da16bd589e16e23ddf4796aa24e76fc5f4300b1"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Unity/EquippedItemFactory.cs",
+      "sha256": "54c3c5c1c40cb82ed178e08cd836134ad97bb909a6134b2b14c7335f7bef8d0c"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Unity/HeldObjectController.cs",
+      "sha256": "4cc5654a22e4d4eb983409ff4eb3e35e47be71fcdce8fa6e4e0a70947e090bb4"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Unity/PlayerItemController.cs",
+      "sha256": "3f47cbb3a74fae811f3e0fa9b2e85d4adfa471e23994eb7b21f0de78edc192ab"
+    },
+    {
+      "file": "Assets/Game/Items/Runtime/Unity/PlayerItemInput.cs",
+      "sha256": "09b638351069dc954b273ef9f24749123d87412632cbcac2ba96b54880eecb25"
+    },
+    {
+      "file": "Assets/Game/Orders/Orders.asmdef",
+      "sha256": "b30be2fc86a9be9a78ea5542abef90cdf20862bef047d80536d074dc57693a76"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/CustomerVisit.cs",
+      "sha256": "712ac76a01bc8118fbfbb9b6b9409c5b976ebfd27ec1026bdad2c970a52471eb"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/CustomerVisitFactory.cs",
+      "sha256": "b8658b6427cc8f012c079410533985851113d9e3d5b00c08124b1b14c93da6bf"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/DeskDisplayService.cs",
+      "sha256": "07fd9de4a138baeae0c5b3546a830088c2e06865767a3ad0d7da014d4ce41edb"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/DeskService.cs",
+      "sha256": "7414fd806ec85ddaeab42b2d0911d90fe541ee67e1b86b1ba29209668ff0087f"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/IReturnParcelSpawner.cs",
+      "sha256": "2ad964b7fb91db9178b2ddecddca9468c74b2e7559e01b05bfefbba7e69a8cd6"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/OrderContracts.cs",
+      "sha256": "85a90a2887f4a05ee8e609f700a497e6c18190e4ee88b4d1009a2d5b9ae6f205"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/OrderRepository.cs",
+      "sha256": "154d2efc406021f0a3158d8c37fc5ed66af3074412645344aa29ec4b071484fb"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/OrderShipmentService.cs",
+      "sha256": "a7988cae48c31a359ec2e2585fb67ab8bdb47492b990d96ad94844dd5de75763"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/ProcessReturnUseCase.cs",
+      "sha256": "6616cacc78415791d4b8ec8ead0a7e4a211c3270ca79c4323ff56ab8edec31ef"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/ServeOrderUseCase.cs",
+      "sha256": "2d54c8c8f4a4c9dc647a6fded56347bec2299d576f4ba26e0cd85d316d6f0966"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/Unity/DeskOrderDeliveryZone.cs",
+      "sha256": "704bbd066da0a58bd6955a586e7ddc9c44cb87550044325528efbaa8a79763e5"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/Unity/DeskOrderView.cs",
+      "sha256": "7866cebf250c72fcc9bae960d752ea21a0858f0227c2a26cfb9a6764f740bfc8"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/Unity/Game.Runtime.asmref",
+      "sha256": "9a742142b9f3da4bb55d5be7762082c040058a0828f992eb7c2a3d89b9242376"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/Unity/OrderComputerView.cs",
+      "sha256": "7b2155dffadfc8abe68952b5d112675bfc78a38225a1e656faa13be9c6610250"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/Unity/TerminalScreenEffect.cs",
+      "sha256": "312b694b4978d010e6728b11bfb552cf62e16629cab22e81eef26dc86bef9f3a"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/Unity/UnityOrderBoxSpawner.cs",
+      "sha256": "e484909e50ed4a64560733915fd9e3cb4090e32e24f5b544535834378acdca27"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/WorldBoxRegistry.cs",
+      "sha256": "99ebde95b762245983d33bbeac0c3551cd94f620070291690186db5afb0463d9"
+    },
+    {
+      "file": "Assets/Game/Orders/Runtime/WorldOrderBox.cs",
+      "sha256": "d48262fd5f205234b232c647beef27d81ccb91cbda07b0171f4152321e3fed1d"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/HoverHighlightManager.cs",
+      "sha256": "a5c190ff2333bed8c7e869bf3f6cfc23d275bc0a7f672f4d5f408155bff03888"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/IJumpModifierSink.cs",
+      "sha256": "76249a8987d51e573e8a7e9a67bbcd7bf0c816e0fcf22f2421fabc332ee1cc55"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/Input/InputSystem_Actions.cs",
+      "sha256": "1a745ee065fbaff15634765ed8c1aecf1f80867960d6eede4c7995d7214c1b50"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/IPlayerMovementControl.cs",
+      "sha256": "cc6c1be185e3dd9af16aa13aea8c359cf3b5983fae102c02a8cea21cf5d83cb1"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/IViewRecoil.cs",
+      "sha256": "af037adae7fb2c7d7c5c19d71533714fc34e67e9a599a63dacc73eab8538f680"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/IWeaponCameraFeedback.cs",
+      "sha256": "254c6d6a9232ad2189eb83019ceeeea89000ac229779145d929c23a6041a2917"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/MoveCamera.cs",
+      "sha256": "cef6af25764c6c60adf89e2690f2373bb9f5519b1ecfbe2a8b26df7689d7dfab"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/PhoneController.cs",
+      "sha256": "861c522e7ffc0275dde9c837a0ecc659f75ac0f7607f460aa4c0ddf653af979c"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/PhoneHandCursor.cs",
+      "sha256": "f6392a44c49cd8f86489d6b5e499e7240872e3bb88e34bdc290e6987378167c3"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/PhoneView.cs",
+      "sha256": "9ebd6a9949a8eb1d3f0d035a435f378140e70382b6401b49fe68a4d9c7d49519"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/PlayerInit.cs",
+      "sha256": "9e3338423337b18b2ab004188d5a42f3e701fbf7236ef1f1fb551a3a8fee3ab2"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/PlayerInteract.cs",
+      "sha256": "5671f4908b50759e7e99cb97794b33ea9436863f9f0ade5867498d4061d77f16"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/PlayerLookController.cs",
+      "sha256": "d54e1461b851e86d8431268331ff632a1885f17f3fdcb7eb6b7067d8906ece2d"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/PlayerLookDetector.cs",
+      "sha256": "0ef1f099defc738b0d4f1a1423cf132ba281d421c124e4514b8180793e7c4808"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/PlayerMotor.cs",
+      "sha256": "4dc54555ded705b75c107df66cb67bc8f71d72d1050054d9169860ec57559cb5"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/PlayerStress.cs",
+      "sha256": "ae8c497177966559d4f4efcbecf26e589241f74da3f14496ea1c152f61d87038"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/Stress/IStressController.cs",
+      "sha256": "de63119d5dd1565f5b846f44a5974be50c5702505b122bf8288b55c5ea671b21"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/Stress/StressBarView.cs",
+      "sha256": "54aff4601d83936117edf6c57fd8ce66b034ead7f3ca0874c6026f08ff93a8e5"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/Stress/StressEffectsView.cs",
+      "sha256": "4dcae58f23cde92474106cc15e66f69e3993cc59cce89d14a88ffd18bca5d878"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/Stress/StressModel.cs",
+      "sha256": "2e2efe4c061ca622e3d41f1e08edc60970f3f1130f3d70cbd131f80f051fbe22"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/Unity/CursorController.cs",
+      "sha256": "4bdee4402d53380d2a59e7a90d7483ecee249b1fe0fa5dd8bba29a82869422b0"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/Unity/DialogueInputBridge.cs",
+      "sha256": "fdbf4a25f415084324fcff8de177d80a89e058b5f7cc2494d2afa944525279c1"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/Unity/PlayerInputRouter.cs",
+      "sha256": "7a2d9bcfbf9fe94ec4335e66d9c7dd04fe6d97159af09e030cf852aa1550d0f3"
+    },
+    {
+      "file": "Assets/Game/Player/Runtime/Unity/SessionPauseInputBridge.cs",
+      "sha256": "53f66ec098eb630ba25c034041c1692f0915df87b35a77468166b92a4711e236"
+    },
+    {
+      "file": "Assets/Game/Progression/Progression.asmdef",
+      "sha256": "25825744af06ad6acba2d9a1917358cb1308398eb3b373f2105cc7440925efb2"
+    },
+    {
+      "file": "Assets/Game/Progression/Runtime/ReputationService.cs",
+      "sha256": "e7a196a52c69d7b01810c49c0917c7c53a3a651cd2d1c6b5cdf1192c38060fd5"
+    },
+    {
+      "file": "Assets/Game/Rendering/Content/HoverOutline/HoverComposite.shader",
+      "sha256": "c14c6883ef4b3dd34d41871b8cfa444193cd5cd08ed40d1994ca17edc3ceebf3"
+    },
+    {
+      "file": "Assets/Game/Rendering/Content/HoverOutline/HoverMask.shader",
+      "sha256": "8d95e84a8d78846dc251b3a0d057cc3a5b876c17e784a5ec1f67228ca5fcc173"
+    },
+    {
+      "file": "Assets/Game/Rendering/Content/HoverOutline/HoverSilhouetteFill.shader",
+      "sha256": "a9851bc7dee8f03c967cbef303e9c8afff7689fc57ea92532c54f7444334adab"
+    },
+    {
+      "file": "Assets/Game/Rendering/Content/ScreenOutline/VWM_HandDrawnOutline.shader",
+      "sha256": "0c32d1f40f510b1b8d446e6e7f1426b56f31c82dd81caa49fc4fc819cedf1045"
+    },
+    {
+      "file": "Assets/Game/Rendering/Content/ScreenSpaceCavity/ScreenSpaceCavity.shader",
+      "sha256": "ebb06f04f897ceb576219b0b3bef78fb659ceee6bac9a14875c83c6e6b2c5795"
+    },
+    {
+      "file": "Assets/Game/Rendering/Runtime/HoverOutline/HoverHighlightTarget.cs",
+      "sha256": "0c241044edb255f5fa579d533e982ab56e02e9ac71d015bc5558916e2f570423"
+    },
+    {
+      "file": "Assets/Game/Rendering/Runtime/HoverOutline/HoverOutlineFeature.cs",
+      "sha256": "45f0be08ff16ada575466ca2cc1d540cb88b3b28f5e5375a8a3d4b56e223f27f"
+    },
+    {
+      "file": "Assets/Game/Rendering/Runtime/HoverOutline/HoverOutlineRegistry.cs",
+      "sha256": "a15aec3f3d84b170b9e012cc4119fa4a324454cca79347dc03fc69d63fa0f7b6"
+    },
+    {
+      "file": "Assets/Game/Rendering/Runtime/ScreenSpaceCavity/ScreenSpaceCavityFeature.cs",
+      "sha256": "04ffab62b1642a6d23f0af50f21cd03879648a2a0043924147e77dddf3568c84"
+    },
+    {
+      "file": "Assets/Game/Rendering/Runtime/ScreenSpaceCavity/ScreenSpaceCavityPass.cs",
+      "sha256": "134b2466b138ca1680b15d57309f7d1385f4bdac062a560f0ae902c0306f6fce"
+    },
+    {
+      "file": "Assets/Game/Rendering/Shaders/TerminalVHS.shader",
+      "sha256": "600674a2c1bfcaeb7a47e224779dec91392e79d9f9cf3daf94b300c4e2c17975"
+    },
+    {
+      "file": "Assets/Game/Shared/Art/Materials/Shaders/BoxScanPulse.shader",
+      "sha256": "1cf7058ca1db34103442b0ebb3d9a814fd78e3a2c68f38314e4354dd664279f8"
+    },
+    {
+      "file": "Assets/Game/Shared/Art/Materials/Shaders/InteractableHover.shader",
+      "sha256": "e8db26337423bc608f8182616d049222b509f1967d0673fb9a9004e2f14f4163"
+    },
+    {
+      "file": "Assets/Game/Shared/Art/Materials/Shaders/LowPolyCavity.shader",
+      "sha256": "9bb8143620c9477ec89ebd9d08e563ab86b1c64711de46e0edc6f9b5b25faa35"
+    },
+    {
+      "file": "Assets/Game/Shared/Art/Materials/Shaders/VWB_BasicToon.shader",
+      "sha256": "cdc0b62ec739389aea64d118225b63114be7ea165eea39611d8264f84197c897"
+    },
+    {
+      "file": "Assets/Game/Shared/Runtime/CinemachinExtensions.cs",
+      "sha256": "9ea99e43a57364b7af5f7a5b065857c898f9e21d13ee5e07485761db2aecf773"
+    },
+    {
+      "file": "Assets/Game/Shared/Runtime/Events/BoolEventChannel.cs",
+      "sha256": "c89153a74ebd1e0926df20fa7002666adc9223046b2102a30f04102e3c709e98"
+    },
+    {
+      "file": "Assets/Game/Shared/Runtime/Events/BoolEventListener.cs",
+      "sha256": "0a9d1b37938e6246cef0d6e570867ea95a75c825c97c15411bdc8ebd21c5789f"
+    },
+    {
+      "file": "Assets/Game/Shared/Runtime/Events/EventChannel.cs",
+      "sha256": "cc203e6405ca1adf7d503111ed0a695d760c3e3f18e793c09b9d60c4b887a86f"
+    },
+    {
+      "file": "Assets/Game/Shared/Runtime/Events/EventListener.cs",
+      "sha256": "f0a15eeb87c5637adc7efafa9d38b1abe3b5db0f5bbdad5daa0d9fbde17b8f56"
+    },
+    {
+      "file": "Assets/Game/Shared/Runtime/IndicatorService.cs",
+      "sha256": "e486857b4a74e57c4375ceb140ea31d4c33855e9189439586473db0d474d8d0f"
+    },
+    {
+      "file": "Assets/Game/Shared/Runtime/TutorialCutscene.cs",
+      "sha256": "8ead0caaf2bf0ce3ed8cb039a7658f8e9ced63949861c854e9194e691cfb25e1"
+    },
+    {
+      "file": "Assets/Game/Shared/Runtime/VFXModifier.cs",
+      "sha256": "3bf68389c7af9cc79effe70fccfd2fccfa30aa6cc9de7a46a03500aeb2160d0d"
+    },
+    {
+      "file": "Assets/Game/Shared/Runtime/Visibility/FadeScaleVisibility.cs",
+      "sha256": "6427aa0f027d7658cfc547e97e274c10c327d12553b39d1977275ed4addbc84f"
+    },
+    {
+      "file": "Assets/Game/Shared/Runtime/Visibility/FadeVisibility.cs",
+      "sha256": "f347ed0cd811b8663b81f6841fd6fd85a6f5750d66e50dc512d3f34fff94b4b4"
+    },
+    {
+      "file": "Assets/Game/Shared/Runtime/Visibility/VisibilityAnimation.cs",
+      "sha256": "be3956b593a1fedb3545945dba055b02fab138c16bf14528e7116f1be5cc38b1"
+    },
+    {
+      "file": "Assets/Game/Shared/Runtime/Visibility/VisibilityView.cs",
+      "sha256": "ed815f291b69fd9f7f2a029f41e89f6dadb5e9f5eeb4747dba6a5aec8c54ceaf"
+    },
+    {
+      "file": "Assets/Game/Shared/ScanFeedback/GamePresentation.asmdef",
+      "sha256": "bea77c8eee6121c469e2fd950644dd11b21c85a17f1f5511c56b73114105a6a6"
+    },
+    {
+      "file": "Assets/Game/Shared/ScanFeedback/ScanFeedbackView.cs",
+      "sha256": "a48fd2461f9251644c26a8f147e93ede674b83c8f624da323fb1423d7d2f1314"
+    },
+    {
+      "file": "Assets/Game/Shop/Runtime/ShopCatalog.cs",
+      "sha256": "0d9bc84658dea882e9323eb547e655e323a77e351ef1f5550b1021b84c98598c"
+    },
+    {
+      "file": "Assets/Game/Shop/Runtime/ShopItemCard.cs",
+      "sha256": "d45468120ca4d815c3f4595020badffcd67811d9312a12b90eb2a13dee531a3a"
+    },
+    {
+      "file": "Assets/Game/Shop/Runtime/ShopOffer.cs",
+      "sha256": "9e6a60ccc3c59d4376f26a476ec418a33e5e81becd24038eb6b55505b669ebaf"
+    },
+    {
+      "file": "Assets/Game/Surveillance/Runtime/ConductDefinition.cs",
+      "sha256": "49b3243812b80bf40a144873553dfdef18068816f8fa5c35ff838a30b8fa1b93"
+    },
+    {
+      "file": "Assets/Game/Surveillance/Runtime/ConductRegistry.cs",
+      "sha256": "5d2dde5dfddfb0985382241dbb9208f0d33c05e5a3662b8b6593da4ab34acde0"
+    },
+    {
+      "file": "Assets/Game/Surveillance/Runtime/SurveillanceContracts.cs",
+      "sha256": "888edc957f80694122da16d38e6718ff6c44e3a6a5d893575e6cbb2e9f9f9dfe"
+    },
+    {
+      "file": "Assets/Game/Surveillance/Runtime/SurveillanceDirector.cs",
+      "sha256": "10f78ffd9e952177a94d8f4b97904d354770873957521b9774ce63ba7e020dda"
+    },
+    {
+      "file": "Assets/Game/Surveillance/Runtime/SurveillanceRegistry.cs",
+      "sha256": "4aff45e82bc6467dd357b42c30ca8fa0600a15afa5073e18e21700886ebe67e1"
+    },
+    {
+      "file": "Assets/Game/Surveillance/Runtime/SurveillanceRules.cs",
+      "sha256": "acd94db9314955090a05a4b07f6427ce1a973fdd5b54c6b1281e07355ff5ac53"
+    },
+    {
+      "file": "Assets/Game/Surveillance/Runtime/SurveillanceSettings.cs",
+      "sha256": "9c6c01349047e126c517fffc0f899b75a81a613ed29e2a95d27a7b0960632d8a"
+    },
+    {
+      "file": "Assets/Game/Surveillance/Runtime/Unity/Game.Runtime.asmref",
+      "sha256": "9a742142b9f3da4bb55d5be7762082c040058a0828f992eb7c2a3d89b9242376"
+    },
+    {
+      "file": "Assets/Game/Surveillance/Runtime/Unity/SurveillanceUnityAdapters.cs",
+      "sha256": "7cef008636621a680affc9f95b50b33b2158e891b49b472ae171302067479dda"
+    },
+    {
+      "file": "Assets/Game/Surveillance/Surveillance.asmdef",
+      "sha256": "97473b7c555a61c5be45d101429541117fa3d1a9caf3217e0ed5c79533b866aa"
+    },
+    {
+      "file": "Assets/Game/Tests/EditMode/ArchitectureRegressionTests.cs",
+      "sha256": "25f29db6b0ac2fae1481049a61411bc196eb9e059a22470bf2e9365529812b56"
+    },
+    {
+      "file": "Assets/Game/Tests/EditMode/Game.EditModeTests.asmdef",
+      "sha256": "84bc204472e0539a3638c11ca86c5ef721fad0f6aefd48be22ef457fd16df8d3"
+    },
+    {
+      "file": "Assets/Game/Tests/EditMode/GameplayBugRegressionTests.cs",
+      "sha256": "447b1baadb2eb49c0a7cf17f2ff3f80c78947b5a843739b32bd9d8113e2980c5"
+    },
+    {
+      "file": "Assets/Game/Tests/EditMode/OrderVisitRulesTests.cs",
+      "sha256": "c94d7037c5041cb51bf74dbca2cc1684fe462d6e1b358d0fef4fd3719d574c60"
+    },
+    {
+      "file": "Assets/Game/Tests/EditMode/RuntimeRulesTests.cs",
+      "sha256": "b18696c42a2ec19588d6035109ab8dc8d6134998a436e18a496a6b8421e2a0d3"
+    },
+    {
+      "file": "Assets/Game/Tests/EditMode/UIRuntimeBehaviourTests.cs",
+      "sha256": "0bb185e12f220630bd4d6cc9f18f37e460ad3ae6c4c66a4687e5f85ee7ecd043"
+    },
+    {
+      "file": "Assets/Game/Tests/PlayMode/ActorCapabilityPlayModeTests.cs",
+      "sha256": "7bf339559b2cd85cd78eb007fb3931e316db2f5ec52c6e17071203b7ffb2e96e"
+    },
+    {
+      "file": "Assets/Game/Tests/PlayMode/AutomaticDoorPhysicsPlayModeTests.cs",
+      "sha256": "7a650f91dbe80bd18b972733cb920330335e1f0d11011167dc19d2911a339775"
+    },
+    {
+      "file": "Assets/Game/Tests/PlayMode/ComputerPresentationPlayModeTests.cs",
+      "sha256": "d32e7be96b33431c07a4da90b5287a6fc05318595a91a859563a592efabbda0a"
+    },
+    {
+      "file": "Assets/Game/Tests/PlayMode/CustomerFlowPlayModeTests.cs",
+      "sha256": "dec8aaa54a1d07b6df1080525568e1e0c750c699d84d6eb858f90fbfb8cfcfbf"
+    },
+    {
+      "file": "Assets/Game/Tests/PlayMode/CustomerReturnPlayModeTests.cs",
+      "sha256": "6a75f1bb85b7ed7279d8b865f50f14463eee255b5fdbbcf6a80fe5fcefb1263c"
+    },
+    {
+      "file": "Assets/Game/Tests/PlayMode/DoorLifetimePlayModeTests.cs",
+      "sha256": "05431ff4f80e77ad3cc76c099be3312f75a056d4246667c60d360eb8912d6d21"
+    },
+    {
+      "file": "Assets/Game/Tests/PlayMode/Game.PlayModeTests.asmdef",
+      "sha256": "fb1258705668fbfdf6c615b3b1a727242be26d9d48d683d310b6780e41442b74"
+    },
+    {
+      "file": "Assets/Game/Tests/PlayMode/GameplayInteractionPlayModeTests.cs",
+      "sha256": "2ffeb5da6dd80a01d670ffc9475a565d8b4b20572ff68241aa04b06c0100c9b9"
+    },
+    {
+      "file": "Assets/Game/Tests/PlayMode/GameplayVerificationImage.cs",
+      "sha256": "433d2a03930e2b36febf3d2507eb5cd90b17e552fe808cb06ad1023e0e060b41"
+    },
+    {
+      "file": "Assets/Game/Tests/PlayMode/IndicatorLifetimePlayModeTests.cs",
+      "sha256": "08abd320e8fbb0f31d93ebb644411885443b8006a8368dbee5d2d4d9dde86abc"
+    },
+    {
+      "file": "Assets/Game/Tests/PlayMode/ItemRuntimePlayModeTests.cs",
+      "sha256": "f2bfccdd792413a46809b02e38633dd3a8790facfc76420cdfe83339e62f90d9"
+    },
+    {
+      "file": "Assets/Game/Tests/PlayMode/LookSnapshotPlayModeTests.cs",
+      "sha256": "1f7af637b31579a8d4f6df4fc41579f3f6d3bd169089526289025c372cbe38e1"
+    },
+    {
+      "file": "Assets/Game/Tests/PlayMode/MovementInteractionPlayModeTests.cs",
+      "sha256": "09d1a8b9344921a4dac1ca119e49102bd856aacd7200e5082adb3cd46cc488ae"
+    },
+    {
+      "file": "Assets/Game/Tests/PlayMode/StorePlayModeFixture.cs",
+      "sha256": "c1908a07453497960bffc1f6660fe73f4f394402c3ee2ad0334d9838823ab4a5"
+    },
+    {
+      "file": "Assets/Game/Tests/PlayMode/VisibilityLifetimePlayModeTests.cs",
+      "sha256": "701c2ca580cb3c02601a82802bd133c6589bb81b308cb18d94d4ea77c84a3906"
+    },
+    {
+      "file": "Assets/Game/UI/Runtime/CrosshairUI.cs",
+      "sha256": "75226372d039516cf2880a67b7a82120ea5acb360e6e01c671cbe975a33922ef"
+    },
+    {
+      "file": "Assets/Game/UI/Runtime/Hud/GameMainTimer.cs",
+      "sha256": "4b7a24cdb62787d875f387abe25a14a69f62e7906b8466ee6708327c6b6f57c5"
+    },
+    {
+      "file": "Assets/Game/UI/Runtime/MainMenu/GameOverScreen.cs",
+      "sha256": "8d20bc3c8619c0f07ee63caac0e42565785dfdce149f794d9c1dc7afaea03526"
+    },
+    {
+      "file": "Assets/Game/UI/Runtime/MainMenu/IMenu.cs",
+      "sha256": "d0d77784fe603f95f310bd15297172873335b1879d7bbcf5bf44f98f64d61553"
+    },
+    {
+      "file": "Assets/Game/UI/Runtime/MainMenu/MainMenu.cs",
+      "sha256": "a8be61186989d2766bec4fe129aa8ec604da82a106e246bd854d72245c67ceed"
+    },
+    {
+      "file": "Assets/Game/UI/Runtime/MainMenu/SettingsMenu.cs",
+      "sha256": "9193f493304a9d7c52c14675d983874a19fbdb4d7b6ab0541d06706c37507fc2"
+    },
+    {
+      "file": "Assets/Game/UI/Runtime/MainMenu/UIManager.cs",
+      "sha256": "8ccff19e61e1dc0857c4511f2c5cf5968c180debd880d6236e3c5567f50ead3e"
+    },
+    {
+      "file": "Assets/Game/UI/Runtime/MoneyView.cs",
+      "sha256": "7bac970ec18733c330980220c7cfd8aae80e9a710de6ecd1ec25c3ecd311304e"
+    },
+    {
+      "file": "Assets/Game/UI/Runtime/ReputationView.cs",
+      "sha256": "634df28e66dc35b43e042b6c6ea8dc96d86f543284e91598a9a9c4c40890912b"
+    },
+    {
+      "file": "Assets/Game/World/Runtime/BoomBox.cs",
+      "sha256": "d07f5576695d1cc758af0168b5f46c2c7a0e43ae9c139f5dad5345cc837b39f8"
+    },
+    {
+      "file": "Assets/Game/World/Runtime/CustomerDoor.cs",
+      "sha256": "73d6b6a8843273c12a48f98b3be43c32c8a122130d332d2316d0e166d7aa39b7"
+    },
+    {
+      "file": "Assets/Game/World/Runtime/DamageOnImpact.cs",
+      "sha256": "83c9f9f31df6cc66e428b2ef20dd2798b4236173932424e8b0da871e6dd9265b"
+    },
+    {
+      "file": "Assets/Game/World/Runtime/Door.cs",
+      "sha256": "a32638384f73bf1e49d65c8b49fc069ec7d3e66a4a57d545d582f8ba49723caf"
+    },
+    {
+      "file": "Assets/Game/World/Runtime/DoorMotion.cs",
+      "sha256": "c3491531c001fcbf51c1ce81fd4cf30fca07eba54b3eb51419703903be39a7fb"
+    },
+    {
+      "file": "Assets/Game/World/Runtime/DoorView.cs",
+      "sha256": "bb843b985a60cd1d067f2595537653e6d33e54a445158c83dfd9c46fb58a5429"
+    },
+    {
+      "file": "Assets/Game/World/Runtime/LookAt.cs",
+      "sha256": "f18c8f031c80e90ae2e75c34c0729e4000fad6818c48b21b069a7cd364257f82"
+    },
+    {
+      "file": "Assets/Game/World/Runtime/RotationDoorMotion.cs",
+      "sha256": "d4f733bc39ca71420e4317ba5f4e0ae49e880a080a578cd73399499d5def47ed"
+    }
+  ]
+}

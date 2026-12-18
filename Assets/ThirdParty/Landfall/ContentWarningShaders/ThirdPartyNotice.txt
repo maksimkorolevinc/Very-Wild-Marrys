@@ -1,0 +1,19 @@
+ContentWarningShaders by Landfall Games
+https://github.com/landfallgames/ContentWarningShaders/tree/21f8b49a4baa2620dc027a64fb964acd141f1584
+
+NiceShader.shader and World_Optimized.shader are distributed under the
+Apache License, Version 2.0. See LICENSE.txt for the license text.
+
+Very Wild Berries modifications for Unity 6000.6 / URP 17.6:
+- ShaderLab names scoped to Landfall/Content Warning. Materials use the
+  standard inspector instead of the old Shader Graph custom inspector.
+- Updated URP clustered-light keywords and rendering-layer output API.
+- Consolidated duplicate additional-light variants in NiceShader.
+- World Optimized uses fragment eye depth for its opaque distance shading,
+  which avoids sampling a camera texture before it is guaranteed available.
+
+- Made the RGB channels explicit in two World Optimized expressions.
+- World Optimized fades light chroma near zero intensity so a faint lamp
+  cannot abruptly recolor the ambient term at the edge of its cone.
+
+The study uses its own materials and grayscale texture masks.

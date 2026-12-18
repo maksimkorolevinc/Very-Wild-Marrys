@@ -1,0 +1,6 @@
+{
+  "name": "Game.Localization",
+  "rootNamespace": "Localization",
+  "references": ["Unity.TextMeshPro"],
+  "autoReferenced": true
+}

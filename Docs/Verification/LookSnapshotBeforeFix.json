@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "duration": 0.05,
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "LookSnapshotPlayModeTests.DestroyedLookTargetCannotBeInteractedWithOrScanned",
+      "Status": "Failed",
+      "Duration": 0.0244137,
+      "Message": "  Expected: No Exception to be thrown\r\n  But was:  <System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object\r\n  at PlayerInteract.CheckForInteraction () [0x00053] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Player\\Runtime\\PlayerInteract.cs:74 \r\n  at PlayerInteract.Update () [0x00000] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Player\\Runtime\\PlayerInteract.cs:36 \r\n  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)\r\n  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 \r\n   --- End of inner exception stack trace ---\r\n  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 \r\n  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 \r\n  at LookSnapshotPlayModeTests.Invoke (System.Object owner, System.String method) [0x00000] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Tests\\PlayMode\\LookSnapshotPlayModeTests.cs:54 \r\n  at LookSnapshotPlayModeTests+<>c__DisplayClass0_0.<DestroyedLookTargetCannotBeInteractedWithOrScanned>b__0 () [0x00000] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Tests\\PlayMode\\LookSnapshotPlayModeTests.cs:38 \r\n  at NUnit.Framework.Constraints.ThrowsConstraint+VoidInvocationDescriptor.Invoke () [0x00001] in <8b63e8ac0a4746599ed207982825ae6c>:0 \r\n  at NUnit.Framework.Constraints.ThrowsConstraint+ExceptionInterceptor.Intercept (System.Object invocation) [0x00050] in <8b63e8ac0a4746599ed207982825ae6c>:0 >\r\n",
+      "StackTrace": "at LookSnapshotPlayModeTests+<DestroyedLookTargetCannotBeInteractedWithOrScanned>d__0.MoveNext () [0x0015b] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Tests\\PlayMode\\LookSnapshotPlayModeTests.cs:38\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@7a3849e09bd0\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:52\r\n"
+    }
+  ]
+}

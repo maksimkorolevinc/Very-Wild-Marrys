@@ -1,0 +1,11 @@
+{
+  "scene": "Assets/Game/Actors/NavigationLab/NavigationLab.unity",
+  "start": 185,
+  "checkout": 1542,
+  "routeSteps": 64,
+  "moved": true,
+  "ignoredBlockedTile": true,
+  "reachedCheckout": true,
+  "reachedStartAfterReplan": true,
+  "stepsAfterReplan": 64
+}

@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "duration": 5.38,
+  "summary": {
+    "total": 2,
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "ComputerPresentationPlayModeTests.FocusedCameraFollowsTheCursorSmoothlyAndRecentersOnExit",
+      "Status": "Passed",
+      "Duration": 4.061919,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ComputerPresentationPlayModeTests.ResizingTheScreenFitsTheLayoutAndCamera",
+      "Status": "Passed",
+      "Duration": 1.2769854,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

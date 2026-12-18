@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "duration": 70.55,
+  "summary": {
+    "total": 2,
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "VolcanoPlayModeTests.DefaultVolcanoCompletesRestoresRenderingAndDamagesEachBoxOncePerInterval",
+      "Status": "Passed",
+      "Duration": 67.2591703,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "VolcanoPlayModeTests.StopAndDisableCancelTheOwnedWorldWithoutLeavingTagsOrVolumes",
+      "Status": "Passed",
+      "Duration": 3.2564382,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

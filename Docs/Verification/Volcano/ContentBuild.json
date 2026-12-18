@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Unity/BuildVolcanoContent.cs",
+      "entry": "BuildVolcanoContent.Run"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 125,
+      "executeMs": 1143,
+      "assemblyName": "PipelineRunScript_BuildVolcanoContent_33fd88730e3e4819a4c72e4ab69c930b",
+      "success": true,
+      "result": {
+        "success": true,
+        "scene": "Assets/Game/Scenes/Game/Store.unity",
+        "model": "Assets/Game/GameEvents/Content/Volcano/Art/Volcano.fbx",
+        "anchor": "(100.00, 0.00, -65.00)",
+        "pools": [
+          "(-20.00, 0.06, -30.00)",
+          "(-28.00, 1.08, -25.00)",
+          "(-16.00, 1.08, -34.00)",
+          "(-24.00, 1.08, -40.00)",
+          "(-9.00, 0.06, -30.00)",
+          "(-7.00, 1.08, -36.00)",
+          "(-29.00, 1.08, -44.00)",
+          "(-18.00, 1.08, -44.00)"
+        ],
+        "duration": 60,
+        "damage": 10
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "command": "command eval",
+  "data": {
+    "command": "eval",
+    "parameters": {
+      "code": "var mesh=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Mesh>(\"Assets/Game/GameEvents/Content/Volcano/Art/LavaPoolMesh.asset\");var prefab=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(\"Assets/Game/GameEvents/Content/Volcano/LavaPool.prefab\");var filter=prefab.transform.Find(\"Lava Mesh\").GetComponent<UnityEngine.MeshFilter>();var material=filter.GetComponent<UnityEngine.MeshRenderer>().sharedMaterial;UnityEditor.Selection.activeObject=mesh;UnityEditor.EditorGUIUtility.PingObject(mesh);return new {success=filter.sharedMesh==mesh && !UnityEditor.ShaderUtil.ShaderHasError(material.shader),mesh=UnityEditor.AssetDatabase.GetAssetPath(mesh),vertices=mesh.vertexCount,triangles=mesh.triangles.Length/3,size=mesh.bounds.size.ToString(\"F3\"),shader=material.shader.name,shaderMessages=UnityEditor.ShaderUtil.GetShaderMessages(material.shader).Select(x=>x.message).ToArray(),playing=UnityEngine.Application.isPlaying,sceneDirty=UnityEngine.SceneManagement.SceneManager.GetActiveScene().isDirty};"
+    },
+    "result": {
+      "output": null,
+      "diagnostics": [],
+      "success": true,
+      "result": {
+        "success": true,
+        "mesh": "Assets/Game/GameEvents/Content/Volcano/Art/LavaPoolMesh.asset",
+        "vertices": 130,
+        "triangles": 128,
+        "size": "(2.000, 0.045, 2.000)",
+        "shader": "Very Wild Berries/Toon Lava",
+        "shaderMessages": [],
+        "playing": false,
+        "sceneDirty": false
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

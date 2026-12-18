@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "duration": 3.58,
+  "summary": {
+    "total": 2,
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "AutomaticDoorPhysicsPlayModeTests.DisablingOnePresenceSensorDoesNotCloseAnotherSensorsDoor",
+      "Status": "Passed",
+      "Duration": 0.8528246,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "AutomaticDoorPhysicsPlayModeTests.MultipleCustomersAndCollidersKeepOneStableOpenRequest",
+      "Status": "Passed",
+      "Duration": 2.6966162,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bbab101be7144546a5e627cdbe012b3, type: 3}
+  m_Name: Pig
+  m_EditorClassIdentifier: Encounters::Encounters.ActorDefinition
+  stableId: actor.pig
+  displayName:
+    russian: "\u0421\u0432\u0438\u043D\u044C\u044F"
+    english: Pig
+  prefab: {fileID: 3594433382792460885, guid: 6cc23b07ea97470439c8584441d00a53, type: 3}
+  tags:
+  - {fileID: 11400000, guid: 38fd9eff4fd50974eb2cf4522f73f0f9, type: 2}

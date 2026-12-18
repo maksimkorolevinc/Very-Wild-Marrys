@@ -1,0 +1,84 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Temp/HoverOutlineInvestigation/OutlineInvestigation.cs",
+      "entry": "MeasureHoverOutline.Visual"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 281,
+      "executeMs": 3061,
+      "assemblyName": "PipelineRunScript_OutlineInvestigation_5fb14d4ab5e04ecb8bb305b3d8f27c96",
+      "success": true,
+      "result": {
+        "size": "1920x1080",
+        "comparisons": [
+          {
+            "name": "CenterOccluded",
+            "pixels": 2073600,
+            "visible": 37012,
+            "nonzero": 799,
+            "differentOver3": 0,
+            "maxChannelDelta": 3,
+            "matched": true
+          },
+          {
+            "name": "OffCenter",
+            "pixels": 2073600,
+            "visible": 44335,
+            "nonzero": 244,
+            "differentOver3": 0,
+            "maxChannelDelta": 2,
+            "matched": true
+          },
+          {
+            "name": "ScreenEdge",
+            "pixels": 2073600,
+            "visible": 46270,
+            "nonzero": 271,
+            "differentOver3": 0,
+            "maxChannelDelta": 2,
+            "matched": true
+          },
+          {
+            "name": "LargeClose",
+            "pixels": 2073600,
+            "visible": 1515346,
+            "nonzero": 932,
+            "differentOver3": 0,
+            "maxChannelDelta": 2,
+            "matched": true
+          },
+          {
+            "name": "Hollow",
+            "pixels": 2073600,
+            "visible": 70924,
+            "nonzero": 1079,
+            "differentOver3": 0,
+            "maxChannelDelta": 2,
+            "matched": true
+          },
+          {
+            "name": "OpenConcavity",
+            "pixels": 2073600,
+            "visible": 22800,
+            "nonzero": 1280,
+            "differentOver3": 0,
+            "maxChannelDelta": 2,
+            "matched": true
+          }
+        ]
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,190 @@
+{
+  "surfaces": [
+    {
+      "name": "Sales hall pale wall",
+      "frame": "04-Sales-Floor.png",
+      "rectangle": [
+        68,
+        188,
+        144,
+        326
+      ],
+      "beforeReference": {
+        "rgb": [
+          160.0,
+          121.0,
+          94.0
+        ],
+        "luma": 129.0,
+        "channelSpread": 66.0
+      },
+      "reference": {
+        "rgb": [
+          188.0,
+          187.0,
+          192.0
+        ],
+        "luma": 188.0,
+        "channelSpread": 5.0
+      }
+    },
+    {
+      "name": "Warehouse ceiling",
+      "frame": "05-Warehouse.png",
+      "rectangle": [
+        1120,
+        139,
+        1268,
+        215
+      ],
+      "beforeReference": {
+        "rgb": [
+          69.0,
+          27.0,
+          2.0
+        ],
+        "luma": 37.0,
+        "channelSpread": 67.0
+      },
+      "reference": {
+        "rgb": [
+          143.0,
+          155.0,
+          169.0
+        ],
+        "luma": 153.0,
+        "channelSpread": 26.0
+      }
+    },
+    {
+      "name": "Warehouse wall",
+      "frame": "05-Warehouse.png",
+      "rectangle": [
+        906,
+        377,
+        1155,
+        470
+      ],
+      "beforeReference": {
+        "rgb": [
+          158,
+          117,
+          71
+        ],
+        "luma": 124,
+        "channelSpread": 87
+      },
+      "reference": {
+        "rgb": [
+          182,
+          190,
+          198
+        ],
+        "luma": 189,
+        "channelSpread": 16
+      }
+    },
+    {
+      "name": "Counter worktop",
+      "frame": "03-Player-Counter.png",
+      "rectangle": [
+        951,
+        537,
+        1128,
+        594
+      ],
+      "beforeReference": {
+        "rgb": [
+          167,
+          137,
+          107
+        ],
+        "luma": 143,
+        "channelSpread": 60
+      },
+      "reference": {
+        "rgb": [
+          204,
+          205,
+          206
+        ],
+        "luma": 205,
+        "channelSpread": 2
+      }
+    },
+    {
+      "name": "Sales hall floor",
+      "frame": "04-Sales-Floor.png",
+      "rectangle": [
+        465,
+        688,
+        700,
+        780
+      ],
+      "beforeReference": {
+        "rgb": [
+          165.0,
+          125.0,
+          100.0
+        ],
+        "luma": 134.0,
+        "channelSpread": 65.0
+      },
+      "reference": {
+        "rgb": [
+          176.0,
+          171.0,
+          179.0
+        ],
+        "luma": 173.0,
+        "channelSpread": 8.0
+      }
+    },
+    {
+      "name": "Warehouse aisle",
+      "frame": "05-Warehouse.png",
+      "rectangle": [
+        940,
+        642,
+        1260,
+        818
+      ],
+      "beforeReference": {
+        "rgb": [
+          101.0,
+          94.0,
+          88.0
+        ],
+        "luma": 96.0,
+        "channelSpread": 13.0
+      },
+      "reference": {
+        "rgb": [
+          134.0,
+          146.0,
+          150.0
+        ],
+        "luma": 143.0,
+        "channelSpread": 16.0
+      }
+    }
+  ],
+  "panelGameView": {
+    "frame": "GameView/Panel.png",
+    "size": [
+      2560,
+      1440
+    ],
+    "rectangle": [
+      1550,
+      800,
+      1670,
+      865
+    ],
+    "rgb": [
+      254.0,
+      254.0,
+      254.0
+    ]
+  }
+}

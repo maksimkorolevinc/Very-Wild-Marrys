@@ -1,0 +1,18 @@
+{
+  "name": "GameEvents",
+  "rootNamespace": "GameEvents",
+  "references": [
+    "Game.Localization",
+    "Core",
+    "GameplayTags"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

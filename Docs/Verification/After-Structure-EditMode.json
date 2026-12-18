@@ -1,0 +1,76 @@
+{
+  "status": "completed",
+  "duration": 0.32,
+  "summary": {
+    "total": 9,
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "ArchitectureRegressionTests.CustomerPrefab_HasExplicitPhoneAndLifetimeWiring",
+      "Status": "Passed",
+      "Duration": 0.0286561,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ArchitectureRegressionTests.CustomerPrefab_UsesNavigationStrategy_NotCrowdAvoidanceMonoBehaviour",
+      "Status": "Passed",
+      "Duration": 0.0006911,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ArchitectureRegressionTests.MigratedPickupPrefabs_ExposeHoldableCapability",
+      "Status": "Passed",
+      "Duration": 0.0155971,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ArchitectureRegressionTests.OrderBoxPrefab_ExposesScanCapability",
+      "Status": "Passed",
+      "Duration": 0.0005957,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.CameraIndicator_NormalizesOversizedIndicatorGraphic",
+      "Status": "Passed",
+      "Duration": 0.0059841,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.ReputationView_UsesRectHeightForVerticalBar",
+      "Status": "Passed",
+      "Duration": 0.0038035,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.ShowMainUI_RevealsGameplayCanvasGroup",
+      "Status": "Passed",
+      "Duration": 0.0100494,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.StressBarView_UpdatesFillAndColor",
+      "Status": "Passed",
+      "Duration": 0.0019202,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.StressBarView_UsesRectWidth",
+      "Status": "Passed",
+      "Duration": 0.0007147,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

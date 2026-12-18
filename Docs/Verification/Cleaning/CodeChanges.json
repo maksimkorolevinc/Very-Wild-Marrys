@@ -1,0 +1,32 @@
+{
+  "changedExistingCode": [
+    {
+      "path": "Assets/Game/Tests/PlayMode/CustomerReturnPlayModeTests.cs",
+      "beforeLines": 166,
+      "afterLines": 171
+    },
+    {
+      "path": "Assets/Game/Composition/Runtime/GameLifetimeScope.cs",
+      "beforeLines": 596,
+      "afterLines": 608
+    },
+    {
+      "path": "Assets/Game/Items/Runtime/Equipment/BroomItemView.cs",
+      "beforeLines": 15,
+      "afterLines": 44
+    },
+    {
+      "path": "Assets/Game/Player/Runtime/Unity/PlayerInputRouter.cs",
+      "beforeLines": 157,
+      "afterLines": 158
+    },
+    {
+      "path": "Assets/Game/Player/Runtime/PlayerLookDetector.cs",
+      "beforeLines": 173,
+      "afterLines": 181
+    }
+  ],
+  "ambiguousBaselineNames": [],
+  "runtimeNewFiles": 15,
+  "notes": "Before.zip stores flat names; this mapping preserves unique source paths for recovery."
+}

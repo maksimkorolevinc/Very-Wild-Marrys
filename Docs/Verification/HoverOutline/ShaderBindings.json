@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "command": "command eval",
+  "data": {
+    "command": "eval",
+    "parameters": {
+      "code": "var renderer=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Rendering.Universal.UniversalRendererData>(\"Assets/Game/Rendering/Content/Settings/PC_Renderer.asset\");var feature=renderer.rendererFeatures.OfType<Rendering.HoverOutline.HoverOutlineFeature>().Single();var data=new UnityEditor.SerializedObject(feature);var shaders=new[]{\"maskShader\",\"silhouetteShader\",\"compositeShader\"}.Select(n=>data.FindProperty(n).objectReferenceValue as UnityEngine.Shader).ToArray();var compute=(UnityEngine.ComputeShader)data.FindProperty(\"lineExtentsShader\").objectReferenceValue;var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();return new{valid=feature.isActive && shaders.All(s=>s!=null && s.isSupported && !UnityEditor.ShaderUtil.ShaderHasError(s)) && compute!=null && compute.HasKernel(\"FindLineExtents\") && UnityEditor.ShaderUtil.GetComputeShaderMessages(compute).Length==0, featureCount=renderer.rendererFeatures.Count, shaders=shaders.Select(s=>s?.name), compute=compute?.name, path=scene.path, scene.isDirty, playing=UnityEngine.Application.isPlaying};"
+    },
+    "result": {
+      "output": null,
+      "diagnostics": [],
+      "success": true,
+      "result": {
+        "valid": true,
+        "featureCount": 5,
+        "shaders": [
+          "Hidden/VWM/HoverMask",
+          "Hidden/VWM/HoverSilhouetteFill",
+          "Hidden/VWM/HoverComposite"
+        ],
+        "compute": "HoverLineExtents",
+        "path": "Assets/Game/Scenes/Game/Store.unity",
+        "isDirty": true,
+        "playing": false
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

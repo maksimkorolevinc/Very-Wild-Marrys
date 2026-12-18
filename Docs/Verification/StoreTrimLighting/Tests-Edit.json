@@ -1,0 +1,300 @@
+{
+  "status": "completed",
+  "duration": 0.5,
+  "summary": {
+    "total": 41,
+    "passed": 41,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "ArchitectureRegressionTests.CustomerPrefab_HasExplicitPhoneAndLifetimeWiring",
+      "Status": "Passed",
+      "Duration": 0.0242654,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ArchitectureRegressionTests.CustomerPrefab_UsesNavigationStrategy_NotCrowdAvoidanceMonoBehaviour",
+      "Status": "Passed",
+      "Duration": 0.0005713,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ArchitectureRegressionTests.MigratedPickupPrefabs_ExposeHoldableCapability",
+      "Status": "Passed",
+      "Duration": 0.013641,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ArchitectureRegressionTests.OrderBoxPrefab_ExposesScanCapability",
+      "Status": "Passed",
+      "Duration": 0.0003398,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameEventLifetimeTests.AnExternallyCompletedEffectReleasesItsEventBeforeTheDeadline",
+      "Status": "Passed",
+      "Duration": 0.0083469,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameEventLifetimeTests.ExclusivityAppliesToManualTriggersAndReleasesOnStop",
+      "Status": "Passed",
+      "Duration": 0.0050252,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameEventLifetimeTests.MissingHandlerRollsBackAcceptedEffectsWithoutStartingCooldownOrTags",
+      "Status": "Passed",
+      "Duration": 0.0029395,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameEventLifetimeTests.PauseFreezesActualRunAndItsReadModelAndCompletionOwnsTheOutro",
+      "Status": "Passed",
+      "Duration": 0.0035071,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameEventLifetimeTests.RejectedHandlerDoesNotProduceAnActiveEvent",
+      "Status": "Passed",
+      "Duration": 0.0008956,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameEventLifetimeTests.TimeScaleLeasesSurvivePauseAndDoNotReleaseAnotherOwnersScale",
+      "Status": "Passed",
+      "Duration": 0.0024193,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayBugRegressionTests.DoorOutBackRetainsOvershoot",
+      "Status": "Passed",
+      "Duration": 0.0054162,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayBugRegressionTests.WorldPickupHasNoHeldRenderLayer(\"Scanner\")",
+      "Status": "Passed",
+      "Duration": 0.0020031,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayBugRegressionTests.WorldPickupHasNoHeldRenderLayer(\"Beer\")",
+      "Status": "Passed",
+      "Duration": 8.51E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OrderVisitRulesTests.AFailedObserverDoesNotBreakCommittedServiceOrOtherObservers",
+      "Status": "Passed",
+      "Duration": 0.0107354,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OrderVisitRulesTests.ARepeatedPickupDoesNotResolveTheNextVisit",
+      "Status": "Passed",
+      "Duration": 0.0007964,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OrderVisitRulesTests.AReturnCannotBeCompletedByThePickupCommand",
+      "Status": "Passed",
+      "Duration": 0.0005422,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OrderVisitRulesTests.ArrivalOrderWinsOverCreationOrder",
+      "Status": "Passed",
+      "Duration": 0.0007625,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OrderVisitRulesTests.CancellationDuringAdmissionDoesNotAdmitTheCancelledVisit",
+      "Status": "Passed",
+      "Duration": 0.0004056,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OrderVisitRulesTests.DismissalBeforeOrAfterScanningPenalizesOnlyOnceAndReleasesPickup(False)",
+      "Status": "Passed",
+      "Duration": 0.0030576,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OrderVisitRulesTests.DismissalBeforeOrAfterScanningPenalizesOnlyOnceAndReleasesPickup(True)",
+      "Status": "Passed",
+      "Duration": 0.0002083,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OrderVisitRulesTests.DismissalRejectsQueuedCancelledAndAlreadyServedVisits",
+      "Status": "Passed",
+      "Duration": 0.0003711,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OrderVisitRulesTests.DismissingAReturnDoesNotRegisterARefundAndDoesNotTouchTheNextDisplay",
+      "Status": "Passed",
+      "Duration": 0.0008048,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OrderVisitRulesTests.EqualFrameArrivalsUseTheRandomTieBreak",
+      "Status": "Passed",
+      "Duration": 0.0015262,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OrderVisitRulesTests.OldVisitCleanupCannotClearTheNextDisplay",
+      "Status": "Passed",
+      "Duration": 0.0003949,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OrderVisitRulesTests.PostCommitObserverFailureIsLoggedAndTheNextSubscriberRuns",
+      "Status": "Passed",
+      "Duration": 0.0014414,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OrderVisitRulesTests.ReturnDelayUsesTheConfiguredBranchAndCannotRepeat",
+      "Status": "Passed",
+      "Duration": 0.0008512,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OrderVisitRulesTests.ReturnRequiresTheRecipientAndAScannedPhone",
+      "Status": "Passed",
+      "Duration": 0.0005396,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OrderVisitRulesTests.VisitCancellationReleasesItsAssignmentAndPendingArrival",
+      "Status": "Passed",
+      "Duration": 0.0005303,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Conduct_OncePenaltyBelongsToEachRunAndObservation",
+      "Status": "Passed",
+      "Duration": 0.002592,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Health_DeathAndDamageAreTerminal",
+      "Status": "Passed",
+      "Duration": 0.0004485,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Health_RejectsZeroNegativeAndNaNDamage",
+      "Status": "Passed",
+      "Duration": 0.000161,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.JumpModifiers_StackAndRemoveByOwner",
+      "Status": "Passed",
+      "Duration": 0.0022544,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Recovery_RemovingOneOwnerKeepsTheOther",
+      "Status": "Passed",
+      "Duration": 0.0004859,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Resource_RefillAndResetRespectCapacity",
+      "Status": "Passed",
+      "Duration": 0.0022847,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Resource_RejectedSpendDoesNotChangeStock",
+      "Status": "Passed",
+      "Duration": 0.0002602,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "RuntimeRulesTests.Spots_LeaseIsExclusiveAndReleasedByRun",
+      "Status": "Passed",
+      "Duration": 0.0046623,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.CameraIndicator_NormalizesOversizedIndicatorGraphic",
+      "Status": "Passed",
+      "Duration": 0.002509,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.ReputationView_UsesRectHeightForVerticalBar",
+      "Status": "Passed",
+      "Duration": 0.0010407,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.ShowMainUI_RevealsGameplayCanvasGroup",
+      "Status": "Passed",
+      "Duration": 0.0009678,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.StressBarView_UpdatesFillAndColor",
+      "Status": "Passed",
+      "Duration": 0.0007861,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UIRuntimeBehaviourTests.StressBarView_UsesRectWidth",
+      "Status": "Passed",
+      "Duration": 0.0005177,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

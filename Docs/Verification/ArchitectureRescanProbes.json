@@ -1,0 +1,18 @@
+{
+  "kind": "isolated in-memory contract probes; real session unchanged",
+  "duplicateDelivery": {
+    "firstAccepted": true,
+    "firstCorrect": true,
+    "repeatedAccepted": true,
+    "repeatedCorrect": false,
+    "remainingCustomers": 0
+  },
+  "startupFailure": {
+    "exceptionObserved": true,
+    "state": "MainMenu",
+    "completedFeatureRunning": false,
+    "failingFeatureRunning": true
+  },
+  "sceneDirty": false,
+  "playMode": false
+}

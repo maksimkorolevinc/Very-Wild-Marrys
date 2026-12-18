@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "editorVersion": "m_EditorVersion: 6000.6.0f1",
+  "validationMode": "Official Unity CLI; isolated native Editor",
+  "playMode": {
+    "result": "Passed",
+    "total": "47",
+    "passed": "47",
+    "failed": "0"
+  },
+  "editMode": {
+    "result": "Passed",
+    "total": "31",
+    "passed": "31",
+    "failed": "0"
+  },
+  "freshGameConsole": {
+    "warnings": 0,
+    "errors": 0
+  },
+  "compilerOrShaderErrors": []
+}

@@ -1,0 +1,93 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Temp/HoverOutlineInvestigation/OutlineInvestigation.cs",
+      "entry": "MeasureHoverOutline.Visual720"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 141,
+      "executeMs": 1392,
+      "assemblyName": "PipelineRunScript_OutlineInvestigation_6ade30aebb424214ad5be3ba65250acd",
+      "success": true,
+      "result": {
+        "size": "1280x720",
+        "comparisons": [
+          {
+            "name": "CenterOccluded",
+            "pixels": 921600,
+            "visible": 17207,
+            "nonzero": 421,
+            "differentOver3": 0,
+            "maxChannelDelta": 2,
+            "matched": true
+          },
+          {
+            "name": "OffCenter",
+            "pixels": 921600,
+            "visible": 20531,
+            "nonzero": 152,
+            "differentOver3": 0,
+            "maxChannelDelta": 2,
+            "matched": true
+          },
+          {
+            "name": "ScreenEdge",
+            "pixels": 921600,
+            "visible": 21220,
+            "nonzero": 172,
+            "differentOver3": 0,
+            "maxChannelDelta": 2,
+            "matched": true
+          },
+          {
+            "name": "LargeClose",
+            "pixels": 921600,
+            "visible": 677354,
+            "nonzero": 618,
+            "differentOver3": 0,
+            "maxChannelDelta": 1,
+            "matched": true
+          },
+          {
+            "name": "NearPlane",
+            "pixels": 921600,
+            "visible": 133784,
+            "nonzero": 931,
+            "differentOver3": 0,
+            "maxChannelDelta": 1,
+            "matched": true
+          },
+          {
+            "name": "Hollow",
+            "pixels": 921600,
+            "visible": 32608,
+            "nonzero": 688,
+            "differentOver3": 0,
+            "maxChannelDelta": 1,
+            "matched": true
+          },
+          {
+            "name": "OpenConcavity",
+            "pixels": 921600,
+            "visible": 11544,
+            "nonzero": 837,
+            "differentOver3": 0,
+            "maxChannelDelta": 1,
+            "matched": true
+          }
+        ]
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

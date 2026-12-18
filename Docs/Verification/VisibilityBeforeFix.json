@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "duration": 0.16,
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "VisibilityLifetimePlayModeTests.DestroyingInactiveVisibilityOwnerLeavesNoOrphanTween",
+      "Status": "Failed",
+      "Duration": 0.1337293,
+      "Message": "  A hidden UI owner left a tween writing to its destroyed CanvasGroup\r\n  Expected: False\r\n  But was:  True\r\n",
+      "StackTrace": "at VisibilityLifetimePlayModeTests+<DestroyingInactiveVisibilityOwnerLeavesNoOrphanTween>d__0.MoveNext () [0x00128] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Tests\\PlayMode\\VisibilityLifetimePlayModeTests.cs:35\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@7a3849e09bd0\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:52\r\n"
+    }
+  ]
+}

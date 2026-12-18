@@ -1,0 +1,441 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Unity/ProbeVfxGraph.cs",
+      "entry": "ProbeVfxGraph.Run"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 137,
+      "executeMs": 24,
+      "assemblyName": "PipelineRunScript_ProbeVfxGraph_ec20d6aaafbd4c14b47d2bd39329020a",
+      "success": true,
+      "result": {
+        "resource": "UnityEditor.VFX.VisualEffectResource",
+        "graph": "UnityEditor.VFX.VFXGraph",
+        "nodes": [
+          {
+            "type": "UnityEditor.VFX.VFXBasicSpawner",
+            "settings": null,
+            "slots": [],
+            "children": [
+              {
+                "type": "UnityEditor.VFX.VFXSpawnerBurst",
+                "settings": null,
+                "slots": [
+                  {
+                    "name": "Count",
+                    "value": "10"
+                  },
+                  {
+                    "name": "Delay",
+                    "value": "2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "UnityEditor.VFX.VFXBasicInitialize",
+            "settings": null,
+            "slots": [
+              {
+                "name": "bounds",
+                "value": "UnityEditor.VFX.AABox"
+              },
+              {
+                "name": "boundsPadding",
+                "value": "(0.50, 0.50, 0.50)"
+              }
+            ],
+            "children": [
+              {
+                "type": "UnityEditor.VFX.Block.SetAttribute",
+                "settings": null,
+                "slots": [
+                  {
+                    "name": "A",
+                    "value": "3"
+                  },
+                  {
+                    "name": "B",
+                    "value": "5"
+                  }
+                ]
+              },
+              {
+                "type": "UnityEditor.VFX.Block.SetAttribute",
+                "settings": null,
+                "slots": [
+                  {
+                    "name": "A",
+                    "value": "0,1"
+                  },
+                  {
+                    "name": "B",
+                    "value": "0,2"
+                  }
+                ]
+              },
+              {
+                "type": "UnityEditor.VFX.Block.AttributeFromCurve",
+                "settings": null,
+                "slots": [
+                  {
+                    "name": "Color",
+                    "value": "UnityEngine.Gradient"
+                  }
+                ]
+              },
+              {
+                "type": "UnityEditor.VFX.Block.PositionShape",
+                "settings": null,
+                "slots": [
+                  {
+                    "name": "arcSphere",
+                    "value": "UnityEditor.VFX.TArcSphere"
+                  }
+                ]
+              },
+              {
+                "type": "UnityEditor.VFX.Block.VelocityDirection",
+                "settings": null,
+                "slots": [
+                  {
+                    "name": "Direction",
+                    "value": "(0.00, 1.00, 0.00)"
+                  },
+                  {
+                    "name": "MinSpeed",
+                    "value": "0,1"
+                  },
+                  {
+                    "name": "MaxSpeed",
+                    "value": "0,2"
+                  },
+                  {
+                    "name": "DirectionBlend",
+                    "value": "0,85"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "UnityEditor.VFX.VFXBasicUpdate",
+            "settings": null,
+            "slots": [],
+            "children": [
+              {
+                "type": "UnityEditor.VFX.Block.AttributeFromCurve",
+                "settings": null,
+                "slots": [
+                  {
+                    "name": "Color",
+                    "value": "UnityEngine.Gradient"
+                  }
+                ]
+              },
+              {
+                "type": "UnityEditor.VFX.Block.Gravity",
+                "settings": null,
+                "slots": [
+                  {
+                    "name": "Force",
+                    "value": "(0.00, -9.81, 0.00)"
+                  }
+                ]
+              },
+              {
+                "type": "UnityEditor.VFX.Block.Drag",
+                "settings": null,
+                "slots": [
+                  {
+                    "name": "dragCoefficient",
+                    "value": "0,5"
+                  }
+                ]
+              },
+              {
+                "type": "UnityEditor.VFX.Block.Turbulence",
+                "settings": null,
+                "slots": [
+                  {
+                    "name": "FieldTransform",
+                    "value": "UnityEditor.VFX.Transform"
+                  },
+                  {
+                    "name": "Intensity",
+                    "value": "5"
+                  },
+                  {
+                    "name": "Drag",
+                    "value": "0,25"
+                  },
+                  {
+                    "name": "frequency",
+                    "value": "1"
+                  },
+                  {
+                    "name": "octaves",
+                    "value": "1"
+                  },
+                  {
+                    "name": "roughness",
+                    "value": "0,5"
+                  },
+                  {
+                    "name": "lacunarity",
+                    "value": "2"
+                  }
+                ]
+              },
+              {
+                "type": "UnityEditor.VFX.Block.TriggerEvent",
+                "settings": null,
+                "slots": [
+                  {
+                    "name": "Rate",
+                    "value": "60"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "UnityEditor.VFX.VFXBasicGPUEvent",
+            "settings": null,
+            "slots": [
+              {
+                "name": "evt",
+                "value": "UnityEditor.VFX.GPUEvent"
+              }
+            ],
+            "children": []
+          },
+          {
+            "type": "UnityEditor.VFX.VFXBasicInitialize",
+            "settings": null,
+            "slots": [
+              {
+                "name": "bounds",
+                "value": "UnityEditor.VFX.AABox"
+              },
+              {
+                "name": "boundsPadding",
+                "value": "(0.50, 0.50, 0.50)"
+              }
+            ],
+            "children": [
+              {
+                "type": "UnityEditor.VFX.Block.SetAttribute",
+                "settings": null,
+                "slots": []
+              },
+              {
+                "type": "UnityEditor.VFX.Block.SetAttribute",
+                "settings": null,
+                "slots": []
+              },
+              {
+                "type": "UnityEditor.VFX.Block.SetAttribute",
+                "settings": null,
+                "slots": []
+              },
+              {
+                "type": "UnityEditor.VFX.Block.SetAttribute",
+                "settings": null,
+                "slots": []
+              },
+              {
+                "type": "UnityEditor.VFX.Block.SetAttribute",
+                "settings": null,
+                "slots": []
+              },
+              {
+                "type": "UnityEditor.VFX.Block.SetAttribute",
+                "settings": null,
+                "slots": []
+              },
+              {
+                "type": "UnityEditor.VFX.Block.AttributeFromCurve",
+                "settings": null,
+                "slots": [
+                  {
+                    "name": "Size",
+                    "value": "UnityEngine.AnimationCurve"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "UnityEditor.VFX.VFXBasicUpdate",
+            "settings": null,
+            "slots": [],
+            "children": []
+          },
+          {
+            "type": "UnityEditor.VFX.VFXQuadStripOutput",
+            "settings": null,
+            "slots": [
+              {
+                "name": "mainTexture",
+                "value": "DefaultTrail (UnityEngine.Texture2D)"
+              }
+            ],
+            "children": [
+              {
+                "type": "UnityEditor.VFX.Block.Orient",
+                "settings": null,
+                "slots": []
+              },
+              {
+                "type": "UnityEditor.VFX.Block.AttributeFromCurve",
+                "settings": null,
+                "slots": [
+                  {
+                    "name": "Size",
+                    "value": "UnityEngine.AnimationCurve"
+                  },
+                  {
+                    "name": "SampleTime",
+                    "value": "0"
+                  }
+                ]
+              },
+              {
+                "type": "UnityEditor.VFX.Block.AttributeFromCurve",
+                "settings": null,
+                "slots": [
+                  {
+                    "name": "Color",
+                    "value": "UnityEngine.Gradient"
+                  }
+                ]
+              },
+              {
+                "type": "UnityEditor.VFX.Block.SubpixelAA",
+                "settings": null,
+                "slots": []
+              }
+            ]
+          },
+          {
+            "type": "UnityEditor.VFX.VFXPlanarPrimitiveOutput",
+            "settings": null,
+            "slots": [
+              {
+                "name": "mainTexture",
+                "value": "Smoke Texture (UnityEngine.Texture2D)"
+              }
+            ],
+            "children": [
+              {
+                "type": "UnityEditor.VFX.Block.Orient",
+                "settings": null,
+                "slots": []
+              },
+              {
+                "type": "UnityEditor.VFX.Block.AttributeFromCurve",
+                "settings": null,
+                "slots": [
+                  {
+                    "name": "Size",
+                    "value": "UnityEngine.AnimationCurve"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "UnityEditor.VFX.Operator.Maximum",
+            "settings": null,
+            "slots": [
+              {
+                "name": "a",
+                "value": "0"
+              },
+              {
+                "name": "b",
+                "value": "1"
+              }
+            ],
+            "children": []
+          },
+          {
+            "type": "UnityEditor.VFX.VFXAttributeParameter",
+            "settings": null,
+            "slots": [],
+            "children": []
+          },
+          {
+            "type": "UnityEditor.VFX.VFXAttributeParameter",
+            "settings": null,
+            "slots": [],
+            "children": []
+          },
+          {
+            "type": "UnityEditor.VFX.Operator.Subtract",
+            "settings": null,
+            "slots": [
+              {
+                "name": "a",
+                "value": "0"
+              },
+              {
+                "name": "b",
+                "value": "1"
+              }
+            ],
+            "children": []
+          },
+          {
+            "type": "UnityEditor.VFX.Operator.Divide",
+            "settings": null,
+            "slots": [
+              {
+                "name": "a",
+                "value": "1"
+              },
+              {
+                "name": "b",
+                "value": "1"
+              }
+            ],
+            "children": []
+          },
+          {
+            "type": "UnityEditor.VFX.Operator.Random",
+            "settings": null,
+            "slots": [
+              {
+                "name": "Min",
+                "value": "1"
+              },
+              {
+                "name": "Max",
+                "value": "3"
+              },
+              {
+                "name": "seed",
+                "value": "0"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

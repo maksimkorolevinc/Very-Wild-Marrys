@@ -1,0 +1,62 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Unity/VerifyCustomerServiceContent.cs",
+      "entry": "VerifyCustomerServiceContent.Run"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 348,
+      "executeMs": 6,
+      "assemblyName": "PipelineRunScript_VerifyCustomerServiceContent_fa17f37f86e8429394c19e29a05c5fcc",
+      "success": true,
+      "result": {
+        "success": true,
+        "errors": [],
+        "scene": "Assets/Game/Scenes/Game/Store.unity",
+        "penalty": 5,
+        "actionTemplate": "ActionTemplate",
+        "guaranteedServiceCues": [
+          "Pickup",
+          "Return"
+        ],
+        "customerActions": "CustomerDialogueActions",
+        "feedbackType": "ActionFeedbackView",
+        "preservedComputerSize": "(834.3611, 815.0828)",
+        "dialogueTriggers": [
+          {
+            "name": "PickupRemarkTrigger",
+            "cue": "ArrivedAtDesk",
+            "chance": 0.35
+          },
+          {
+            "name": "PickupTrigger",
+            "cue": "ArrivedAtDesk",
+            "chance": 1
+          },
+          {
+            "name": "ReturnRequestTrigger",
+            "cue": "ReturnRequested",
+            "chance": 1
+          },
+          {
+            "name": "DismissedTrigger",
+            "cue": "Dismissed",
+            "chance": 1
+          }
+        ]
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

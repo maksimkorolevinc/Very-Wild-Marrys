@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "command": "command test_status",
+  "data": {
+    "command": "test_status",
+    "parameters": {},
+    "result": "{\r\n  \"status\": \"completed\",\r\n  \"duration\": 2.89,\r\n  \"summary\": {\r\n    \"total\": 1,\r\n    \"passed\": 0,\r\n    \"failed\": 1,\r\n    \"skipped\": 0,\r\n    \"inconclusive\": 0\r\n  },\r\n  \"results\": [\r\n    {\r\n      \"FullName\": \"CustomerPresentationPlayModeTests.AQueuedCustomerWaitingForThePathIsIdle\",\r\n      \"Status\": \"Failed\",\r\n      \"Duration\": 2.8639529,\r\n      \"Message\": \"  A stopped queue customer is still playing Walk before reaching its destination.\\r\\n  Expected: True\\r\\n  But was:  False\\r\\n\",\r\n      \"StackTrace\": \"at CustomerPresentationPlayModeTests+<AQueuedCustomerWaitingForThePathIsIdle>d__0.MoveNext () [0x00185] in C:\\\\Projects\\\\Very Wild Berries\\\\Assets\\\\Game\\\\Tests\\\\PlayMode\\\\CustomerPresentationPlayModeTests.cs:34\\r\\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\\\Library\\\\PackageCache\\\\com.unity.test-framework@7a3849e09bd0\\\\UnityEngine.TestRunner\\\\NUnitExtensions\\\\Attributes\\\\TestEnumerator.cs:52\\r\\n\"\r\n    }\r\n  ]\r\n}",
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,8 @@
+{
+  "diagnostics": [],
+  "compileMs": 1297,
+  "executeMs": 3,
+  "assemblyName": "PipelineRunScript_VerifyOrderComputer_c74797ef93fd4d29975cf94f87386a20",
+  "success": true,
+  "result": "{ scene = Assets/Game/Scenes/Game/Store.unity, aimAt = (-14.25, 3.33, -25.56), position = (-16.29, 3.95, -26.82) }"
+}

@@ -1,0 +1,49 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Unity/InspectCustomerLifecycle.cs",
+      "entry": "InspectCustomerLifecycle.Run"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 1265,
+      "executeMs": 26,
+      "assemblyName": "PipelineRunScript_InspectCustomerLifecycle_b3467612812646d2adf3462d15375302",
+      "success": true,
+      "result": {
+        "features": [
+          "SessionResetFeature",
+          "RuntimeDebugSettings",
+          "PlayerItemController",
+          "PhoneController",
+          "PlayerFocusSession",
+          "PlayerInputSessionFeature",
+          "PlayerMotor",
+          "PlayerStress",
+          "UnityEncounterSpawner",
+          "EncounterSessionFeature",
+          "DeliverySessionFeature",
+          "SurveillanceSessionFeature",
+          "GameEventSessionFeature",
+          "GameTimerService"
+        ],
+        "spawnerIncluded": true,
+        "before": 1,
+        "paused": true,
+        "stopped": true,
+        "state": "MainMenu"
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

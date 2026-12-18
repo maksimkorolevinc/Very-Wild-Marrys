@@ -1,0 +1,19 @@
+{
+  "name": "Encounters",
+  "rootNamespace": "Encounters",
+  "references": [
+    "Game.Localization",
+    "Core",
+    "Actors",
+    "GameplayTags"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "duration": 1.38,
+  "summary": {
+    "total": 2,
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "DoorLifetimePlayModeTests.DisablingAutomaticDoorDoesNotRecreateTweenManager",
+      "Status": "Passed",
+      "Duration": 0.6274707,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoorLifetimePlayModeTests.DisablingAutomaticDoorDuringClosingAppliesClosedPose",
+      "Status": "Passed",
+      "Duration": 0.7132444,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

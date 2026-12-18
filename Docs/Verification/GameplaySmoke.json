@@ -1,0 +1,81 @@
+[
+  {
+    "stage": "start",
+    "utc": "2026-09-30T18:30:04.3137703Z",
+    "data": {
+      "state": "Playing",
+      "spawned": [
+        "DefaultCustomer",
+        "Pig",
+        "Thief"
+      ],
+      "truckPayloadRequested": 3
+    }
+  },
+  {
+    "stage": "inspect",
+    "utc": "2026-09-30T18:30:38.6753974Z",
+    "data": {
+      "state": "Playing",
+      "timer": 76.2254257,
+      "worldBoxes": 4,
+      "deskCount": 1,
+      "truck": "Idle",
+      "actors": [
+        {
+          "actor": "Customer(Clone)",
+          "state": "OrderCustomerShowingPhoneState",
+          "position": "(-15.91, 1.08, -23.00)"
+        },
+        {
+          "actor": "Pig(Clone)",
+          "state": "PigActivityState",
+          "position": "(-14.60, 1.08, -20.43)"
+        }
+      ]
+    }
+  },
+  {
+    "stage": "scan-and-service",
+    "utc": "2026-09-30T18:31:52.8626041Z",
+    "data": {
+      "scanned": true,
+      "served": true
+    }
+  },
+  {
+    "stage": "pause",
+    "utc": "2026-09-30T18:31:58.8187047Z",
+    "data": {
+      "time": 156.3641,
+      "nativeCancelIsolated": true
+    }
+  },
+  {
+    "stage": "resume",
+    "utc": "2026-09-30T18:31:59.8343603Z",
+    "data": {
+      "timerPreserved": true,
+      "pausedAt": 156.3641,
+      "resumedAt": 156.3641
+    }
+  },
+  {
+    "stage": "main-menu",
+    "utc": "2026-09-30T18:32:05.7923454Z",
+    "data": {
+      "state": "MainMenu"
+    }
+  },
+  {
+    "stage": "automatic-doors-open-before-exit",
+    "utc": "2026-09-30T18:32:10.7853018Z",
+    "data": {
+      "opened": [
+        "Door_1 (4)",
+        "Door_1 (3)",
+        "Door_1"
+      ]
+    }
+  }
+]

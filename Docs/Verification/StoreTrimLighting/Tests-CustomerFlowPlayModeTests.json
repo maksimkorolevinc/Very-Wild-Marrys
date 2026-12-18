@@ -1,0 +1,41 @@
+{
+  "status": "completed",
+  "duration": 5.65,
+  "summary": {
+    "total": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "CustomerFlowPlayModeTests.AuthoredPresenceVolumeRespondsToAnOrdinaryCustomerWithoutARigidbody",
+      "Status": "Passed",
+      "Duration": 3.8965388,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "CustomerFlowPlayModeTests.AutomaticDoorSensorsStayOutsideTheMovingLeaf",
+      "Status": "Passed",
+      "Duration": 0.3970315,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "CustomerFlowPlayModeTests.SpawningACustomerDoesNotReserveAQueuePlace",
+      "Status": "Passed",
+      "Duration": 0.3387044,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "CustomerFlowPlayModeTests.TheNearerCustomerOccupiesTheQueueBeforeAnEarlierSpawn",
+      "Status": "Passed",
+      "Duration": 0.9893268,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

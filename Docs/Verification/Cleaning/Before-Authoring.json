@@ -1,0 +1,411 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Unity/InspectCleaningContent.cs",
+      "entry": "InspectCleaningContent.Run"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 64,
+      "executeMs": 8,
+      "assemblyName": "PipelineRunScript_InspectCleaningContent_933175825e6a4ca8873f4cd0b4ac0862",
+      "success": true,
+      "result": {
+        "path": "Assets/Game/Scenes/Game/Store.unity",
+        "isDirty": false,
+        "decals": [
+          {
+            "name": "Staff_Only_Decal",
+            "position": "(-1.1247468, 3.13524032, -42.5212479)",
+            "rotation": "(9.383524E-22, 270, 6.702518E-22)",
+            "size": "(2, 1.5, 1)",
+            "pivot": "(0, 0, 0.5)",
+            "fadeFactor": 1,
+            "material": "Assets/Game/Shared/Art/Textures/Decals/Staff_Only_1_Decal.mat",
+            "shader": "Shader Graphs/Decal"
+          },
+          {
+            "name": "Staff_Only_Decal",
+            "position": "(-1.12574577, 3.134, -39.51981)",
+            "rotation": "(0, 270, 0)",
+            "size": "(2, 1.5, 1)",
+            "pivot": "(0, 0, 0.5)",
+            "fadeFactor": 1,
+            "material": "Assets/Game/Shared/Art/Textures/Decals/Staff_Only_1_Decal.mat",
+            "shader": "Shader Graphs/Decal"
+          },
+          {
+            "name": "MudSplatter_decal",
+            "position": "(-16.77, 1.26, -20.499)",
+            "rotation": "(90, 0, 0)",
+            "size": "(3, 3, 1)",
+            "pivot": "(0, 0, 0.5)",
+            "fadeFactor": 1,
+            "material": "Assets/New Material.mat",
+            "shader": "Shader Graphs/Decal"
+          },
+          {
+            "name": "Decal Projector",
+            "position": "(-35.27, 2.95, -31.82)",
+            "rotation": "(0, 90, 0)",
+            "size": "(2, 2, 1)",
+            "pivot": "(0, 0, 0.5)",
+            "fadeFactor": 1,
+            "material": "Assets/Game/Shared/Art/Textures/Decals/meme_decal.mat",
+            "shader": "Shader Graphs/Decal"
+          }
+        ],
+        "floorCandidates": [
+          {
+            "name": "building_H (2)",
+            "position": "(-103.300049, 20.6249981, 33.79998)",
+            "size": "(26.0000916, 39.6500053, 26.0877151)",
+            "path": "World/_Exterior/Buildings/Line  (2)/building_H (2)",
+            "layer": "Default"
+          },
+          {
+            "name": "building_H (4)",
+            "position": "(-46.19997, 20.6249981, -55.79998)",
+            "size": "(36.8315048, 39.6499977, 36.8315)",
+            "path": "World/_Exterior/Buildings/Line  (1)/building_H (4)",
+            "layer": "Default"
+          },
+          {
+            "name": "building_H (2)",
+            "position": "(87.7000046, 19.3249989, -27.7)",
+            "size": "(26.0000763, 39.6500053, 26.0876923)",
+            "path": "World/_Exterior/Buildings/Line /building_H (2)",
+            "layer": "Default"
+          },
+          {
+            "name": "Soil",
+            "position": "(-52.3, -0.3, -22.8)",
+            "size": "(28.194313, 1.00000012, 73.51644)",
+            "path": "World/_Exterior/Props/Nature/Soil",
+            "layer": "Default"
+          },
+          {
+            "name": "building_H (1)",
+            "position": "(-32.9999847, 19.3249989, -63.5000458)",
+            "size": "(26.0876923, 39.6499977, 26.0000763)",
+            "path": "World/_Exterior/Buildings/building_H (1)",
+            "layer": "Default"
+          },
+          {
+            "name": "road_straight (2)",
+            "position": "(11.0000019, 0.149999976, 41)",
+            "size": "(26.00008, 1.30000234, 26.0000763)",
+            "path": "World/_Exterior/Road/road_straight (2)",
+            "layer": "Ground"
+          },
+          {
+            "name": "road_straight (3)",
+            "position": "(-14.9999981, 0.149999976, 40.9999924)",
+            "size": "(26.00008, 1.30000234, 26.0000763)",
+            "path": "World/_Exterior/Road/road_straight (3)",
+            "layer": "Ground"
+          },
+          {
+            "name": "building_E (1)",
+            "position": "(19.00003, 14.775, -62.49993)",
+            "size": "(26.087616, 30.55, 26.0000038)",
+            "path": "World/_Exterior/Buildings/building_E (1)",
+            "layer": "Ground"
+          },
+          {
+            "name": "building_H (3)",
+            "position": "(9.200001, 19.3249989, -88.3)",
+            "size": "(26.0876923, 39.6499977, 26.0000763)",
+            "path": "World/_Exterior/Buildings/building_H (3)",
+            "layer": "Default"
+          },
+          {
+            "name": "building_E (2)",
+            "position": "(8.500048, 16.3130264, 91.99002)",
+            "size": "(26.0876579, 30.5500031, 26.0000458)",
+            "path": "World/_Exterior/Buildings/Line  (1)/building_E (2)",
+            "layer": "Default"
+          },
+          {
+            "name": "building_G (1)",
+            "position": "(45.0000229, 18.8462925, -62.49993)",
+            "size": "(26.087616, 38.692585, 26.0000038)",
+            "path": "World/_Exterior/Buildings/building_G (1)",
+            "layer": "Ground"
+          },
+          {
+            "name": "building_E (4)",
+            "position": "(-75.5999756, 16.2749977, -55.49997)",
+            "size": "(36.8315277, 30.5500069, 36.8315277)",
+            "path": "World/_Exterior/Buildings/Line  (1)/building_E (4)",
+            "layer": "Default"
+          },
+          {
+            "name": "building_G",
+            "position": "(63, 18.8462925, 41)",
+            "size": "(26.0000763, 38.692585, 26.0876923)",
+            "path": "World/_Exterior/Buildings/Line /building_G",
+            "layer": "Default"
+          },
+          {
+            "name": "building_H (3)",
+            "position": "(-50.9999657, 20.6249981, 69.60004)",
+            "size": "(35.5925827, 39.650013, 35.5605164)",
+            "path": "World/_Exterior/Buildings/Line  (1)/building_H (3)",
+            "layer": "Default"
+          },
+          {
+            "name": "road_straight (1)",
+            "position": "(37, 0.149999976, 14.9999981)",
+            "size": "(26, 1.30000234, 26)",
+            "path": "World/_Exterior/Road/road_straight (1)",
+            "layer": "Ground"
+          },
+          {
+            "name": "road_straight (4)",
+            "position": "(-41.0000038, 0.149999976, 40.9999924)",
+            "size": "(26.0000763, 1.30000234, 26.0000763)",
+            "path": "World/_Exterior/Road/road_straight (4)",
+            "layer": "Ground"
+          },
+          {
+            "name": "building_E (2)",
+            "position": "(87.99, 15.0130272, 1.6999979)",
+            "size": "(26.00003, 30.55001, 26.0876522)",
+            "path": "World/_Exterior/Buildings/Line /building_E (2)",
+            "layer": "Default"
+          },
+          {
+            "name": "road_corner_curved",
+            "position": "(37, 0.149999857, 41)",
+            "size": "(26.0001, 1.30000246, 26.0001)",
+            "path": "World/_Exterior/Road/road_corner_curved",
+            "layer": "Ground"
+          },
+          {
+            "name": "Soil",
+            "position": "(-12.6823006, -0.3, 13.9923)",
+            "size": "(73.51642, 1, 28.19426)",
+            "path": "World/_Exterior/Props/Nature/Soil",
+            "layer": "Default"
+          },
+          {
+            "name": "building_G",
+            "position": "(-78.6000061, 20.1462917, -34.9)",
+            "size": "(26.000061, 38.6925926, 26.0876751)",
+            "path": "World/_Exterior/Buildings/Line  (2)/building_G",
+            "layer": "Default"
+          },
+          {
+            "name": "building_H (2)",
+            "position": "(37.90004, 20.6249981, 91.70002)",
+            "size": "(26.08769, 39.6499977, 26.0000763)",
+            "path": "World/_Exterior/Buildings/Line  (1)/building_H (2)",
+            "layer": "Default"
+          },
+          {
+            "name": "building_H",
+            "position": "(47.2000465, 20.6249981, 67.0000153)",
+            "size": "(26.0876312, 39.6499977, 26.0000153)",
+            "path": "World/_Exterior/Buildings/Line  (1)/building_H",
+            "layer": "Default"
+          },
+          {
+            "name": "building_H (4)",
+            "position": "(-24.8000031, 19.3249989, -88.30011)",
+            "size": "(26.08769, 39.6499977, 26.0000763)",
+            "path": "World/_Exterior/Buildings/building_H (4)",
+            "layer": "Default"
+          },
+          {
+            "name": "building_B",
+            "position": "(21.2000427, 11.525, 66.00002)",
+            "size": "(26.0000763, 21.45, 26.0000763)",
+            "path": "World/_Exterior/Buildings/Line  (1)/building_B",
+            "layer": "Default"
+          },
+          {
+            "name": "building_G",
+            "position": "(-30.7999611, 20.1462917, 67.00003)",
+            "size": "(26.0876923, 38.692585, 26.0000763)",
+            "path": "World/_Exterior/Buildings/Line  (1)/building_G",
+            "layer": "Default"
+          },
+          {
+            "name": "building_H",
+            "position": "(-78.60007, 20.6249981, 43.1)",
+            "size": "(26.00003, 39.6500053, 26.0876541)",
+            "path": "World/_Exterior/Buildings/Line  (2)/building_H",
+            "layer": "Default"
+          },
+          {
+            "name": "road_corner",
+            "position": "(37, 0.149999857, -37.0000038)",
+            "size": "(26, 1.3000021, 26)",
+            "path": "World/_Exterior/Road/road_corner",
+            "layer": "Ground"
+          },
+          {
+            "name": "building_E",
+            "position": "(-4.799957, 16.0749989, 66.00002)",
+            "size": "(26.0876923, 30.55, 26.0000763)",
+            "path": "World/_Exterior/Buildings/Line  (1)/building_E",
+            "layer": "Default"
+          },
+          {
+            "name": "base",
+            "position": "(11, -0.310000062, -37.0000038)",
+            "size": "(26, 1.30000222, 26)",
+            "path": "World/_Exterior/Road/base",
+            "layer": "Ground"
+          },
+          {
+            "name": "building_B",
+            "position": "(-77.60004, 11.5249987, 17.0999928)",
+            "size": "(26.000061, 21.4500065, 26.0000572)",
+            "path": "World/_Exterior/Buildings/Line  (2)/building_B",
+            "layer": "Default"
+          },
+          {
+            "name": "building_B (1)",
+            "position": "(-6.99996948, 10.225, -62.4999771)",
+            "size": "(26, 21.45, 26)",
+            "path": "World/_Exterior/Buildings/building_B (1)",
+            "layer": "Default"
+          },
+          {
+            "name": "building_E",
+            "position": "(62.0000076, 14.775, 15)",
+            "size": "(26.00008, 30.55, 26.0876923)",
+            "path": "World/_Exterior/Buildings/Line /building_E",
+            "layer": "Ground"
+          },
+          {
+            "name": "building_B",
+            "position": "(62, 10.225, -10.999999)",
+            "size": "(26.0000763, 21.45, 26.0000782)",
+            "path": "World/_Exterior/Buildings/Line /building_B",
+            "layer": "Ground"
+          },
+          {
+            "name": "building_E (3)",
+            "position": "(-80.39996, 16.3130264, 69.90004)",
+            "size": "(35.5925331, 30.55001, 35.56046)",
+            "path": "World/_Exterior/Buildings/Line  (1)/building_E (3)",
+            "layer": "Default"
+          },
+          {
+            "name": "building_G (2)",
+            "position": "(77, 18.8462925, -63.0000076)",
+            "size": "(35.5605, 38.692585, 35.59257)",
+            "path": "World/_Exterior/Buildings/building_G (2)",
+            "layer": "Default"
+          },
+          {
+            "name": "building_E (2)",
+            "position": "(-103.590019, 16.3130264, 4.39997625)",
+            "size": "(26.0000153, 30.55001, 26.0876274)",
+            "path": "World/_Exterior/Buildings/Line  (2)/building_E (2)",
+            "layer": "Default"
+          },
+          {
+            "name": "road_straight",
+            "position": "(37, 0.149999976, -11.0000038)",
+            "size": "(26, 1.30000234, 26)",
+            "path": "World/_Exterior/Road/road_straight",
+            "layer": "Ground"
+          },
+          {
+            "name": "building_H",
+            "position": "(63, 19.3249989, -37.0000038)",
+            "size": "(26.0000153, 39.6500053, 26.0876369)",
+            "path": "World/_Exterior/Buildings/Line /building_H",
+            "layer": "Ground"
+          },
+          {
+            "name": "building_E",
+            "position": "(-77.60002, 16.0749989, -8.900003)",
+            "size": "(26.000061, 30.5500069, 26.0876732)",
+            "path": "World/_Exterior/Buildings/Line  (2)/building_E",
+            "layer": "Default"
+          },
+          {
+            "name": "Roof",
+            "position": "(-18.5, 11, -32)",
+            "size": "(41, 4, 40)",
+            "path": "World/POINT/PVZ_Building/Interior/Building/Roof",
+            "layer": "Default"
+          },
+          {
+            "name": "Ceiling",
+            "position": "(-18.5, 8, -32)",
+            "size": "(41, 2, 40)",
+            "path": "World/POINT/PVZ_Building/Interior/Building/Ceiling",
+            "layer": "Default"
+          },
+          {
+            "name": "World",
+            "position": "(0, 0, 0)",
+            "size": "(100, 2.220446E-16, 100)",
+            "path": "World",
+            "layer": "Ground"
+          },
+          {
+            "name": "Car",
+            "position": "(-28.76383, 2.598746, -6.1894846)",
+            "size": "(13.2030373, 4.39037752, 9.403761)",
+            "path": "World/_Exterior/Props/Car",
+            "layer": "Default"
+          },
+          {
+            "name": "Floor",
+            "position": "(-18, 0.5, -32.5)",
+            "size": "(31.9999981, 1, 33)",
+            "path": "World/POINT/PVZ_Building/Interior/Building/Floor",
+            "layer": "Ground"
+          }
+        ],
+        "broom": [
+          {
+            "path": "BroomEquipped",
+            "localPosition": "(0, 0, 0)",
+            "localRotation": "(0, 0, 0)",
+            "animator": false
+          },
+          {
+            "path": "BroomEquipped/Broom Stick",
+            "localPosition": "(0.773, -0.283, 0.873)",
+            "localRotation": "(311.247925, 201.395157, 180.000015)",
+            "animator": true
+          }
+        ],
+        "queue": "(-15.9130011, 1.85000014, -23)",
+        "imports": [
+          {
+            "path": "Assets/MudSplatter.png",
+            "guid": "560011d0d6753014d97f5fd86d785c9c"
+          },
+          {
+            "path": "Assets/New Material.mat",
+            "guid": "60c5bd39887f37442b918963687e2a3d"
+          },
+          {
+            "path": "Assets/MudSplatter_decal.prefab",
+            "guid": "3c96aec171793ca46a30e5431645d36c"
+          }
+        ]
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

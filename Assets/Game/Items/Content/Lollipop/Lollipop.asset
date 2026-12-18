@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 323b45a4586c49e9b65fb5701fb6c185, type: 3}
+  m_Name: Lollipop
+  m_EditorClassIdentifier: Game.Runtime::ItemDefinition
+  id: lollipop
+  displayName:
+    russian: "\u0427\u0443\u043F\u0430-\u0447\u0443\u043F\u0441"
+    english: Lollipop
+  icon: {fileID: 0}
+  worldPrefab: {fileID: 0}
+  equippedPrefab: {fileID: 3149711288041432754, guid: 6db9b93d8b8e4aa4db9544c0c9f3ed64, type: 3}
+  occupancy: 1
+  consumedOnActivation: 1
+  dropOnCompletion: 0
+  allowParallelCopies: 0
+  resource: {fileID: 11400000, guid: 26e27feb1a1477149ad09bd57305d1e6, type: 2}
+  resourceCost: 1
+  conduct: {fileID: 11400000, guid: fcce68a83afcac44b8a245574d237525, type: 2}

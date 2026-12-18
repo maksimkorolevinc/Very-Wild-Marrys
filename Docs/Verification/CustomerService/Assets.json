@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Unity/ValidateProject.cs",
+      "entry": "ValidateProject.Run"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 129,
+      "executeMs": 954,
+      "assemblyName": "PipelineRunScript_ValidateProject_80130095cde847598e55cc71b6921375",
+      "success": true,
+      "result": {
+        "success": true,
+        "prefabs": 45,
+        "configurations": 101,
+        "scenes": 2,
+        "problems": []
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Unity/CreateLavaPoolMesh.cs",
+      "entry": "CreateLavaPoolMesh.Run"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 489,
+      "executeMs": 188,
+      "assemblyName": "PipelineRunScript_CreateLavaPoolMesh_42212cabd1114bb191f70702dd09b7ac",
+      "success": true,
+      "result": {
+        "success": true,
+        "path": "Assets/Game/GameEvents/Content/Volcano/Art/LavaPoolMesh.asset",
+        "guid": "d87c8ce30b05a2b4c9dd558f378ef506",
+        "vertices": 130,
+        "triangles": 128,
+        "bounds": "Center: (0.00, 0.02, 0.00), Extents: (1.00, 0.02, 1.00)",
+        "runtimeUpdated": 0,
+        "playModeUnchanged": false
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

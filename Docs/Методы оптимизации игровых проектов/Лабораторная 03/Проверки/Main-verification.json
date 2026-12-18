@@ -1,0 +1,18 @@
+{
+  "compile": {
+    "status": "up_to_date",
+    "failed": false,
+    "errors": []
+  },
+  "lod": {
+    "models": 169,
+    "levels": 3
+  },
+  "console": {
+    "entries": [],
+    "cursor": 2,
+    "returned": 0,
+    "dropped": false
+  },
+  "sceneStateVerified": true
+}

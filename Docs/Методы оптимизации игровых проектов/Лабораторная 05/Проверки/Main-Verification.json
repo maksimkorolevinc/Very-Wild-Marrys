@@ -1,0 +1,20 @@
+{
+  "project": "C:\\Projects\\Very Wild Berries",
+  "compile": {
+    "status": "up_to_date",
+    "failed": false,
+    "errors": []
+  },
+  "scene": {
+    "guid": "9fd30b5e9aca9e945963426f8da3e23a",
+    "roots": 2,
+    "prefab": "Assets/Game/Audio/Content/SoundEmitter.prefab"
+  },
+  "console": {
+    "entries": [],
+    "cursor": 1,
+    "returned": 0,
+    "dropped": false
+  },
+  "storeHash": "11C7FFECD116639C759DCAB106C2D1A489DCEB3C1E7305006D7911CD669D5C0B"
+}

@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "command": "command console",
+  "data": {
+    "command": "console",
+    "parameters": {
+      "level": "error",
+      "tail": "1"
+    },
+    "result": {
+      "entries": [
+        {
+          "seq": 1931,
+          "timestampUtc": "2026-10-02T09:46:35.3529333Z",
+          "level": "error",
+          "message": "Assets\\Game\\Tests\\PlayMode\\CustomerPresentationPlayModeTests.cs(116,85): error CS1061: 'DeskSession' does not contain a definition for 'ArrivalReported' and no accessible extension method 'ArrivalReported' accepting a first argument of type 'DeskSession' could be found (are you missing a using directive or an assembly reference?)",
+          "stackTrace": ""
+        }
+      ],
+      "cursor": 2320,
+      "returned": 1,
+      "dropped": false
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

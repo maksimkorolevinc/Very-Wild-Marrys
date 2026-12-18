@@ -1,0 +1,146 @@
+{
+  "success": true,
+  "command": "command console",
+  "data": {
+    "command": "console",
+    "parameters": {
+      "level": "warn",
+      "since": "6159",
+      "tail": "100"
+    },
+    "result": {
+      "entries": [
+        {
+          "seq": 6165,
+          "timestampUtc": "2026-10-02T14:10:19.3273551Z",
+          "level": "error",
+          "message": "NullReferenceException: Object reference not set to an instance of an object",
+          "stackTrace": "VContainer.Internal.InstanceRegistrationBuilder..ctor (System.Object implementationInstance) (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Internal/InstanceRegistrationBuilder.cs:10)\nVContainer.ContainerBuilderExtensions.RegisterInstance[TInterface] (VContainer.IContainerBuilder builder, TInterface instance) (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/ContainerBuilderExtensions.cs:72)\nGameLifetimeScope.RegisterOrders (VContainer.IContainerBuilder builder) (at Assets/Game/Composition/Runtime/GameLifetimeScope.cs:349)\nGameLifetimeScope.Configure (VContainer.IContainerBuilder builder) (at Assets/Game/Composition/Runtime/GameLifetimeScope.cs:117)\nVContainer.Unity.LifetimeScope.InstallTo (VContainer.IContainerBuilder builder) (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Unity/LifetimeScope.cs:290)\nVContainer.Unity.LifetimeScope.Build () (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Unity/LifetimeScope.cs:219)\nVContainer.Unity.LifetimeScope.Awake () (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Unity/LifetimeScope.cs:149)\nUnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)\n"
+        },
+        {
+          "seq": 6166,
+          "timestampUtc": "2026-10-02T14:10:19.4730734Z",
+          "level": "error",
+          "message": "[VWM:Debug] RuntimeDebugOverlay settings were not injected.",
+          "stackTrace": "UnityEngine.Debug:LogError (object,UnityEngine.Object)\nDebugging.RuntimeDebugOverlay:LoadPersistedToggleSettings () (at Assets/Game/Debugging/Runtime/RuntimeDebugOverlay.cs:875)\nDebugging.RuntimeDebugOverlay:Start () (at Assets/Game/Debugging/Runtime/RuntimeDebugOverlay.cs:190)\n"
+        },
+        {
+          "seq": 6167,
+          "timestampUtc": "2026-10-02T14:10:19.4740735Z",
+          "level": "error",
+          "message": "NullReferenceException: Object reference not set to an instance of an object",
+          "stackTrace": "Debugging.RuntimeDebugOverlay.Start () (at Assets/Game/Debugging/Runtime/RuntimeDebugOverlay.cs:194)\nUnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)\n"
+        },
+        {
+          "seq": 6168,
+          "timestampUtc": "2026-10-02T14:10:19.4760737Z",
+          "level": "error",
+          "message": "[VWM:GameFlow] GameSessionPresenter was not injected.",
+          "stackTrace": "UnityEngine.Debug:LogError (object)\nInfrastructure.Unity.GameFlow.GameSessionPresenter:Start () (at Assets/Game/GameFlow/Runtime/Unity/GameSessionPresenter.cs:50)\n"
+        },
+        {
+          "seq": 6169,
+          "timestampUtc": "2026-10-02T14:10:20.1942227Z",
+          "level": "error",
+          "message": "NullReferenceException: Object reference not set to an instance of an object",
+          "stackTrace": "VContainer.Internal.InstanceRegistrationBuilder..ctor (System.Object implementationInstance) (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Internal/InstanceRegistrationBuilder.cs:10)\nVContainer.ContainerBuilderExtensions.RegisterInstance[TInterface] (VContainer.IContainerBuilder builder, TInterface instance) (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/ContainerBuilderExtensions.cs:72)\nGameLifetimeScope.RegisterOrders (VContainer.IContainerBuilder builder) (at Assets/Game/Composition/Runtime/GameLifetimeScope.cs:349)\nGameLifetimeScope.Configure (VContainer.IContainerBuilder builder) (at Assets/Game/Composition/Runtime/GameLifetimeScope.cs:117)\nVContainer.Unity.LifetimeScope.InstallTo (VContainer.IContainerBuilder builder) (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Unity/LifetimeScope.cs:290)\nVContainer.Unity.LifetimeScope.Build () (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Unity/LifetimeScope.cs:219)\nVContainer.Unity.LifetimeScope.Awake () (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Unity/LifetimeScope.cs:149)\nUnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)\n"
+        },
+        {
+          "seq": 6170,
+          "timestampUtc": "2026-10-02T14:10:20.2272227Z",
+          "level": "error",
+          "message": "[VWM:Debug] RuntimeDebugOverlay settings were not injected.",
+          "stackTrace": "UnityEngine.Debug:LogError (object,UnityEngine.Object)\nDebugging.RuntimeDebugOverlay:LoadPersistedToggleSettings () (at Assets/Game/Debugging/Runtime/RuntimeDebugOverlay.cs:875)\nDebugging.RuntimeDebugOverlay:Start () (at Assets/Game/Debugging/Runtime/RuntimeDebugOverlay.cs:190)\n"
+        },
+        {
+          "seq": 6171,
+          "timestampUtc": "2026-10-02T14:10:20.2272227Z",
+          "level": "error",
+          "message": "NullReferenceException: Object reference not set to an instance of an object",
+          "stackTrace": "Debugging.RuntimeDebugOverlay.Start () (at Assets/Game/Debugging/Runtime/RuntimeDebugOverlay.cs:194)\nUnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)\n"
+        },
+        {
+          "seq": 6172,
+          "timestampUtc": "2026-10-02T14:10:20.2272227Z",
+          "level": "error",
+          "message": "[VWM:GameFlow] GameSessionPresenter was not injected.",
+          "stackTrace": "UnityEngine.Debug:LogError (object)\nInfrastructure.Unity.GameFlow.GameSessionPresenter:Start () (at Assets/Game/GameFlow/Runtime/Unity/GameSessionPresenter.cs:50)\n"
+        },
+        {
+          "seq": 6173,
+          "timestampUtc": "2026-10-02T14:10:20.3855553Z",
+          "level": "error",
+          "message": "NullReferenceException: Object reference not set to an instance of an object",
+          "stackTrace": "VContainer.Internal.InstanceRegistrationBuilder..ctor (System.Object implementationInstance) (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Internal/InstanceRegistrationBuilder.cs:10)\nVContainer.ContainerBuilderExtensions.RegisterInstance[TInterface] (VContainer.IContainerBuilder builder, TInterface instance) (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/ContainerBuilderExtensions.cs:72)\nGameLifetimeScope.RegisterOrders (VContainer.IContainerBuilder builder) (at Assets/Game/Composition/Runtime/GameLifetimeScope.cs:349)\nGameLifetimeScope.Configure (VContainer.IContainerBuilder builder) (at Assets/Game/Composition/Runtime/GameLifetimeScope.cs:117)\nVContainer.Unity.LifetimeScope.InstallTo (VContainer.IContainerBuilder builder) (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Unity/LifetimeScope.cs:290)\nVContainer.Unity.LifetimeScope.Build () (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Unity/LifetimeScope.cs:219)\nVContainer.Unity.LifetimeScope.Awake () (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Unity/LifetimeScope.cs:149)\nUnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)\n"
+        },
+        {
+          "seq": 6174,
+          "timestampUtc": "2026-10-02T14:10:20.4198457Z",
+          "level": "error",
+          "message": "[VWM:Debug] RuntimeDebugOverlay settings were not injected.",
+          "stackTrace": "UnityEngine.Debug:LogError (object,UnityEngine.Object)\nDebugging.RuntimeDebugOverlay:LoadPersistedToggleSettings () (at Assets/Game/Debugging/Runtime/RuntimeDebugOverlay.cs:875)\nDebugging.RuntimeDebugOverlay:Start () (at Assets/Game/Debugging/Runtime/RuntimeDebugOverlay.cs:190)\n"
+        },
+        {
+          "seq": 6175,
+          "timestampUtc": "2026-10-02T14:10:20.4198457Z",
+          "level": "error",
+          "message": "NullReferenceException: Object reference not set to an instance of an object",
+          "stackTrace": "Debugging.RuntimeDebugOverlay.Start () (at Assets/Game/Debugging/Runtime/RuntimeDebugOverlay.cs:194)\nUnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)\n"
+        },
+        {
+          "seq": 6176,
+          "timestampUtc": "2026-10-02T14:10:20.4213651Z",
+          "level": "error",
+          "message": "[VWM:GameFlow] GameSessionPresenter was not injected.",
+          "stackTrace": "UnityEngine.Debug:LogError (object)\nInfrastructure.Unity.GameFlow.GameSessionPresenter:Start () (at Assets/Game/GameFlow/Runtime/Unity/GameSessionPresenter.cs:50)\n"
+        },
+        {
+          "seq": 6177,
+          "timestampUtc": "2026-10-02T14:10:20.5798285Z",
+          "level": "error",
+          "message": "NullReferenceException: Object reference not set to an instance of an object",
+          "stackTrace": "VContainer.Internal.InstanceRegistrationBuilder..ctor (System.Object implementationInstance) (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Internal/InstanceRegistrationBuilder.cs:10)\nVContainer.ContainerBuilderExtensions.RegisterInstance[TInterface] (VContainer.IContainerBuilder builder, TInterface instance) (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/ContainerBuilderExtensions.cs:72)\nGameLifetimeScope.RegisterOrders (VContainer.IContainerBuilder builder) (at Assets/Game/Composition/Runtime/GameLifetimeScope.cs:349)\nGameLifetimeScope.Configure (VContainer.IContainerBuilder builder) (at Assets/Game/Composition/Runtime/GameLifetimeScope.cs:117)\nVContainer.Unity.LifetimeScope.InstallTo (VContainer.IContainerBuilder builder) (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Unity/LifetimeScope.cs:290)\nVContainer.Unity.LifetimeScope.Build () (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Unity/LifetimeScope.cs:219)\nVContainer.Unity.LifetimeScope.Awake () (at ./Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/Unity/LifetimeScope.cs:149)\nUnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)\n"
+        },
+        {
+          "seq": 6178,
+          "timestampUtc": "2026-10-02T14:10:20.6124743Z",
+          "level": "error",
+          "message": "[VWM:Debug] RuntimeDebugOverlay settings were not injected.",
+          "stackTrace": "UnityEngine.Debug:LogError (object,UnityEngine.Object)\nDebugging.RuntimeDebugOverlay:LoadPersistedToggleSettings () (at Assets/Game/Debugging/Runtime/RuntimeDebugOverlay.cs:875)\nDebugging.RuntimeDebugOverlay:Start () (at Assets/Game/Debugging/Runtime/RuntimeDebugOverlay.cs:190)\n"
+        },
+        {
+          "seq": 6179,
+          "timestampUtc": "2026-10-02T14:10:20.6124743Z",
+          "level": "error",
+          "message": "NullReferenceException: Object reference not set to an instance of an object",
+          "stackTrace": "Debugging.RuntimeDebugOverlay.Start () (at Assets/Game/Debugging/Runtime/RuntimeDebugOverlay.cs:194)\nUnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)\n"
+        },
+        {
+          "seq": 6180,
+          "timestampUtc": "2026-10-02T14:10:20.6135931Z",
+          "level": "error",
+          "message": "[VWM:GameFlow] GameSessionPresenter was not injected.",
+          "stackTrace": "UnityEngine.Debug:LogError (object)\nInfrastructure.Unity.GameFlow.GameSessionPresenter:Start () (at Assets/Game/GameFlow/Runtime/Unity/GameSessionPresenter.cs:50)\n"
+        },
+        {
+          "seq": 6186,
+          "timestampUtc": "2026-10-02T14:10:32.5085073Z",
+          "level": "warn",
+          "message": "Editor is already in edit mode",
+          "stackTrace": "UnityEngine.Debug:LogWarning (object)\nUnity.Pipeline.Editor.Commands.PlayModeCommands:ExitPlayMode () (at ./Library/PackageCache/com.unity.pipeline@9bb4172c603c/Editor/Commands/PlayModeCommands.cs:33)\nSystem.Reflection.MethodBase:Invoke (object,object[])\nUnity.Pipeline.BasePipelineServer:ExecuteCommandDirect (Unity.Pipeline.Commands.CommandInfo,object[]) (at ./Library/PackageCache/com.unity.pipeline@9bb4172c603c/Runtime/Common/BasePipelineServer.cs:2632)\nUnity.Pipeline.BasePipelineServer/<>c__DisplayClass134_0:<ExecuteCommand>b__1 () (at ./Library/PackageCache/com.unity.pipeline@9bb4172c603c/Runtime/Common/BasePipelineServer.cs:2508)\nUnity.Pipeline.Threading.Dispatcher/WorkItem`1<object>:ExecuteCore () (at ./Library/PackageCache/com.unity.pipeline@9bb4172c603c/Runtime/Common/Dispatcher.cs:284)\nUnity.Pipeline.Threading.Dispatcher/WorkItem:Execute () (at ./Library/PackageCache/com.unity.pipeline@9bb4172c603c/Runtime/Common/Dispatcher.cs:229)\nUnity.Pipeline.Threading.Dispatcher:ProcessWorkQueue (int) (at ./Library/PackageCache/com.unity.pipeline@9bb4172c603c/Runtime/Common/Dispatcher.cs:195)\nUnity.Pipeline.Threading.Dispatcher:ProcessWorkQueue () (at ./Library/PackageCache/com.unity.pipeline@9bb4172c603c/Runtime/Common/Dispatcher.cs:210)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n"
+        }
+      ],
+      "cursor": 6349,
+      "returned": 17,
+      "dropped": false
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

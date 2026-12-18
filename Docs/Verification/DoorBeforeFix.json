@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "duration": 0.65,
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "DoorLifetimePlayModeTests.DisablingAutomaticDoorDoesNotRecreateTweenManager",
+      "Status": "Failed",
+      "Duration": 0.6246714,
+      "Message": "  OnDisable recreated the tween manager during scene teardown\r\n  Expected: null\r\n  But was:  <[DOTween] (UnityEngine.GameObject)>\r\n",
+      "StackTrace": "at DoorLifetimePlayModeTests+<DisablingAutomaticDoorDoesNotRecreateTweenManager>d__0.MoveNext () [0x00148] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Tests\\PlayMode\\DoorLifetimePlayModeTests.cs:33\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@7a3849e09bd0\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:52\r\n"
+    }
+  ]
+}

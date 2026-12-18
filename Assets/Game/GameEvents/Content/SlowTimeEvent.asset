@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f977682c67076a4f9a1fb779d211d2f, type: 3}
+  m_Name: SlowTimeEvent
+  m_EditorClassIdentifier: GameEvents::GameEvents.GameEventDefinition
+  stableId: event.slow_time
+  displayName:
+    russian: "\u0417\u0430\u043C\u0435\u0434\u043B\u0435\u043D\u0438\u0435 \u0432\u0440\u0435\u043C\u0435\u043D\u0438"
+    english: Slow Time
+  exclusiveGroup: {fileID: 11400000, guid: 4845242a723786b4da8e67272d2f71cf, type: 2}
+  weight: 1
+  cooldownSeconds: 15
+  activeDurationSeconds: 10
+  tags:
+  - {fileID: 11400000, guid: 68fb6dd179d7cc94783c56b9925abaa5, type: 2}
+  - {fileID: 11400000, guid: 4845242a723786b4da8e67272d2f71cf, type: 2}
+  conditions:
+  - {fileID: 11400000, guid: b3f2fd4fa6a793c46a1cd886ace70018, type: 2}
+  effects:
+  - {fileID: 11400000, guid: aab950b7190860146a6d6002f1d23f5a, type: 2}

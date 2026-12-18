@@ -1,0 +1,389 @@
+{
+  "success": true,
+  "command": "command eval",
+  "data": {
+    "command": "eval",
+    "parameters": {
+      "code": "var scene = UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();\nvar screen = UnityEngine.Object.FindObjectsByType<Infrastructure.Unity.OrderComputerView>(UnityEngine.FindObjectsInactive.Include).FirstOrDefault();\nvar rects = screen == null ? new object[0] : screen.GetComponentsInChildren<UnityEngine.RectTransform>(true).Select(r => (object)new {name=r.name,parent=r.parent == null ? null : r.parent.name,size=r.sizeDelta.ToString(),anchors=new[]{r.anchorMin.ToString(),r.anchorMax.ToString()},position=r.anchoredPosition.ToString(),scale=r.localScale.ToString(),world=r.position.ToString()}).ToArray();\nvar doors = UnityEngine.Object.FindObjectsByType<CustomerDoor>(UnityEngine.FindObjectsInactive.Include).Select(d => new {name=d.name,parent=d.transform.parent == null ? null:d.transform.parent.name,world=d.transform.position.ToString(),colliders=d.GetComponents<UnityEngine.Collider>().Select(c=>new{name=c.name,type=c.GetType().Name,trigger=c.isTrigger,bounds=c.bounds.ToString()}).ToArray()}).ToArray();\nvar motors=UnityEngine.Object.FindObjectsByType<PlayerMotor>(UnityEngine.FindObjectsInactive.Include).Select(m=>{var so=new UnityEditor.SerializedObject(m);return new {camera=so.FindProperty(\"playerCam\").objectReferenceValue.name,feel=so.FindProperty(\"cameraFeel\").objectReferenceValue.name};}).ToArray();\nreturn new {scene=scene.path,dirty=scene.isDirty,rects,doors,motors,runInBackground=UnityEditor.PlayerSettings.runInBackground};"
+    },
+    "result": {
+      "output": null,
+      "diagnostics": [],
+      "success": true,
+      "result": {
+        "scene": "Assets/Game/Scenes/Game/Store.unity",
+        "dirty": false,
+        "rects": [
+          {
+            "name": "OrderComputerScreen",
+            "parent": "Computer",
+            "size": "(834.36, 815.08)",
+            "anchors": [
+              "(0.50, 0.50)",
+              "(0.50, 0.50)"
+            ],
+            "position": "(-0.01, 0.69)",
+            "scale": "(0.00, 0.00, 0.00)",
+            "world": "(-14.25, 3.32, -25.56)"
+          },
+          {
+            "name": "Screen Background",
+            "parent": "OrderComputerScreen",
+            "size": "(-7.82, -0.60)",
+            "anchors": [
+              "(0.00, 0.00)",
+              "(1.00, 1.00)"
+            ],
+            "position": "(0.00, 0.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.65, 3.74, -25.44)"
+          },
+          {
+            "name": "Top Accent",
+            "parent": "OrderComputerScreen",
+            "size": "(850.00, 3.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(0.00, 0.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.65, 3.74, -25.44)"
+          },
+          {
+            "name": "Logo Tile",
+            "parent": "OrderComputerScreen",
+            "size": "(52.00, 52.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(28.00, -25.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.62, 3.71, -25.45)"
+          },
+          {
+            "name": "Logo",
+            "parent": "OrderComputerScreen",
+            "size": "(52.00, 40.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(28.00, -30.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.62, 3.70, -25.45)"
+          },
+          {
+            "name": "Brand",
+            "parent": "OrderComputerScreen",
+            "size": "(500.00, 32.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(96.00, -25.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.56, 3.71, -25.47)"
+          },
+          {
+            "name": "Terminal Title",
+            "parent": "OrderComputerScreen",
+            "size": "(620.00, 24.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(96.00, -59.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.56, 3.68, -25.47)"
+          },
+          {
+            "name": "Header Divider",
+            "parent": "OrderComputerScreen",
+            "size": "(794.00, 1.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(28.00, -96.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.62, 3.64, -25.45)"
+          },
+          {
+            "name": "Order Status Panel",
+            "parent": "OrderComputerScreen",
+            "size": "(794.00, 38.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(28.00, -113.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.62, 3.62, -25.45)"
+          },
+          {
+            "name": "Status Light",
+            "parent": "Order Status Panel",
+            "size": "(12.00, 12.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(16.00, -13.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.61, 3.61, -25.46)"
+          },
+          {
+            "name": "Order Status",
+            "parent": "Order Status Panel",
+            "size": "(720.00, 26.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(43.00, -7.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.58, 3.61, -25.46)"
+          },
+          {
+            "name": "Order Card",
+            "parent": "OrderComputerScreen",
+            "size": "(794.00, 218.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(28.00, -173.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.62, 3.56, -25.45)"
+          },
+          {
+            "name": "Card Accent",
+            "parent": "Order Card",
+            "size": "(4.00, 218.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(0.00, 0.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.62, 3.56, -25.45)"
+          },
+          {
+            "name": "Order Label",
+            "parent": "Order Card",
+            "size": "(450.00, 28.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(26.00, -18.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.60, 3.54, -25.46)"
+          },
+          {
+            "name": "Order Number",
+            "parent": "Order Card",
+            "size": "(610.00, 133.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(22.00, -49.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.60, 3.51, -25.46)"
+          },
+          {
+            "name": "Arrow Tile",
+            "parent": "Order Card",
+            "size": "(114.00, 114.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(647.00, -50.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-13.99, 3.51, -25.63)"
+          },
+          {
+            "name": "Pickup Arrow",
+            "parent": "Order Card",
+            "size": "(114.00, 118.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(647.00, -45.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-13.99, 3.51, -25.63)"
+          },
+          {
+            "name": "Order Caption",
+            "parent": "Order Card",
+            "size": "(400.00, 20.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(26.00, -185.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.60, 3.37, -25.46)"
+          },
+          {
+            "name": "Screen Sweep Area",
+            "parent": "Order Card",
+            "size": "(794.00, 218.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(0.00, 0.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.62, 3.56, -25.45)"
+          },
+          {
+            "name": "Screen Sweep",
+            "parent": "Screen Sweep Area",
+            "size": "(794.00, 2.00)",
+            "anchors": [
+              "(0.50, 0.50)",
+              "(0.50, 0.50)"
+            ],
+            "position": "(0.00, 0.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.24, 3.45, -25.56)"
+          },
+          {
+            "name": "Instruction Label",
+            "parent": "OrderComputerScreen",
+            "size": "(730.00, 24.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(28.00, -417.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.62, 3.31, -25.45)"
+          },
+          {
+            "name": "Order Instruction",
+            "parent": "OrderComputerScreen",
+            "size": "(758.00, 67.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(28.00, -450.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.62, 3.28, -25.45)"
+          },
+          {
+            "name": "Footer Divider",
+            "parent": "OrderComputerScreen",
+            "size": "(794.00, 1.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(28.00, -529.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.62, 3.20, -25.45)"
+          },
+          {
+            "name": "Control Hint",
+            "parent": "OrderComputerScreen",
+            "size": "(580.00, 25.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(28.00, -552.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.62, 3.18, -25.45)"
+          },
+          {
+            "name": "Back Button",
+            "parent": "OrderComputerScreen",
+            "size": "(198.00, 42.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(624.00, -545.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.04, 3.18, -25.61)"
+          },
+          {
+            "name": "Back Label",
+            "parent": "Back Button",
+            "size": "(198.00, 29.00)",
+            "anchors": [
+              "(0.00, 1.00)",
+              "(0.00, 1.00)"
+            ],
+            "position": "(0.00, -7.00)",
+            "scale": "(1.00, 1.00, 1.00)",
+            "world": "(-14.04, 3.18, -25.61)"
+          }
+        ],
+        "doors": [
+          {
+            "name": "Cube (15)",
+            "parent": "Door_1 (4)",
+            "world": "(-2.11, 1.31, -39.47)",
+            "colliders": [
+              {
+                "name": "Cube (15)",
+                "type": "BoxCollider",
+                "trigger": true,
+                "bounds": "Center: (-2.11, 1.31, -39.47), Extents: (1.26, 0.75, 1.35)"
+              }
+            ]
+          },
+          {
+            "name": "Cube",
+            "parent": "Door_1",
+            "world": "(-11.01, 1.61, -22.57)",
+            "colliders": [
+              {
+                "name": "Cube",
+                "type": "BoxCollider",
+                "trigger": true,
+                "bounds": "Center: (-11.01, 1.61, -22.57), Extents: (3.56, 0.91, 1.83)"
+              }
+            ]
+          },
+          {
+            "name": "Cube (15)",
+            "parent": "Door_1 (3)",
+            "world": "(-2.11, 1.31, -42.51)",
+            "colliders": [
+              {
+                "name": "Cube (15)",
+                "type": "BoxCollider",
+                "trigger": true,
+                "bounds": "Center: (-2.11, 1.31, -42.51), Extents: (1.26, 0.75, 1.35)"
+              }
+            ]
+          }
+        ],
+        "motors": [
+          {
+            "camera": "Camera",
+            "feel": "CharCam"
+          }
+        ],
+        "runInBackground": false
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,209 @@
+{
+  "status": "completed",
+  "duration": 19.34,
+  "summary": {
+    "total": 28,
+    "passed": 28,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "ActorCapabilityPlayModeTests.ActorLifetime_DespawnsActorObject",
+      "Status": "Passed",
+      "Duration": 0.0157306,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ActorCapabilityPlayModeTests.PhoneScannable_ForwardsScanToExplicitReceiver",
+      "Status": "Passed",
+      "Duration": 0.0146955,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoorLifetimePlayModeTests.DisablingAutomaticDoorDoesNotRecreateTweenManager",
+      "Status": "Passed",
+      "Duration": 0.6177677,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoorLifetimePlayModeTests.DisablingAutomaticDoorDuringClosingAppliesClosedPose",
+      "Status": "Passed",
+      "Duration": 0.7087758,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.CancelledBeerDropsAnEmptyPickableBottle",
+      "Status": "Passed",
+      "Duration": 1.8556262,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.DebugCheckboxesSurviveSessionReset",
+      "Status": "Passed",
+      "Duration": 0.1952606,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.EscapeClosesComputerBeforePausingGameplay",
+      "Status": "Passed",
+      "Duration": 0.1750079,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.FinishedBeerDropsAnEmptyPickableBottle",
+      "Status": "Passed",
+      "Duration": 0.170051,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.FocusBlocksControlsAndKeepsIndependentEffectsRunning",
+      "Status": "Passed",
+      "Duration": 0.2764105,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.FocusCameraDoesNotMoveThePhysicallyHeldObject",
+      "Status": "Passed",
+      "Duration": 1.2702266,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.InteractionAndPickupHintsUseSeparateViews",
+      "Status": "Passed",
+      "Duration": 0.1688278,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.PauseAndDisabledComputerReleaseFocus",
+      "Status": "Passed",
+      "Duration": 0.1668418,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.RaycastShowsTheCorrectFAndEHint",
+      "Status": "Passed",
+      "Duration": 0.883601,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.ScannerDropRestoresWorldRendering",
+      "Status": "Passed",
+      "Duration": 0.1733535,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.ActorPoseBindingsMatchTheirRealControllers",
+      "Status": "Passed",
+      "Duration": 0.3398705,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.AllActorPrefabsCanSpawnWithTheirCapabilities",
+      "Status": "Passed",
+      "Duration": 0.396626,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.BeerSupplyDecrementsOnlyAfterAcceptedStart",
+      "Status": "Passed",
+      "Duration": 0.1714875,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.CancellationDoesNotRefundResource",
+      "Status": "Passed",
+      "Duration": 0.1690158,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.DoorInteractionBlocksTransitionButExplicitIntentCanReverseIt",
+      "Status": "Passed",
+      "Duration": 0.7728294,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.IndependentEffectsSurviveHandReplacement",
+      "Status": "Passed",
+      "Duration": 0.1729467,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.MeleeHitsMultiColliderReceiverOnce",
+      "Status": "Passed",
+      "Duration": 0.1668628,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.OldAudioHandleCannotStopReusedEmitter",
+      "Status": "Passed",
+      "Duration": 0.2814386,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.PauseKeepsTimersAndDoesNotSpendAgain",
+      "Status": "Passed",
+      "Duration": 9.2808952,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.PhoneBlocksHandsWhileIndependentEffectContinues",
+      "Status": "Passed",
+      "Duration": 0.2958469,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.RejectedItemDoesNotDropHandsOrSpend",
+      "Status": "Passed",
+      "Duration": 0.1951635,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ItemRuntimePlayModeTests.ScannerDropAndPickupUseTheSameWorldInstance",
+      "Status": "Passed",
+      "Duration": 0.1976712,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LookSnapshotPlayModeTests.DestroyedLookTargetCannotBeInteractedWithOrScanned",
+      "Status": "Passed",
+      "Duration": 0.0206198,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "VisibilityLifetimePlayModeTests.DestroyingInactiveVisibilityOwnerLeavesNoOrphanTween",
+      "Status": "Passed",
+      "Duration": 0.1260418,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

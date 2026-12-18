@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "command": "command console",
+  "data": {
+    "command": "console",
+    "parameters": {
+      "level": "error",
+      "tail": "1"
+    },
+    "result": {
+      "entries": [
+        {
+          "seq": 3724,
+          "timestampUtc": "2026-10-02T11:57:53.8224807Z",
+          "level": "error",
+          "message": "Assets\\Game\\Tests\\PlayMode\\CleaningPlayModeTests.cs(271,36): error CS1501: No overload for method 'GetMesh' takes 1 arguments",
+          "stackTrace": ""
+        }
+      ],
+      "cursor": 4900,
+      "returned": 1,
+      "dropped": false
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

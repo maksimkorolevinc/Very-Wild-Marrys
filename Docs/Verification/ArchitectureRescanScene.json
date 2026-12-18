@@ -1,0 +1,74 @@
+{
+  "kind": "read-only architecture rescan",
+  "scene": "Assets/Game/Scenes/Game/Store.unity",
+  "checkedCalls": 77,
+  "invalidCalls": [
+    {
+      "owner": "Mouse Sensivity",
+      "component": "Slider",
+      "field": "m_OnValueChanged",
+      "index": 0,
+      "target": "Player",
+      "targetType": "PlayerMotor",
+      "method": "SetMouseSensivity"
+    },
+    {
+      "owner": "Player",
+      "component": "EventListener",
+      "field": "unityEvent",
+      "index": 1,
+      "target": "Player",
+      "targetType": "PlayerMotor",
+      "method": "SwitchMovement"
+    },
+    {
+      "owner": "cigi",
+      "component": "EventListener",
+      "field": "unityEvent",
+      "index": 0,
+      "target": "cigi",
+      "targetType": "ResourcePickup",
+      "method": "Reset"
+    },
+    {
+      "owner": "Player",
+      "component": "EventListener",
+      "field": "unityEvent",
+      "index": 0,
+      "target": "Player",
+      "targetType": "PlayerMotor",
+      "method": "SwitchMovement"
+    },
+    {
+      "owner": "Player",
+      "component": "EventListener",
+      "field": "unityEvent",
+      "index": 0,
+      "target": "Player",
+      "targetType": "PlayerMotor",
+      "method": "SwitchMovement"
+    },
+    {
+      "owner": "Beer Box",
+      "component": "EventListener",
+      "field": "unityEvent",
+      "index": 0,
+      "target": "Beer Box",
+      "targetType": "ItemSupply",
+      "method": "Reset"
+    },
+    {
+      "owner": "Player",
+      "component": "EventListener",
+      "field": "unityEvent",
+      "index": 1,
+      "target": "Player",
+      "targetType": "PlayerMotor",
+      "method": "SwitchMovement"
+    }
+  ],
+  "missingIds": [],
+  "duplicateIds": [],
+  "playMode": false,
+  "sceneDirty": false
+}

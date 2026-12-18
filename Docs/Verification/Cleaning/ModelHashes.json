@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "models": [
+    {
+      "asset": "Assets/Game/World/Content/Props/Art/Carpet.fbx",
+      "unchangedBytes": true,
+      "sha256": "ec10fb4d977be1d76af94c8cdba06df742d8b796b1a0265dd38ac468f8537adf"
+    },
+    {
+      "asset": "Assets/Game/World/Content/Props/Art/Ventilation.fbx",
+      "unchangedBytes": true,
+      "sha256": "b87959c3dd305866c5aa813837092a54381ac4d96f3c1ffd19d8628142355725"
+    }
+  ]
+}

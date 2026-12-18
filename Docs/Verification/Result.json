@@ -1,0 +1,47 @@
+{
+  "date": "2026-09-30",
+  "unity": "6000.6.0f1",
+  "editMode": {
+    "total": 17,
+    "passed": 17,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "playMode": {
+    "total": 18,
+    "passed": 18,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "totalPassed": 35,
+  "compilation": {
+    "status": "completed",
+    "failed": false,
+    "errors": []
+  },
+  "serializedAssets": {
+    "success": true,
+    "prefabs": 41,
+    "configurations": 86,
+    "scenes": 2,
+    "problems": []
+  },
+  "guidPreservation": {
+    "success": true,
+    "preservedAssetGuids": 5305,
+    "changedPaths": 5284,
+    "unexpectedLostGuids": [],
+    "duplicateGuids": {}
+  },
+  "consoleSince": 2604,
+  "consoleCursor": 2973,
+  "freshErrors": 0,
+  "expectedGameplayWarnings": 2,
+  "savedScene": "Assets/Game/Scenes/Game/Store.unity",
+  "runInBackgroundRestored": false,
+  "gameplayReport": "GameplaySmoke.json",
+  "screenshot": "Gameplay.png",
+  "editorRestarted": false
+}

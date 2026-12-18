@@ -1,0 +1,58 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
+MemoryCaptures/
+Recordings/
+ProfilerCaptures/
+
+# Local runtime / backup / archives
+.pmu-runtime/
+.pmu-tmp/
+.tpo-lab7-runtime/
+Backups/
+Art/
+*.rar
+*.zip
+*.7z
+*.data
+*.snap
+
+# Coursework large binaries / SCORM / standalone builds
+Docs/**/SCORM/
+Docs/**/Сборки/
+Docs/**/Снимки памяти.zip
+Docs/**/*.data
+Docs/**/*.snap
+
+# IDE / OS
+.vs/
+.idea/
+.vscode/
+.zed/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+.DS_Store
+Thumbs.db

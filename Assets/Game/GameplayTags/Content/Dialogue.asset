@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e614f3a2ff09ee14aa36258f90f9b218, type: 3}
+  m_Name: Dialogue
+  m_EditorClassIdentifier: GameplayTags::GameplayTags.GameplayTag
+  stableId: tag.dialogue
+  displayName:
+    russian: "\u0414\u0438\u0430\u043B\u043E\u0433"
+    english: Dialogue
+  description: Content/actor can participate in optional dialogue.

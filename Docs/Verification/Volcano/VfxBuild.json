@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Unity/BuildVolcanoVfx.cs",
+      "entry": "BuildVolcanoVfx.Run"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 51,
+      "executeMs": 3090,
+      "assemblyName": "PipelineRunScript_BuildVolcanoVfx_3299ca72968c4cd69490891f83046428",
+      "success": true,
+      "result": {
+        "success": true,
+        "graphs": [
+          "VolcanoSmoke",
+          "VolcanoAsh",
+          "VolcanoLavaChunks",
+          "LavaSurface",
+          "LavaSteam"
+        ]
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

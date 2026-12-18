@@ -1,0 +1,19 @@
+{
+  "name": "Orders",
+  "rootNamespace": "Orders",
+  "references": [
+    "Core",
+    "Interaction",
+    "VContainer",
+    "GamePresentation"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

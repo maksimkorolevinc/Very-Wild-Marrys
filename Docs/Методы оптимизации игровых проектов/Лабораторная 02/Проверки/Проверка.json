@@ -1,0 +1,20 @@
+{
+  "scene": "Assets/Game/Scenes/Game/Store.unity",
+  "editor": "6000.6.0f1",
+  "resource": "StoreAudio/CustomerAngry",
+  "clip": "CustomerAngry",
+  "coldCache": 0,
+  "coldPending": 0,
+  "sharedRequestCount": 1,
+  "warmedCache": 1,
+  "warmPending": 0,
+  "firstRequestToPlaybackMs": 82.203499999991436,
+  "cancelledPlayback": true,
+  "poolCountBefore": 0,
+  "poolCountAfterFirst": 1,
+  "reusedEmitter": true,
+  "observerBefore": 0,
+  "observerAfter": 2,
+  "probeNotifications": 1,
+  "capture": "Observer.png"
+}

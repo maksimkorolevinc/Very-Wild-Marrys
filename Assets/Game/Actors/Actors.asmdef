@@ -1,0 +1,23 @@
+{
+  "name": "Actors",
+  "rootNamespace": "Actors",
+  "references": [
+    "Game.Localization",
+    "Core",
+    "Orders",
+    "Dialogue",
+    "Interaction",
+    "VContainer",
+    "GameplayTags",
+    "GamePresentation"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

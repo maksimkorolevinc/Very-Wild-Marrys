@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "Tools/Unity/LavaMeshPreview.cs",
+      "entry": "LavaMeshPreview.Run"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 57,
+      "executeMs": 175,
+      "assemblyName": "PipelineRunScript_LavaMeshPreview_18b963aeee7c4d22948f8f8aecfdbf2b",
+      "success": true,
+      "result": {
+        "success": true,
+        "mesh": "LavaPoolMesh",
+        "samples": 69,
+        "visible": 65
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

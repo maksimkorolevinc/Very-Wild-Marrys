@@ -1,0 +1,250 @@
+{
+  "success": true,
+  "command": "command eval",
+  "data": {
+    "command": "eval",
+    "parameters": {
+      "code": "var targets=UnityEngine.Object.FindObjectsByType<UnityEngine.MonoBehaviour>(UnityEngine.FindObjectsInactive.Include).Where(x=>x is Interaction.IInteractionTarget).Select(t=>new{name=t.name,type=t.GetType().Name,parent=t.transform.parent?.name,models=t.GetComponentsInChildren<UnityEngine.Renderer>(true).Select(r=>new{name=r.name,enabled=r.enabled,type=r.GetType().Name}).ToArray()}).ToArray();\nvar prefab=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(\"Assets/Game/Actors/Content/Customer/Customer.prefab\");\nvar cap=prefab.GetComponent<UnityEngine.CapsuleCollider>();\nvar layout=UnityEngine.Object.FindAnyObjectByType<Actors.DeskQueueLayout>();\nreturn new {targets,customer=new{height=cap?.height,center=cap?.center.ToString(),radius=cap?.radius,scale=prefab.transform.localScale.ToString()},playerTarget=new{name=layout.PlayerTarget.name,position=layout.PlayerTarget.position.ToString()}};"
+    },
+    "result": {
+      "output": null,
+      "diagnostics": [],
+      "success": true,
+      "result": {
+        "targets": [
+          {
+            "name": "Cube.005",
+            "type": "Door",
+            "parent": "Stash_Door",
+            "models": [
+              {
+                "name": "Cube.005",
+                "enabled": true,
+                "type": "MeshRenderer"
+              }
+            ]
+          },
+          {
+            "name": "Door_1 (4)",
+            "type": "Door",
+            "parent": "Doors",
+            "models": [
+              {
+                "name": "Door_1 (4)",
+                "enabled": true,
+                "type": "MeshRenderer"
+              },
+              {
+                "name": "Door__glass_1",
+                "enabled": true,
+                "type": "MeshRenderer"
+              }
+            ]
+          },
+          {
+            "name": "Wardrobe_handle_1 (1)",
+            "type": "Door",
+            "parent": "Wardrobe",
+            "models": [
+              {
+                "name": "Wardrobe_handle_1 (1)",
+                "enabled": true,
+                "type": "MeshRenderer"
+              }
+            ]
+          },
+          {
+            "name": "Wardrobe_handle_1 (2)",
+            "type": "Door",
+            "parent": "Wardrobe",
+            "models": [
+              {
+                "name": "Wardrobe_handle_1 (2)",
+                "enabled": true,
+                "type": "MeshRenderer"
+              }
+            ]
+          },
+          {
+            "name": "Wardrobe_handle_1",
+            "type": "Door",
+            "parent": "Wardrobe",
+            "models": [
+              {
+                "name": "Wardrobe_handle_1",
+                "enabled": true,
+                "type": "MeshRenderer"
+              }
+            ]
+          },
+          {
+            "name": "Computer",
+            "type": "WorldFocusInteraction",
+            "parent": "Props",
+            "models": [
+              {
+                "name": "Computer",
+                "enabled": true,
+                "type": "MeshRenderer"
+              }
+            ]
+          },
+          {
+            "name": "Door_1",
+            "type": "Door",
+            "parent": "Doors",
+            "models": [
+              {
+                "name": "Door_1",
+                "enabled": true,
+                "type": "MeshRenderer"
+              },
+              {
+                "name": "Door__glass_1",
+                "enabled": true,
+                "type": "MeshRenderer"
+              }
+            ]
+          },
+          {
+            "name": "Cube.005",
+            "type": "Door",
+            "parent": "Toilet_Door",
+            "models": [
+              {
+                "name": "Cube.005",
+                "enabled": true,
+                "type": "MeshRenderer"
+              }
+            ]
+          },
+          {
+            "name": "cigi",
+            "type": "ResourcePickup",
+            "parent": "Items",
+            "models": [
+              {
+                "name": "cigi",
+                "enabled": true,
+                "type": "MeshRenderer"
+              }
+            ]
+          },
+          {
+            "name": "BoomBox",
+            "type": "BoomBox",
+            "parent": "Items",
+            "models": [
+              {
+                "name": "BoomBox",
+                "enabled": true,
+                "type": "MeshRenderer"
+              }
+            ]
+          },
+          {
+            "name": "Door_1 (3)",
+            "type": "Door",
+            "parent": "Doors",
+            "models": [
+              {
+                "name": "Door_1 (3)",
+                "enabled": true,
+                "type": "MeshRenderer"
+              },
+              {
+                "name": "Door__glass_1",
+                "enabled": true,
+                "type": "MeshRenderer"
+              }
+            ]
+          },
+          {
+            "name": "ElecPanel_Door",
+            "type": "Door",
+            "parent": "ElecPanel",
+            "models": [
+              {
+                "name": "ElecPanel_Door",
+                "enabled": true,
+                "type": "MeshRenderer"
+              }
+            ]
+          },
+          {
+            "name": "Wardrobe_handle_1 (3)",
+            "type": "Door",
+            "parent": "Wardrobe",
+            "models": [
+              {
+                "name": "Wardrobe_handle_1 (3)",
+                "enabled": true,
+                "type": "MeshRenderer"
+              }
+            ]
+          },
+          {
+            "name": "Beer Box",
+            "type": "ItemSupply",
+            "parent": "Items",
+            "models": [
+              {
+                "name": "Beer Box",
+                "enabled": true,
+                "type": "MeshRenderer"
+              },
+              {
+                "name": "В",
+                "enabled": true,
+                "type": "MeshRenderer"
+              },
+              {
+                "name": "В (1)",
+                "enabled": true,
+                "type": "MeshRenderer"
+              },
+              {
+                "name": "В (2)",
+                "enabled": true,
+                "type": "MeshRenderer"
+              },
+              {
+                "name": "В (5)",
+                "enabled": true,
+                "type": "MeshRenderer"
+              },
+              {
+                "name": "В (4)",
+                "enabled": true,
+                "type": "MeshRenderer"
+              },
+              {
+                "name": "В (3)",
+                "enabled": true,
+                "type": "MeshRenderer"
+              }
+            ]
+          }
+        ],
+        "customer": {
+          "height": 2.92967081,
+          "center": "(0.00, 1.47, 0.00)",
+          "radius": 0.5,
+          "scale": "(1.00, 1.00, 1.00)"
+        },
+        "playerTarget": {
+          "name": "Player",
+          "position": "(-16.29, 2.93, -26.82)"
+        }
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Projects\\Very Wild Berries"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

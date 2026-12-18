@@ -1,0 +1,19 @@
+{
+  "name": "Delivery",
+  "rootNamespace": "Delivery",
+  "references": [
+    "Core",
+    "Orders",
+    "Unity.Mathematics",
+    "Unity.Splines"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

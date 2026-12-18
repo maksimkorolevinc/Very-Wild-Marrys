@@ -1,0 +1,38 @@
+{
+  "version": "Before",
+  "initial": {
+    "iteration": 0,
+    "clips": 0,
+    "sourceReferences": 0,
+    "countEntries": 0,
+    "clipBytes": 0,
+    "totalAllocated": 487934388
+  },
+  "cycles": [
+    {
+      "iteration": 1,
+      "clips": 1,
+      "sourceReferences": 1,
+      "countEntries": 1,
+      "clipBytes": 186625,
+      "totalAllocated": 488451843
+    },
+    {
+      "iteration": 2,
+      "clips": 1,
+      "sourceReferences": 1,
+      "countEntries": 2,
+      "clipBytes": 186625,
+      "totalAllocated": 488454332
+    },
+    {
+      "iteration": 3,
+      "clips": 1,
+      "sourceReferences": 1,
+      "countEntries": 3,
+      "clipBytes": 186625,
+      "totalAllocated": 488456589
+    }
+  ],
+  "unity": "6000.6.0f1"
+}

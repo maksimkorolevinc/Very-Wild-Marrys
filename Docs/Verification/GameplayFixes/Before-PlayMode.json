@@ -1,0 +1,48 @@
+{
+  "status": "completed",
+  "duration": 3.07,
+  "summary": {
+    "total": 5,
+    "passed": 1,
+    "failed": 4,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "GameplayInteractionPlayModeTests.CancelledBeerDropsAnEmptyPickableBottle",
+      "Status": "Failed",
+      "Duration": 2.2417196,
+      "Message": "  Expected: True\r\n  But was:  False\r\n",
+      "StackTrace": "at GameplayInteractionPlayModeTests.AssertEmptyBottleCanBeCarried (EquipmentPickup pickup) [0x00032] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Tests\\PlayMode\\GameplayInteractionPlayModeTests.cs:119\r\nat GameplayInteractionPlayModeTests+<CancelledBeerDropsAnEmptyPickableBottle>d__10.MoveNext () [0x00081] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Tests\\PlayMode\\GameplayInteractionPlayModeTests.cs:110\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@7a3849e09bd0\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:52\r\n"
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.DebugCheckboxesSurviveSessionReset",
+      "Status": "Passed",
+      "Duration": 0.2207892,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.FinishedBeerDropsAnEmptyPickableBottle",
+      "Status": "Failed",
+      "Duration": 0.1973163,
+      "Message": "  A finished drink must leave its physical bottle in the world.\r\n  Expected: not null\r\n  But was:  null\r\n",
+      "StackTrace": "at GameplayInteractionPlayModeTests+<FinishedBeerDropsAnEmptyPickableBottle>d__9.MoveNext () [0x000d9] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Tests\\PlayMode\\GameplayInteractionPlayModeTests.cs:99\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@7a3849e09bd0\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:52\r\n"
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.InteractionAndPickupHintsUseSeparateViews",
+      "Status": "Failed",
+      "Duration": 0.1855762,
+      "Message": "  F and E must not overwrite one visibility transition.\r\n  Expected: not same as <Main Camera (GamePresentation.VisibilityView)>\r\n  But was:  <Main Camera (GamePresentation.VisibilityView)>\r\n",
+      "StackTrace": "at GameplayInteractionPlayModeTests+<InteractionAndPickupHintsUseSeparateViews>d__12.MoveNext () [0x00044] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Tests\\PlayMode\\GameplayInteractionPlayModeTests.cs:135\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@7a3849e09bd0\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:52\r\n"
+    },
+    {
+      "FullName": "GameplayInteractionPlayModeTests.ScannerDropRestoresWorldRendering",
+      "Status": "Failed",
+      "Duration": 0.1933345,
+      "Message": "  ScannerVisual\r\n  Expected: not equal to 8\r\n  But was:  8\r\n",
+      "StackTrace": "at GameplayInteractionPlayModeTests.AssertWorldLayers (EquipmentPickup pickup) [0x00010] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Tests\\PlayMode\\GameplayInteractionPlayModeTests.cs:147\r\nat GameplayInteractionPlayModeTests+<ScannerDropRestoresWorldRendering>d__8.MoveNext () [0x00072] in C:\\Projects\\Very Wild Berries\\Assets\\Game\\Tests\\PlayMode\\GameplayInteractionPlayModeTests.cs:85\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@7a3849e09bd0\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:52\r\n"
+    }
+  ]
+}
