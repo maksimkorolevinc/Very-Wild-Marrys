@@ -26,15 +26,24 @@ public class PlayerLookDetector : MonoBehaviour
     private IEquipmentPickup equipmentPickup;
     private ICleanable cleanable;
 
-    // Cache interface lookups per hit collider to avoid per-frame GetComponentInParent<Interface> allocations.
+    // Cache interface lookups per hit collider with a short TTL to avoid per-frame GetComponentInParent
+    // calls while still detecting dynamic component additions/removals or reparenting.
+    private const float CacheRefreshInterval = 0.08f;
     private Collider cachedCollider;
+    private Transform cachedParent;
+    private float nextCacheRefreshTime;
     private IHoldable cachedHoldable;
     private Component cachedHoldableComponent;
+    private bool cachedHadHoldable;
     private IInteractionTarget cachedInteractionTarget;
+    private Component cachedInteractionComponent;
+    private bool cachedHadInteraction;
     private IEquipmentPickup cachedEquipmentPickup;
     private Component cachedEquipmentComponent;
+    private bool cachedHadEquipment;
     private ICleanable cachedCleanable;
     private Component cachedCleanableComponent;
+    private bool cachedHadCleanable;
 
     public Ray AimRay => new(transform.position, transform.forward);
     
@@ -119,17 +128,41 @@ public class PlayerLookDetector : MonoBehaviour
 
     private void RefreshColliderCache(Collider collider, Transform hitTransform)
     {
-        if (ReferenceEquals(collider, cachedCollider) && cachedCollider != null)
+        float now = Time.unscaledTime;
+        bool staleDestroyed =
+            (cachedHadHoldable && cachedHoldableComponent == null) ||
+            (cachedHadInteraction && cachedInteractionComponent == null) ||
+            (cachedHadEquipment && cachedEquipmentComponent == null) ||
+            (cachedHadCleanable && cachedCleanableComponent == null);
+
+        if (!staleDestroyed &&
+            ReferenceEquals(collider, cachedCollider) &&
+            cachedCollider != null &&
+            ReferenceEquals(hitTransform.parent, cachedParent) &&
+            now < nextCacheRefreshTime)
+        {
             return;
+        }
 
         cachedCollider = collider;
+        cachedParent = hitTransform.parent;
+        nextCacheRefreshTime = now + CacheRefreshInterval;
+
         cachedHoldable = hitTransform.GetComponentInParent<IHoldable>();
         cachedHoldableComponent = cachedHoldable as Component;
+        cachedHadHoldable = cachedHoldableComponent != null;
+
         cachedInteractionTarget = hitTransform.GetComponentInParent<IInteractionTarget>();
+        cachedInteractionComponent = cachedInteractionTarget as Component;
+        cachedHadInteraction = cachedInteractionComponent != null;
+
         cachedEquipmentPickup = hitTransform.GetComponentInParent<IEquipmentPickup>();
         cachedEquipmentComponent = cachedEquipmentPickup as Component;
+        cachedHadEquipment = cachedEquipmentComponent != null;
+
         cachedCleanable = hitTransform.GetComponentInParent<ICleanable>();
         cachedCleanableComponent = cachedCleanable as Component;
+        cachedHadCleanable = cachedCleanableComponent != null;
     }
     
     private void Update()
@@ -191,7 +224,7 @@ public class PlayerLookDetector : MonoBehaviour
             // Detection knows only the narrow interaction capability. Concrete item
             // type and the reason it may be unavailable remain inside the target.
             // The capability can live on the root while the ray hits any child collider.
-            if (cachedInteractionTarget is Component targetComp && targetComp != null && cachedInteractionTarget.CanInteract)
+            if (cachedInteractionComponent != null && cachedInteractionTarget.CanInteract)
             {
                 IsLookingAtInteractable = true;
                 CurrentInteractionTarget = cachedInteractionTarget;
