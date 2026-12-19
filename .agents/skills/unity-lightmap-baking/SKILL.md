@@ -4,12 +4,12 @@ description: >-
   Use this skill whenever baking lightmaps, fixing lightmap/GI artifacts,
   troubleshooting color mismatches between static and probe-lit models, tuning
   Light Probes, or balancing baked and real-time shadows in Unity URP scenes
-  (especially Very Wild Berries stylized scenes like Store.unity).
+  (especially Very Wild Marry's stylized scenes like Store.unity).
 ---
 
 # Unity Stylized Lightmap Baking & GI Hygiene
 
-Follow this workflow when preparing, baking, or debugging lightmaps and interior/exterior shadows in Unity 6 URP (`Very Wild Berries` semi-toon stylized pipeline).
+Follow this workflow when preparing, baking, or debugging lightmaps and interior/exterior shadows in Unity 6 URP (`Very Wild Marry's` semi-toon stylized pipeline).
 
 ## 1. Assign GI Roles Cleanly Before Baking
 

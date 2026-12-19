@@ -1,8 +1,8 @@
-# Визуал Landfall и Very Wild Berries
+# Визуал Landfall и Very Wild Marry's
 
 **Рабочее название стиля — стилизованная low-poly 3D-графика с toon-освещением.** Low-poly описывает геометрию, flat shading — видимые грани, toon или cel shading — управляемые переходы между тонами света и тени. В этих играх к ним добавляются крупные цветовые пятна, выразительные позы и локальные эффекты камеры.
 
-Для Very Wild Berries основной референс интерьера — Gamble With Your Friends. Оттуда полезны крупная графика, акценты на игровых объектах и контраст больших светлых и тёмных масс. Content Warning полезен для фактуры в освещённых участках и для сильной смены атмосферы между режимами. Дата проверки источников — декабрь 2026 года.
+Для Very Wild Marry's основной референс интерьера — Gamble With Your Friends. Оттуда полезны крупная графика, акценты на игровых объектах и контраст больших светлых и тёмных масс. Content Warning полезен для фактуры в освещённых участках и для сильной смены атмосферы между режимами. Дата проверки источников — декабрь 2026 года.
 
 ## Что видно в играх
 
@@ -10,7 +10,7 @@
 - **Content Warning.** На поверхности насыщенные зелёные и голубые пятна с синими тенями. В Старом мире почти чёрно-белый кадр, штрихованная фактура на освещённых поверхностях и отдельные оранжево-красные источники. Лица на визорах настраиваются ASCII-символами. Контраст между этими режимами и силуэтами работает уже в статичном кадре. [Галерея Steam](https://store.steampowered.com/app/2881650/Content_Warning/) · [Пресс-кит Landfall](https://landfall.se/content-warning-press-kit).
 - **PEAK.** Совместная игра Landfall и Aggro Crab. В сцене с башней несколько планов разделены фиолетовой дымкой. В кадре среди скал фактурная верёвка и светящаяся лава выделяются рядом с простыми цветными формами рук и персонажа. Для ПВЗ отсюда полезна расстановка акцентов по глубине и назначению. [Галерея Steam](https://store.steampowered.com/app/3527290/PEAK/) · [Пресс-кит](https://landfall.se/peak-press-kit).
 - **Totally Accurate Battle Simulator.** У деревьев, камней и крупных тел видны грани, фон собран крупными массами. Цвет команд, увеличенные глаза и физические позы помогают читать толпу. Художница Sanna Berg показывает собственные модели и аксессуары TABS. [Галерея Steam](https://store.steampowered.com/app/508440/Totally_Accurate_Battle_Simulator/) · [Портфолио художницы](https://yaymnard.artstation.com/projects/k4nkbl).
-- **Haste.** Солнечная трасса и сине-фиолетовый лес используют разные палитры. В движении направление подчёркивают светящиеся полосы, следы и яркие эффекты вдоль маршрута. Для Very Wild Berries этот приём уместен у краткого события или действия, которое игрок должен заметить. [Галерея Steam](https://store.steampowered.com/app/1796470/Haste/) · [Пресс-кит Landfall](https://landfall.se/haste-press-kit).
+- **Haste.** Солнечная трасса и сине-фиолетовый лес используют разные палитры. В движении направление подчёркивают светящиеся полосы, следы и яркие эффекты вдоль маршрута. Для Very Wild Marry's этот приём уместен у краткого события или действия, которое игрок должен заметить. [Галерея Steam](https://store.steampowered.com/app/1796470/Haste/) · [Пресс-кит Landfall](https://landfall.se/haste-press-kit).
 
 ## Что известно о шейдерах Landfall
 
@@ -25,14 +25,14 @@ Landfall публикует зеркало шейдеров **Content Warning** 
 
 Практический вывод из `World` и `NiceShader` — крупные тона задаются освещением, а фактура слегка меняет переход света на поверхности. Для такого эффекта нужны материал и источники в сцене. Плёночное зерно относится к последнему этапу обработки кадра. [World](https://github.com/landfallgames/ContentWarningShaders/blob/main/World.shader#L595-L648) · [NiceShader](https://github.com/landfallgames/ContentWarningShaders/blob/main/NiceShader.shader#L605-L629) · [URP Film Grain](https://docs.unity3d.com/6000.6/Documentation/Manual/urp/post-processing-film-grain.html).
 
-## С чего начать в Very Wild Berries
+## С чего начать в Very Wild Marry's
 
 Сцена `Store` использует Unity 6000.6.0f1 и URP 17.6.0. В свежих игровых кадрах уже есть нейтральное запекание, ягодная стена, примерочные со шторками, маркировка и коврик со сканером. Стойка подходит для первого сравнения. В одном кадре видны рука или персонаж, коробка, сканер, светлый фон и фиолетовый акцент. Второй кадр нужен от входа, чтобы проверить, что тот же вид работает на дистанции. [Версия Unity](../ProjectSettings/ProjectVersion.txt) · [Версия URP](../Packages/manifest.json) · [Проверка света и моделей](Verification/StoreTrimLighting/README.md) · [Стойка в игре](Verification/StoreTrimLighting/GameView/03-Player-Counter.png).
 
 | Что настраивать | Откуда начать в проекте |
 | --- | --- |
 | Архитектура, стеллажи, пол | `Low Poly` — существующий URP Lit Shader Graph. Начни с материала этой семьи с матовым откликом и сравни поверх него цвет, свет и крупную фактуру. Так сохраняется реакция окружения на текущие запечённые источники. [Граф Low Poly](<../Assets/Game/Shared/Art/Materials/Shaders/Low Poly.shadergraph>) |
-| Один NPC или один предмет для сравнения | `Very Wild Berries/Basic Toon` уже смешивает три цвета по освещённости от главного источника и даёт фоновый вклад через `SampleSH`. В исходнике есть DepthOnly и DepthNormalsOnly. Подпись Outline в параметрах сама по себе контур не рисует. Прямой свет локальных источников, выборка световых карт и собственный проход ShadowCaster потребуют проверки и доработки, если этот материал пойдёт дальше пилота. [VWB_BasicToon](../Assets/Game/Shared/Art/Materials/Shaders/VWB_BasicToon.shader) |
+| Один NPC или один предмет для сравнения | `Very Wild Marry's/Basic Toon` уже смешивает три цвета по освещённости от главного источника и даёт фоновый вклад через `SampleSH`. В исходнике есть DepthOnly и DepthNormalsOnly. Подпись Outline в параметрах сама по себе контур не рисует. Прямой свет локальных источников, выборка световых карт и собственный проход ShadowCaster потребуют проверки и доработки, если этот материал пойдёт дальше пилота. [VWB_BasicToon](../Assets/Game/Shared/Art/Materials/Shaders/VWB_BasicToon.shader) |
 | Контакты и контуры | В сохранённом `PC_Renderer` включены SSAO, полноэкранный `ScreenOutline` и отдельный `HoverOutlineFeature`. Протестируй силу их вклада до добавления любых проходов. `ScreenSpaceCavityFeature` записан в файле как объект, а список подключённых Renderer Features его не содержит. Мобильный профиль имеет свой Renderer. [PC Renderer](../Assets/Game/Rendering/Content/Settings/PC_Renderer.asset) · [Mobile Renderer](../Assets/Game/Rendering/Content/Settings/Mobile_Renderer.asset) · [URP SSAO](https://docs.unity3d.com/6000.6/Documentation/Manual/urp/post-processing-ssao.html) |
 | Экраны и яркие акценты | У терминала есть `ScreenGlow`, а для экранного изображения предусмотрен `TerminalVHS`. Настраивай цвет, ореол и зерно в том месте, где эффект нужен. В обычной игре проверяй читаемость номера заказа и надписей сначала при выключенном зерне. [Проверка свечения](Verification/StoreTrimLighting/README.md#свечение-экрана-терминала) · [TerminalVHS](../Assets/Game/Rendering/Shaders/TerminalVHS.shader) |
 
@@ -66,7 +66,7 @@ float3 diffuseTint = lerp(shadowTint, lightTint, tone);
 
 ```text
 Сделай один пробный low-poly предмет для стойки Store и один вариант силуэта
-существующего покупателя в Very Wild Berries. Возьми габариты, позу, точку
+существующего покупателя в Very Wild Marry's. Возьми габариты, позу, точку
 хвата и материалы из своих моделей проекта. Сохрани посадку на имеющийся риг.
 Читаемость предмета строится на корпусе, хвате и крупном цветном акценте.
 У персонажа проверь выражение лица и кистей с обычной игровой дистанции.

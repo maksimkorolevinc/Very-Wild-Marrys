@@ -1,4 +1,4 @@
-# Исследование игровой архитектуры Very Wild Berries
+# Исследование игровой архитектуры Very Wild Marry's
 
 Дата: 30 сентября 2026. Проверены актуальные исходники после первого рефакторинга, [Architecture.md](<C:/Projects/Very Wild Berries/Docs/Architecture.md>), [AddingContent.md](<C:/Projects/Very Wild Berries/Docs/AddingContent.md>) и [RefactoringResult.md](<C:/Projects/Very Wild Berries/Docs/RefactoringResult.md>). Версии проекта: Unity `6000.6.0f1`, Input System `1.20.0`, Test Framework `1.8.0`, VContainer `1.19.0`.
 

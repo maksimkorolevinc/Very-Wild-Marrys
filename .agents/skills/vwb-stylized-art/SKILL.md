@@ -2,14 +2,14 @@
 name: vwb-stylized-art
 description: >-
   Use this skill when creating or editing 3D models, materials, shaders, VFX,
-  or visual assets in Very Wild Berries: semi-toon stylized art direction,
+  or visual assets in Very Wild Marry's: semi-toon stylized art direction,
   single low-poly palette material workflow (ImphenziaPixPal_BaseColor),
   Blender MCP modeling pipeline, and diploma-safe consumables conventions.
 ---
 
-# Very Wild Berries — Semi-Toon Art, Palette & Blender Workflow
+# Very Wild Marry's — Semi-Toon Art, Palette & Blender Workflow
 
-Используй этот гайд при создании/правке 3D-моделей, материалов, шейдеров, стилизованных VFX и дипломных ассетов в `Very Wild Berries`.
+Используй этот гайд при создании/правке 3D-моделей, материалов, шейдеров, стилизованных VFX и дипломных ассетов в `Very Wild Marry's`.
 
 ## 1. Визуальное направление (`Semi-Toon Stylized`)
 - Целевой стиль: **semi-toon stylized** — выразительная, гармоничная стилизация **без фотореализма**, но и **без чрезмерно плоской/кислотной мультяшности**.
